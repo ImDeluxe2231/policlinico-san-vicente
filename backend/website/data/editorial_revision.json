@@ -1,0 +1,1769 @@
+{
+  "version": "2026-10-15",
+  "clinical_references": {
+    "electrocardiograma": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/electrocardiograma/",
+    "espirometria": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/pruebas-de-funcion-pulmonar/",
+    "audiometria": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/pruebas-de-audicion-para-adultos/"
+  },
+  "records": [
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "cardiologia"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Tu atención en cardiología, en Cañete."
+          ],
+          "after": "Cardiología: el cuidado de tu corazón."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en cardiología en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta de cardiología y coordinación de estudios cardiovasculares, incluido el electrocardiograma."
+        },
+        "body": {
+          "before": [
+            "Consulta por la atención en Cardiología y coordina con nuestro equipo la disponibilidad del especialista. El directorio del policlínico reúne esta especialidad como parte de su atención médica.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "La consulta de cardiología forma parte de nuestra atención especializada. Comunícate con el equipo para coordinar la evaluación del especialista y conocer las condiciones de tu visita.\n\nSi cuentas con una indicación de electrocardiograma, puedes consultar también por ese servicio. Los estudios y su interpretación se coordinan según la indicación del profesional."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de cardiología\nCoordinación de disponibilidad del especialista\nInformación sobre electrocardiograma"
+          ],
+          "after": "Consulta de cardiología\nInformación sobre electrocardiograma\nCoordinación de consulta especializada"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en cardiología en el Policlínico San Vicente."
+          ],
+          "after": "Consulta de cardiología y coordinación de estudios cardiovasculares, incluido el electrocardiograma."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas cardiología al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "neurologia"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Un espacio para tu consulta de neurología."
+          ],
+          "after": "Neurología: atención especializada para tu consulta."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en neurología en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta de neurología en Cañete, con información para coordinar tu atención con el especialista."
+        },
+        "body": {
+          "before": [
+            "Encuentra la especialidad de Neurología dentro del directorio médico del policlínico. Nuestro equipo de atención puede ayudarte a coordinar una consulta y confirmar los detalles de tu visita.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "Neurología es una de las especialidades de nuestro directorio médico. Solicita una consulta e indica si se trata de una primera atención o si necesitas coordinar una nueva visita.\n\nAl solicitar información puedes preguntar por el profesional, las fechas disponibles y los documentos necesarios. El equipo te confirmará las condiciones antes de acudir."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de neurología\nDisponibilidad de atención especializada\nCoordinación de tu visita"
+          ],
+          "after": "Consulta de neurología\nCoordinación de primera consulta o nueva visita\nConfirmación de profesional y fecha"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en neurología en el Policlínico San Vicente."
+          ],
+          "after": "Consulta de neurología en Cañete, con información para coordinar tu atención con el especialista."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas neurología al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "psiquiatria"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Coordina tu atención en psiquiatría."
+          ],
+          "after": "Psiquiatría: un espacio de atención especializada."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en psiquiatría en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta de psiquiatría y coordinación de atención profesional en salud mental."
+        },
+        "body": {
+          "before": [
+            "La especialidad de Psiquiatría forma parte del directorio del Policlínico San Vicente. Puedes solicitar información sobre disponibilidad y coordinación de citas a través de los canales de atención.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "El Policlínico San Vicente incluye la consulta de psiquiatría en su atención especializada. Puedes comunicarte con el equipo para consultar disponibilidad y coordinar tu visita.\n\nEl formulario web recoge únicamente datos de contacto. Reserva los antecedentes y detalles de salud para la atención con el profesional; no necesitas escribirlos al solicitar una cita."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de psiquiatría\nCoordinación de cita con el equipo de atención\nInformación para tu visita"
+          ],
+          "after": "Consulta de psiquiatría\nCoordinación de atención especializada\nSolicitud con datos de contacto, sin antecedentes clínicos"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en psiquiatría en el Policlínico San Vicente."
+          ],
+          "after": "Consulta de psiquiatría y coordinación de atención profesional en salud mental."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas psiquiatría al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "medicina-general"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "El primer paso para cuidar de tu salud."
+          ],
+          "after": "Medicina General: tu primer contacto con el cuidado."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en medicina general en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta médica general y coordinación con los servicios de salud asistencial del policlínico."
+        },
+        "body": {
+          "before": [
+            "El policlínico ofrece consultas médicas generales como parte de sus servicios de salud asistencial. Coordina tu visita con nuestro equipo para conocer la disponibilidad de atención.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "La consulta de medicina general es parte de nuestra atención a personas y familias. Coordina una visita para recibir atención médica y orientación sobre los siguientes pasos de tu atención.\n\nEsta consulta se integra con los servicios de salud asistencial, laboratorio y diagnóstico del policlínico. La necesidad de estudios o de atención por otra especialidad se determina durante la evaluación profesional."
+        },
+        "highlights": {
+          "before": [
+            "Consultas médicas generales\nAtención de salud asistencial\nCoordinación con los servicios del policlínico"
+          ],
+          "after": "Consulta médica general\nCoordinación con salud asistencial\nInformación sobre servicios de laboratorio y diagnóstico"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en medicina general en el Policlínico San Vicente."
+          ],
+          "after": "Consulta médica general y coordinación con los servicios de salud asistencial del policlínico."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas medicina general al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "medicina-interna"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Consulta médica con una mirada integral."
+          ],
+          "after": "Medicina Interna: una consulta con mirada integral."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en medicina interna en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta de medicina interna y coordinación de una evaluación médica especializada en Cañete."
+        },
+        "body": {
+          "before": [
+            "Medicina Interna está incluida en las especialidades publicadas por el policlínico. Solicita información para coordinar la disponibilidad del profesional y los detalles de tu consulta.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "Medicina interna forma parte de las especialidades del policlínico. Nuestro equipo puede orientarte sobre la disponibilidad del profesional y ayudarte a coordinar una consulta.\n\nAl confirmar tu visita, pregunta qué documentos e informes previos necesitas presentar. No adjuntes resultados ni información clínica al formulario público de contacto."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de medicina interna\nDisponibilidad de atención especializada\nCoordinación de tu consulta"
+          ],
+          "after": "Consulta de medicina interna\nCoordinación de evaluación especializada\nInformación sobre documentos para la visita"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en medicina interna en el Policlínico San Vicente."
+          ],
+          "after": "Consulta de medicina interna y coordinación de una evaluación médica especializada en Cañete."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas medicina interna al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "ginecologia"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Atención para tu consulta ginecológica."
+          ],
+          "after": "Ginecología: atención en cada etapa de tu cuidado."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en ginecología en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta ginecológica, planificación familiar e información sobre estudios de ecografía."
+        },
+        "body": {
+          "before": [
+            "Conoce la atención de Ginecología del Policlínico San Vicente y consulta por la disponibilidad de la especialidad. El equipo publicado por la institución incluye Ginecología y Obstetricia.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "Nuestra atención de ginecología reúne consulta especializada e información sobre planificación familiar. En la página del equipo puedes conocer a la profesional de Ginecología y Obstetricia presentada por el policlínico.\n\nSi necesitas una ecografía, confirma el estudio indicado, su disponibilidad y la preparación correspondiente. Cada consulta o estudio se coordina por separado con el equipo de atención."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de ginecología\nAtención ginecológica y planificación familiar\nInformación sobre ecografías"
+          ],
+          "after": "Consulta de ginecología\nPlanificación familiar\nInformación sobre ecografías\nProfesional de Ginecología y Obstetricia"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en ginecología en el Policlínico San Vicente."
+          ],
+          "after": "Consulta ginecológica, planificación familiar e información sobre estudios de ecografía."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas ginecología al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "psicologia"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Un espacio para coordinar tu atención psicológica."
+          ],
+          "after": "Psicología: un espacio para escucharte."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en psicología en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta de psicología y coordinación de una atención profesional con privacidad."
+        },
+        "body": {
+          "before": [
+            "Psicología forma parte del directorio de especialidades del policlínico. Comunícate con nuestro equipo para conocer las opciones de atención y la disponibilidad del profesional.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "La consulta de psicología forma parte de nuestro directorio de especialidades. Solicita información sobre el profesional disponible, la fecha y las condiciones de atención.\n\nPara dar el primer paso basta con tus datos de contacto. Los motivos personales y los antecedentes se conversan durante la atención, no en el formulario público del sitio."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de psicología\nCoordinación de atención con el profesional\nInformación sobre disponibilidad"
+          ],
+          "after": "Consulta de psicología\nCoordinación con el profesional disponible\nContacto sin solicitar antecedentes personales"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en psicología en el Policlínico San Vicente."
+          ],
+          "after": "Consulta de psicología y coordinación de una atención profesional con privacidad."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas psicología al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "traumatologia"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Conoce nuestra atención en traumatología."
+          ],
+          "after": "Traumatología: coordina tu atención especializada."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de atención en traumatología en el Policlínico San Vicente.",
+            "Conoce esta especialidad y consulta con nuestro equipo para coordinar tu atención."
+          ],
+          "after": "Consulta de traumatología e información para coordinar los estudios de radiografía indicados."
+        },
+        "body": {
+          "before": [
+            "Encuentra la especialidad de Traumatología en el Policlínico San Vicente. Solicita información para coordinar tu consulta y conocer la disponibilidad de atención.\n\nLa disponibilidad del profesional y las condiciones de atención se confirman con nuestro equipo antes de acudir."
+          ],
+          "after": "Traumatología es parte de nuestra atención por especialidades. Comunícate con el equipo para conocer la disponibilidad del especialista y coordinar tu visita.\n\nSi tienes una indicación de radiografía, puedes consultar el servicio de radiografía digital. El tipo de estudio, sus requisitos y la entrega de resultados se confirman antes de la atención."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de traumatología\nCoordinación de atención especializada\nInformación sobre radiografía digital"
+          ],
+          "after": "Consulta de traumatología\nInformación sobre radiografía digital\nCoordinación del estudio indicado"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de atención en traumatología en el Policlínico San Vicente."
+          ],
+          "after": "Consulta de traumatología e información para coordinar los estudios de radiografía indicados."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas traumatología al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "laboratorio-clinico"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Cada análisis, un paso en el cuidado de tu salud."
+          ],
+          "after": "Laboratorio clínico: encuentra tu análisis."
+        },
+        "description": {
+          "before": [
+            "Consulta el catálogo de análisis clínicos y coordina tu atención en el laboratorio del policlínico.",
+            "Análisis clínicos y orientación para coordinar tu examen."
+          ],
+          "after": "Explora once áreas de laboratorio y consulta el catálogo por nombre de análisis."
+        },
+        "body": {
+          "before": [
+            "El laboratorio clínico reúne análisis de diferentes áreas para acompañar la atención médica. Puedes explorar el catálogo por nombre o categoría y consultar con nuestro equipo sobre el examen indicado.\n\nTambién se publica el servicio de análisis clínicos a domicilio. La cobertura, disponibilidad y coordinación de la toma de muestra deben confirmarse antes de solicitar la atención."
+          ],
+          "after": "Nuestro laboratorio reúne estudios de hematología, bioquímica, uroanálisis, inmunología, microbiología y otras áreas. Explora las categorías y utiliza el buscador para localizar el nombre de tu análisis.\n\nLa preparación y la toma de muestra dependen del examen. Confirma las indicaciones específicas con el laboratorio antes de acudir. Si necesitas toma de muestra a domicilio, consulta la cobertura y disponibilidad de esa modalidad."
+        },
+        "highlights": {
+          "before": [
+            "Hematología y bioquímica\nUroanálisis, microbiología y parasitología\nInmunología y hormonas\nPatología, marcadores tumorales y perfiles\nConsulta de análisis clínicos a domicilio"
+          ],
+          "after": "Hematología y bioquímica\nUroanálisis, microbiología y parasitología\nInmunología y hormonas\nPatología, marcadores tumorales y perfiles\nConsulta de análisis clínicos a domicilio"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Consulta el catálogo de análisis clínicos y coordina tu atención en el laboratorio del policlínico."
+          ],
+          "after": "Explora once áreas de laboratorio y consulta el catálogo por nombre de análisis."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo encuentro un análisis?",
+            "answer": "Utiliza el buscador de esta página o filtra por área. Si no identificas el nombre exacto de tu examen, consulta con el equipo del laboratorio.",
+            "position": 0
+          },
+          {
+            "question": "¿Debo acudir en ayunas?",
+            "answer": "La preparación depende del análisis. Confirma las indicaciones específicas con el laboratorio antes de acudir; esta página no establece una preparación general para todos los exámenes.",
+            "position": 1
+          },
+          {
+            "question": "¿Se realiza toma de muestras a domicilio?",
+            "answer": "El sitio del policlínico incluye análisis clínicos a domicilio. Consulta la cobertura y disponibilidad antes de coordinar la atención.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Todos los análisis requieren ayuno?",
+            "answer": "La preparación depende del examen. Confirma las indicaciones específicas del análisis con el laboratorio antes de acudir.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "salud-ocupacional"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "La salud de tu equipo también es parte de tu empresa."
+          ],
+          "after": "Salud ocupacional para las personas de tu empresa."
+        },
+        "description": {
+          "before": [
+            "Coordinación de evaluaciones ocupacionales y atención para empresas en San Vicente de Cañete.",
+            "Coordinación de evaluaciones y atención ocupacional para empresas."
+          ],
+          "after": "Evaluaciones médicas ocupacionales y coordinación de atención para organizaciones en Cañete."
+        },
+        "body": {
+          "before": [
+            "El Policlínico San Vicente ofrece servicios de salud ocupacional para empresas. La atención se coordina según las necesidades de la organización y los servicios requeridos.\n\nEl sitio institucional describe evaluaciones médicas periódicas, evaluación auditiva y visual, aptitud física y mental, función pulmonar y salud cardiovascular. Comunícate con el equipo empresarial para precisar el alcance de la atención y solicitar una propuesta."
+          ],
+          "after": "Coordinamos servicios de salud ocupacional según los requerimientos de cada organización. La oferta publicada reúne evaluaciones médicas periódicas y evaluaciones auditivas, visuales, cardiovasculares y de función pulmonar.\n\nPara solicitar una propuesta, indica la razón social, el número de personas y los servicios requeridos. El área empresarial confirmará el alcance, las fechas y las condiciones. Los accesos a resultados se entregan a través del canal que indique el policlínico."
+        },
+        "highlights": {
+          "before": [
+            "Exámenes médicos periódicos\nEvaluación de capacidad auditiva y visual\nEvaluación de aptitud física y mental para el trabajo\nPruebas de función pulmonar (espirometría)\nEvaluación de salud cardiovascular\nConsulta sobre pruebas de detección de drogas y alcohol"
+          ],
+          "after": "Exámenes médicos periódicos\nEvaluación de capacidad auditiva y visual\nEvaluación de aptitud física y mental para el trabajo\nPruebas de función pulmonar (espirometría)\nEvaluación de salud cardiovascular\nConsulta sobre pruebas de detección de drogas y alcohol"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Coordinación de evaluaciones ocupacionales y atención para empresas en San Vicente de Cañete."
+          ],
+          "after": "Evaluaciones médicas ocupacionales y coordinación de atención para organizaciones en Cañete."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito información para mi empresa?",
+            "answer": "Completa el formulario empresarial con tu nombre, teléfono y razón social. Nuestro equipo revisará la consulta para coordinar los servicios requeridos.",
+            "position": 0
+          },
+          {
+            "question": "¿Puedo coordinar la atención de varios trabajadores?",
+            "answer": "Comunícate con el área empresarial e indica el número de personas y los servicios de interés para consultar disponibilidad y organización de la atención.",
+            "position": 1
+          },
+          {
+            "question": "¿Dónde se consultan los resultados?",
+            "answer": "El policlínico mantiene sistemas externos de consulta. El equipo de atención te indicará el acceso correspondiente y las credenciales que debas utilizar.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Qué necesita el área empresarial para una propuesta?",
+            "answer": "Indica razón social, número de trabajadores y servicios requeridos. El equipo confirmará alcance, programación y condiciones de atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "diagnostico-por-imagenes"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Conoce nuestros servicios de diagnóstico por imágenes."
+          ],
+          "after": "Diagnóstico por imágenes para tu atención."
+        },
+        "description": {
+          "before": [
+            "Información sobre ecografías y radiografía digital en el Policlínico San Vicente."
+          ],
+          "after": "Ecografías y radiografía digital: conoce los servicios y coordina el estudio indicado."
+        },
+        "body": {
+          "before": [
+            "Los sitios del policlínico presentan servicios de ecografía y radiografía digital. Consulta con nuestro equipo el estudio solicitado y coordina la disponibilidad.\n\nLa preparación, los requisitos y la entrega de resultados se confirman para cada atención. Esta página reúne la información del servicio sin reemplazar las indicaciones del profesional de salud."
+          ],
+          "after": "Esta área reúne los servicios de ecografía y radiografía digital del policlínico. Puedes consultar las páginas de cada estudio para conocer sus opciones y solicitar información.\n\nAl coordinar, indica el nombre del estudio solicitado. El equipo confirmará su disponibilidad, los requisitos y la entrega de resultados; las indicaciones de preparación corresponden a cada examen."
+        },
+        "highlights": {
+          "before": [
+            "Ecografías\nEcografías obstétricas, abdominales, renales, prostáticas y de partes blandas\nConsulta sobre modalidades de ecografía 5D y 6D\nRadiografía digital"
+          ],
+          "after": "Ecografías\nEcografías obstétricas, abdominales, renales, prostáticas y de partes blandas\nConsulta sobre modalidades de ecografía 5D y 6D\nRadiografía digital"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información sobre ecografías y radiografía digital en el Policlínico San Vicente."
+          ],
+          "after": "Ecografías y radiografía digital: conoce los servicios y coordina el estudio indicado."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas diagnóstico por imágenes al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "ecografias"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Coordina tu estudio de ecografía."
+          ],
+          "after": "Ecografías: conoce las opciones para tu estudio."
+        },
+        "description": {
+          "before": [
+            "Consulta por las ecografías y las modalidades publicadas por el policlínico.",
+            "Consulta sobre los estudios de ecografía disponibles en el policlínico."
+          ],
+          "after": "Información sobre ecografías obstétricas, abdominales, renales, prostáticas y de partes blandas."
+        },
+        "body": {
+          "before": [
+            "El policlínico publica estudios de ecografía obstétrica, abdominal, renal, prostática y de partes blandas, además de modalidades de ecografía 5D y 6D.\n\nConsulta por el estudio específico que necesitas. Nuestro equipo te orientará sobre disponibilidad, preparación y coordinación de la atención."
+          ],
+          "after": "Los estudios presentados por el policlínico incluyen ecografía obstétrica, abdominal, renal, prostática y de partes blandas. También se mencionan ecografías pélvicas, vasculares e intervencionistas, así como modalidades 5D y 6D.\n\nConsulta por el nombre exacto del estudio indicado. Antes de acudir se deben confirmar la modalidad disponible, la preparación, el costo y las condiciones de atención."
+        },
+        "highlights": {
+          "before": [
+            "Ecografía obstétrica\nEcografía abdominal\nEcografía renal y prostática\nEcografía de partes blandas\nConsulta sobre modalidades 5D y 6D"
+          ],
+          "after": "Ecografía obstétrica\nEcografía abdominal\nEcografía renal y prostática\nEcografía de partes blandas\nConsulta sobre modalidades 5D y 6D"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Consulta por las ecografías y las modalidades publicadas por el policlínico."
+          ],
+          "after": "Información sobre ecografías obstétricas, abdominales, renales, prostáticas y de partes blandas."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas ecografías al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "radiografias"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Información para coordinar tu radiografía."
+          ],
+          "after": "Radiografía digital: coordina tu estudio."
+        },
+        "description": {
+          "before": [
+            "Solicita información sobre radiografía digital y disponibilidad de atención.",
+            "Solicita información para coordinar tu estudio de radiografía."
+          ],
+          "after": "Servicio de radiografía digital e información sobre la modalidad a domicilio mencionada por el policlínico."
+        },
+        "body": {
+          "before": [
+            "La radiografía digital forma parte de los exámenes publicados por el Policlínico San Vicente. Comunícate con nuestro equipo para confirmar el estudio solicitado y su disponibilidad.\n\nLos requisitos, indicaciones y detalles de la entrega de resultados se coordinan antes de la atención."
+          ],
+          "after": "La radiografía digital forma parte de nuestros servicios de diagnóstico. Indica al equipo el estudio solicitado para confirmar su disponibilidad y los requisitos de atención.\n\nLa información institucional también menciona toma de radiografía a domicilio. Esa modalidad requiere confirmar cobertura, condiciones y disponibilidad directamente con el policlínico."
+        },
+        "highlights": {
+          "before": [
+            "Consulta sobre radiografía digital\nCoordinación del estudio solicitado\nInformación sobre requisitos y entrega de resultados"
+          ],
+          "after": "Consulta sobre radiografía digital\nCoordinación del estudio solicitado\nInformación sobre requisitos y entrega de resultados"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Solicita información sobre radiografía digital y disponibilidad de atención."
+          ],
+          "after": "Servicio de radiografía digital e información sobre la modalidad a domicilio mencionada por el policlínico."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas radiografías al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "consultorio-dental"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Conoce las opciones para cuidar de tu sonrisa."
+          ],
+          "after": "Odontología: opciones para cuidar tu sonrisa."
+        },
+        "description": {
+          "before": [
+            "Información sobre los servicios odontológicos publicados por el Policlínico San Vicente.",
+            "Información sobre nuestros servicios de atención odontológica."
+          ],
+          "after": "Consulta los tratamientos odontológicos, la profilaxis y las opciones de rehabilitación dental."
+        },
+        "body": {
+          "before": [
+            "El consultorio dental del policlínico presenta servicios de atención odontológica, desde profilaxis hasta tratamientos de ortodoncia y endodoncia.\n\nConsulta con el equipo para confirmar la disponibilidad de cada servicio. El profesional determina el tratamiento y sus condiciones después de la evaluación correspondiente."
+          ],
+          "after": "El consultorio dental presenta servicios de extracciones, obturaciones, profilaxis, blanqueamiento, endodoncia y ortodoncia. También incluye puentes fijos y prótesis removibles, parciales o completas.\n\nLa evaluación odontológica permite definir el tratamiento y sus condiciones. Consulta la disponibilidad del procedimiento de tu interés antes de coordinar tu atención."
+        },
+        "highlights": {
+          "before": [
+            "Extracciones dentales\nObturaciones con luz halógena\nPuentes fijos de porcelana o cuocron\nPrótesis removibles, parciales o completas\nOrtodoncia (brackets)\nEndodoncia\nBlanqueamiento dental\nProfilaxis dental"
+          ],
+          "after": "Extracciones dentales\nObturaciones con luz halógena\nPuentes fijos de porcelana o cuocron\nPrótesis removibles, parciales o completas\nOrtodoncia (brackets)\nEndodoncia\nBlanqueamiento dental\nProfilaxis dental"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información sobre los servicios odontológicos publicados por el Policlínico San Vicente."
+          ],
+          "after": "Consulta los tratamientos odontológicos, la profilaxis y las opciones de rehabilitación dental."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas consultorio dental al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "atencion-a-domicilio"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Consulta por análisis clínicos a domicilio."
+          ],
+          "after": "Análisis clínicos a domicilio, previa coordinación."
+        },
+        "description": {
+          "before": [
+            "Coordina información sobre cobertura y disponibilidad de análisis clínicos a domicilio.",
+            "Consulta los servicios, la cobertura y la disponibilidad de atención a domicilio."
+          ],
+          "after": "Consulta la cobertura de toma de muestras a domicilio y las otras modalidades publicadas."
+        },
+        "body": {
+          "before": [
+            "El servicio a domicilio publicado por el policlínico corresponde a análisis clínicos. Consulta si el examen que necesitas puede coordinarse bajo esta modalidad.\n\nLa cobertura, la fecha y las indicaciones se confirman con el equipo antes de realizar la atención. Al enviar el formulario, evita incluir resultados médicos u otra información clínica sensible."
+          ],
+          "after": "La modalidad a domicilio comprende la coordinación de análisis clínicos fuera del establecimiento. Indica tu distrito y dirección de referencia para consultar la cobertura, la disponibilidad y los requisitos del examen.\n\nLas publicaciones institucionales también mencionan radiografía digital con toma a domicilio. Confirma esa modalidad por separado; la solicitud web no reserva una visita ni implica que todos los servicios se realicen en casa."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de disponibilidad por zona\nCoordinación de análisis clínicos a domicilio\nConfirmación de fecha e indicaciones con el equipo"
+          ],
+          "after": "Consulta de disponibilidad por zona\nCoordinación de análisis clínicos a domicilio\nConfirmación de fecha e indicaciones con el equipo"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Coordina información sobre cobertura y disponibilidad de análisis clínicos a domicilio."
+          ],
+          "after": "Consulta la cobertura de toma de muestras a domicilio y las otras modalidades publicadas."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿La atención a domicilio incluye cualquier servicio médico?",
+            "answer": "La información recuperada corresponde a análisis clínicos a domicilio. Consulta directamente si necesitas una modalidad diferente.",
+            "position": 0
+          },
+          {
+            "question": "¿Mi solicitud reserva la visita?",
+            "answer": "No. Primero se registra tu consulta y el equipo debe confirmar cobertura, disponibilidad y condiciones de atención.",
+            "position": 1
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Qué servicios puedo coordinar en casa?",
+            "answer": "Consulta la toma de muestras de laboratorio y confirma por separado la radiografía a domicilio mencionada por el policlínico. La cobertura y disponibilidad deben acordarse antes de la visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "salud-asistencial"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Atención médica para ti y tu familia."
+          ],
+          "after": "Salud asistencial para ti y tu familia."
+        },
+        "description": {
+          "before": [
+            "Consulta médica general y atención por especialidades en el Policlínico San Vicente."
+          ],
+          "after": "Consulta médica general, atención ginecológica y seguimiento médico en San Vicente de Cañete."
+        },
+        "body": {
+          "before": [
+            "La salud asistencial reúne los servicios médicos dirigidos a las personas y sus familias. El policlínico publica consultas médicas generales, atención ginecológica y seguimiento de enfermedades como parte de esta área.\n\nExplora el directorio de especialidades y consulta disponibilidad antes de coordinar tu atención. Las decisiones sobre estudios y tratamientos corresponden al profesional de salud."
+          ],
+          "after": "La salud asistencial reúne consultas médicas generales y atención por especialidades. La oferta institucional menciona atención ginecológica, planificación familiar y control y seguimiento de enfermedades.\n\nConsulta las especialidades y coordina el servicio que necesitas. Los estudios, tratamientos y controles se definen con el profesional de salud según cada evaluación."
+        },
+        "highlights": {
+          "before": [
+            "Consultas médicas generales\nDirectorio de especialidades médicas\nAtención ginecológica y planificación familiar\nConsulta sobre control y seguimiento de enfermedades"
+          ],
+          "after": "Consultas médicas generales\nDirectorio de especialidades médicas\nAtención ginecológica y planificación familiar\nConsulta sobre control y seguimiento de enfermedades"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Consulta médica general y atención por especialidades en el Policlínico San Vicente."
+          ],
+          "after": "Consulta médica general, atención ginecológica y seguimiento médico en San Vicente de Cañete."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas salud asistencial al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "electrocardiograma"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Consulta por tu electrocardiograma."
+          ],
+          "after": "Electrocardiograma: información para tu examen."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de electrocardiograma en el policlínico."
+          ],
+          "after": "Estudio que registra la actividad eléctrica del corazón; consulta disponibilidad e indicaciones."
+        },
+        "body": {
+          "before": [
+            "Electrocardiograma está incluido en los exámenes publicados por el Policlínico San Vicente. Consulta con nuestro equipo la disponibilidad del servicio y los requisitos para coordinar tu atención.\n\nSi tu consulta corresponde a una evaluación ocupacional, indica el nombre de tu empresa al contactar al equipo. Las indicaciones específicas se confirman antes de la atención."
+          ],
+          "after": "El electrocardiograma registra la actividad eléctrica del corazón. Forma parte de los exámenes presentados por el Policlínico San Vicente.\n\nPara coordinarlo, indica si tu solicitud es individual o está vinculada a una evaluación ocupacional. Confirma los requisitos y la entrega del informe; su interpretación corresponde al profesional de salud."
+        },
+        "highlights": {
+          "before": [
+            "Consulta sobre electrocardiograma\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+          ],
+          "after": "Consulta sobre electrocardiograma\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de electrocardiograma en el policlínico."
+          ],
+          "after": "Estudio que registra la actividad eléctrica del corazón; consulta disponibilidad e indicaciones."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas electrocardiograma al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "espirometria"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Coordina tu evaluación de función pulmonar."
+          ],
+          "after": "Espirometría: evaluación de la función pulmonar."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de espirometría en el policlínico."
+          ],
+          "after": "Prueba de función pulmonar disponible para consulta individual o coordinación empresarial."
+        },
+        "body": {
+          "before": [
+            "Espirometría está incluido en los exámenes publicados por el Policlínico San Vicente. Consulta con nuestro equipo la disponibilidad del servicio y los requisitos para coordinar tu atención.\n\nSi tu consulta corresponde a una evaluación ocupacional, indica el nombre de tu empresa al contactar al equipo. Las indicaciones específicas se confirman antes de la atención."
+          ],
+          "after": "La espirometría es una prueba de función pulmonar incluida en la oferta del policlínico. Consulta con el equipo cómo coordinar el examen y qué indicaciones debes seguir.\n\nSi forma parte de una evaluación ocupacional, indica la empresa y el requerimiento correspondiente. La preparación específica y las condiciones del estudio se confirman antes de la atención."
+        },
+        "highlights": {
+          "before": [
+            "Consulta sobre espirometría\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+          ],
+          "after": "Consulta sobre espirometría\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de espirometría en el policlínico."
+          ],
+          "after": "Prueba de función pulmonar disponible para consulta individual o coordinación empresarial."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas espirometría al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "audiometria"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Conoce el servicio de audiometría."
+          ],
+          "after": "Audiometría: coordina tu evaluación auditiva."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de audiometría en el policlínico."
+          ],
+          "after": "Evaluación de la audición y coordinación del examen para personas o empresas."
+        },
+        "body": {
+          "before": [
+            "Audiometría está incluido en los exámenes publicados por el Policlínico San Vicente. Consulta con nuestro equipo la disponibilidad del servicio y los requisitos para coordinar tu atención.\n\nSi tu consulta corresponde a una evaluación ocupacional, indica el nombre de tu empresa al contactar al equipo. Las indicaciones específicas se confirman antes de la atención."
+          ],
+          "after": "La audiometría permite evaluar la audición y está incluida entre los exámenes del policlínico. Puedes consultar su disponibilidad como atención individual o dentro de una coordinación empresarial.\n\nIndica el servicio requerido al comunicarte. Nuestro equipo confirmará los requisitos, las indicaciones previas y las condiciones de entrega de resultados."
+        },
+        "highlights": {
+          "before": [
+            "Consulta sobre audiometría\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+          ],
+          "after": "Consulta sobre audiometría\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de audiometría en el policlínico."
+          ],
+          "after": "Evaluación de la audición y coordinación del examen para personas o empresas."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas audiometría al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "psicosensometria"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Consulta por la evaluación psicosensométrica."
+          ],
+          "after": "Evaluación psicosensométrica para tu requerimiento."
+        },
+        "description": {
+          "before": [
+            "Información y coordinación de psicosensometría en el policlínico."
+          ],
+          "after": "Consulta el alcance, los requisitos y la disponibilidad de la evaluación psicosensométrica."
+        },
+        "body": {
+          "before": [
+            "Psicosensometría está incluido en los exámenes publicados por el Policlínico San Vicente. Consulta con nuestro equipo la disponibilidad del servicio y los requisitos para coordinar tu atención.\n\nSi tu consulta corresponde a una evaluación ocupacional, indica el nombre de tu empresa al contactar al equipo. Las indicaciones específicas se confirman antes de la atención."
+          ],
+          "after": "El policlínico incluye la evaluación psicosensométrica en su oferta de exámenes. Consulta su alcance y confirma si corresponde al requerimiento de tu organización.\n\nIndica la empresa o el motivo de la solicitud al coordinar. El equipo te informará los componentes disponibles, la documentación requerida y las condiciones de atención; esta página no acredita una autorización para un trámite específico."
+        },
+        "highlights": {
+          "before": [
+            "Consulta sobre psicosensometría\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+          ],
+          "after": "Consulta sobre psicosensometría\nConfirmación de disponibilidad e indicaciones\nCoordinación de atención individual o empresarial"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Información y coordinación de psicosensometría en el policlínico."
+          ],
+          "after": "Consulta el alcance, los requisitos y la disponibilidad de la evaluación psicosensométrica."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo solicito una cita?",
+            "answer": "Completa tus datos y el servicio de interés. El envío registra una solicitud; nuestro equipo debe confirmar la disponibilidad y coordinar contigo la atención.",
+            "position": 0
+          },
+          {
+            "question": "¿Dónde se realiza la atención?",
+            "answer": "El policlínico se encuentra en Av. Mariscal Benavides N°138, San Vicente de Cañete. Confirma los detalles de tu visita antes de acudir.",
+            "position": 1
+          },
+          {
+            "question": "¿Puedo conocer el costo antes de atenderme?",
+            "answer": "Sí. Consulta por teléfono o mediante el formulario las condiciones y el precio del servicio. El formulario no realiza cobros ni confirma reservas automáticamente.",
+            "position": 2
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas psicosensometría al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "service",
+      "lookup": {
+        "slug": "descarte-covid-19"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Información sobre descarte de COVID-19."
+          ],
+          "after": "Consulta por pruebas de descarte de COVID-19."
+        },
+        "description": {
+          "before": [
+            "Consulta las opciones y disponibilidad de descarte de COVID-19 publicadas por el policlínico."
+          ],
+          "after": "Confirma directamente con el policlínico qué prueba y modalidad se encuentran disponibles."
+        },
+        "body": {
+          "before": [
+            "El descarte de COVID-19 está incluido en los exámenes médicos publicados por el policlínico. Comunícate con el equipo para confirmar la modalidad, disponibilidad, indicaciones y condiciones de atención."
+          ],
+          "after": "El descarte de COVID-19 figura entre los exámenes de las publicaciones institucionales. Su inclusión en esta página no confirma una modalidad de prueba ni su disponibilidad actual.\n\nComunícate con el equipo antes de acudir para consultar las opciones, los requisitos y la entrega de resultados. No se publican tiempos de entrega ni características de pruebas que el policlínico no haya confirmado."
+        },
+        "highlights": {
+          "before": [
+            "Consulta de modalidades de prueba\nCoordinación de disponibilidad\nOrientación sobre requisitos y resultados"
+          ],
+          "after": "Consulta de modalidades de prueba\nCoordinación de disponibilidad\nOrientación sobre requisitos y resultados"
+        },
+        "seo_description": {
+          "before": [
+            "",
+            "Consulta las opciones y disponibilidad de descarte de COVID-19 publicadas por el policlínico."
+          ],
+          "after": "Confirma directamente con el policlínico qué prueba y modalidad se encuentran disponibles."
+        }
+      },
+      "faq": {
+        "before": [
+          {
+            "question": "¿Cómo consulto la disponibilidad?",
+            "answer": "Contacta al equipo del policlínico para confirmar la prueba disponible y coordinar las indicaciones específicas.",
+            "position": 0
+          }
+        ],
+        "after": [
+          {
+            "question": "¿Cómo coordino esta atención?",
+            "answer": "Indica que necesitas descarte de covid-19 al comunicarte con el policlínico. El equipo confirmará profesional o estudio, disponibilidad y condiciones antes de tu visita.",
+            "position": 0
+          },
+          {
+            "question": "¿Qué información debo enviar?",
+            "answer": "Comparte únicamente tu nombre y un medio de contacto. Si tienes un requerimiento empresarial, añade la razón social. No envíes historias clínicas ni resultados por el formulario público.",
+            "position": 1
+          },
+          {
+            "question": "¿La solicitud confirma mi atención?",
+            "answer": "El envío registra una solicitud de contacto. El equipo debe confirmar contigo la fecha, el costo y las condiciones; no se realiza ningún cobro por este formulario.",
+            "position": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "institution",
+      "lookup": {
+        "page__slug": "nosotros",
+        "key": "presentacion"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Quiénes somos"
+          ],
+          "after": "Quiénes somos"
+        },
+        "body": {
+          "before": [
+            "Somos una empresa especializadaen servicio de salud ocupacional. Desde sus inicios, el Policlínico San Vicente persigue un fin altruista orientado al servicio de la humanidad, valorando la vida y brindando los mejores servicios de salud a precios accesibles.\nContamos con los recursos que nos permiten brindar un servicio especializado, eficiente, versátil y oportuno. La experiencia ganada nos permite adaptar nuestros conocimientos y servicios a las necesidades de cada cliente.\nTenemos altos estándares de calidad y cumplimiento, gracias a que contamos con un sta de profesionales de alto nivel con experiencia laborando en empresas de renombre del medio, además de la innovación tecnológica con la que contamos, que incluye equipos de última generación en todas las especialidades médicas que ofrecemos; los cuales se encuentran debidamente certificados y calibrados. De esta forma garantizamos a nuestros clientes atención del más alto nivel."
+          ],
+          "after": "Somos el Policlínico San Vicente, una institución que reúne salud ocupacional, salud asistencial y laboratorio clínico en San Vicente de Cañete. Acompañamos la atención de personas, familias y empresas.\nNuestro equipo coordina los servicios según las necesidades de cada consulta y los requerimientos de las organizaciones. Buscamos que encuentres información clara, conozcas las opciones de atención y puedas comunicarte de forma sencilla con el policlínico.\nEn este sitio puedes conocer al equipo médico, explorar las especialidades y los servicios, consultar la documentación institucional y solicitar la coordinación de tu atención."
+        }
+      }
+    },
+    {
+      "model": "institution",
+      "lookup": {
+        "page__slug": "nosotros",
+        "key": "historia"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Nuestra historia"
+          ],
+          "after": "Nuestra historia"
+        },
+        "body": {
+          "before": [
+            "Policlínico San Vicente fue fundado en 2007 y se encuentra ubicado en Av. Mariscal Benavides N°138, San Vicente de Cañete. Sus principales áreas de atención son salud ocupacional, salud asistencial y laboratorio clínico.",
+            "El Policlínico San Vicente desarrolla su atención en Av. Mariscal Benavides N°138, San Vicente de Cañete. Su información institucional reúne salud ocupacional, salud asistencial y laboratorio clínico.\nNuestro archivo conserva las publicaciones históricas y los documentos de la institución. Las fechas de trayectoria se encuentran en revisión para presentar una referencia única confirmada por el policlínico."
+          ],
+          "after": "El Policlínico San Vicente desarrolla su atención en Av. Mariscal Benavides N°138, San Vicente de Cañete. Su información institucional reúne salud ocupacional, salud asistencial y laboratorio clínico.\nConoce a las personas que forman parte del equipo y consulta los servicios disponibles para coordinar tu atención o la de tu organización."
+        }
+      }
+    },
+    {
+      "model": "institution",
+      "lookup": {
+        "page__slug": "nosotros",
+        "key": "gestion-digital"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Gestión digital"
+          ],
+          "after": "Accesos digitales para continuar tu atención"
+        },
+        "body": {
+          "before": [
+            "Contamos con Software Ocupacional Digitalizado que nos ayuda a entregar los resultados a las Empresas de manera rápida y eficaz.\nCertificados Digitalizados100%\nEstadisticas de resultados 90%\nSeguimiento de atención del paciente 75%\nEntrega de resultados personalizado55%"
+          ],
+          "after": "El policlínico cuenta con portales para el acceso a resultados. El equipo de atención indica el sistema y las credenciales correspondientes a cada paciente, profesional o empresa.\nUtiliza el acceso indicado por el policlínico. Si necesitas orientación, comunícate con el equipo; no compartas contraseñas ni resultados médicos en el formulario público."
+        }
+      }
+    },
+    {
+      "model": "institution",
+      "lookup": {
+        "page__slug": "contacto",
+        "key": "horarios"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Horarios publicados"
+          ],
+          "after": "Horarios de atención"
+        },
+        "body": {
+          "before": [
+            "Atención in house: lunes a domingo, 7:00 a. m. a 7:00 p. m.\nConsultas médicas: lunes a domingo, 7:00 a. m. a 8:00 p. m.\nAnálisis clínicos a domicilio: lunes a domingo, 8:00 a. m. a 8:00 p. m.\nConfirma con el equipo el horario que corresponde al servicio que necesitas.",
+            "Confirma con nuestro equipo el horario del servicio, la disponibilidad y las indicaciones antes de acudir. Las consultas, el laboratorio y las modalidades a domicilio pueden requerir coordinaciones diferentes.\nCitas e información: 922 713 812. Atención a empresas: 972 806 213. Central: (01) 589 2018."
+          ],
+          "after": "Lunes a viernes de 7:00 a. m. a 8:00 p. m.\nSábados de 7:00 a. m. a 7:00 p. m.\nCoordina la disponibilidad de cada servicio por WhatsApp o teléfono antes de acudir."
+        }
+      }
+    },
+    {
+      "model": "institution",
+      "lookup": {
+        "page__slug": "resultados",
+        "key": "consulta-online"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Consulta en línea"
+          ],
+          "after": "Orientación para tu acceso"
+        },
+        "body": {
+          "before": [
+            "«Accedea la atención médica desde la comodidad de tu hogar u oficina con nuestras consultas en línea. Nuestro servicio te ofrece conveniencia y accesibilidad, permitiéndote programar citas flexibles que se adapten a tu horario.\"\nConsulta en línea con tu DNI\nAccesibilidad\nConsulta a profesionales de la salud calificados de manera rápida y sencilla, sin importar tu ubicación geográfica.\nConveniencia\nAccede a la atención médica desde la comodidad de tu hogar u oficina, eliminando la necesidad de desplazamientos.\nConfidencialidad\nDisfruta de consultas privadas y seguras, protegiendo tu información médica y garantizando la confidencialidad de tus datos.\nSeguridad\nUtiliza plataformas y tecnologías seguras que protejan tus datos y garanticen una experiencia de consulta en línea sin riesgos."
+          ],
+          "after": "Si necesitas identificar el portal correcto o consultar tus credenciales, comunícate con el equipo del policlínico. Los accesos publicados se abren en los sistemas externos correspondientes. No se utiliza esta página para registrar historias clínicas ni para confirmar una atención en línea."
+        }
+      }
+    },
+    {
+      "model": "source_section",
+      "lookup": {
+        "service__slug": "ecografias",
+        "key": "modalidades-originales"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Ecografías y pruebas"
+          ],
+          "after": "Antes de coordinar una modalidad"
+        },
+        "body": {
+          "before": [
+            "El sitio del policlínico también publica las modalidades de ecografía pélvica, vascular e intervencionista, además de ecografía de partes blandas. Consulta por el estudio indicado para coordinar su disponibilidad."
+          ],
+          "after": "Al consultar, comparte el nombre exacto de la ecografía indicada. Confirma la modalidad disponible, los requisitos de preparación y si necesitas presentar una orden o informe previo."
+        }
+      }
+    },
+    {
+      "model": "source_section",
+      "lookup": {
+        "service__slug": "radiografias",
+        "key": "modalidad-domicilio"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Radiografía digital a domicilio"
+          ],
+          "after": "Coordinación de radiografía a domicilio"
+        },
+        "body": {
+          "before": [
+            "El sitio principal publica «Radiografía digital, toma a domicilio». Consulta con el equipo las condiciones y cobertura de esta modalidad antes de coordinarla."
+          ],
+          "after": "Consulta la disponibilidad y la cobertura para el estudio indicado. La modalidad a domicilio requiere confirmar dirección, condiciones y organización de la atención con el equipo."
+        }
+      }
+    },
+    {
+      "model": "source_section",
+      "lookup": {
+        "service__slug": "atencion-a-domicilio",
+        "key": "modalidades-origen"
+      },
+      "fields": {
+        "heading": {
+          "before": [
+            "Servicios en casa"
+          ],
+          "after": "Cómo consultar la cobertura"
+        },
+        "body": {
+          "before": [
+            "Las publicaciones originales incluyen «Servicio in house», análisis clínicos a domicilio y la mención de radiografía digital con toma a domicilio. Cada modalidad requiere coordinación de cobertura, horario y disponibilidad con el policlínico."
+          ],
+          "after": "Indica tu distrito, dirección y el servicio solicitado. El equipo revisará la cobertura y la posibilidad de atención; la solicitud no confirma una visita ni sustituye las indicaciones para tu examen."
+        }
+      }
+    },
+    {
+      "model": "source_section",
+      "lookup": {
+        "service__slug": "ginecologia",
+        "key": "ginecologia-original"
+      },
+      "fields": {
+        "body": {
+          "before": [
+            "La ginecología,o gineco-obstetricia es la especialidad médico quirúrgica dedicada al estudio del aparato reproductor femenino, las hormonas que regulan su funcionamiento, el embarazo y el puerperio.\nAunque estés completamente sana y no tengas ningún síntoma, es importante que te realices controles de ginecología, principalmente para realizar algunos estudios de rutina que pueden detectar precozmente algunas enfermedades, como alteraciones en las células del cuello uterino y el cáncer de mama."
+          ],
+          "after": "La ginecología, o gineco-obstetricia es la especialidad médico quirúrgica dedicada al estudio del aparato reproductor femenino, las hormonas que regulan su funcionamiento, el embarazo y el puerperio.\nAunque estés completamente sana y no tengas ningún síntoma, es importante que te realices controles de ginecología, principalmente para realizar algunos estudios de rutina que pueden detectar precozmente algunas enfermedades, como alteraciones en las células del cuello uterino y el cáncer de mama."
+        }
+      }
+    }
+  ]
+}

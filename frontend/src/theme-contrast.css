@@ -1,0 +1,47 @@
+/* Contraste de textos: paletas de lectura independientes para cada tema. */
+html:not([data-theme="dark"]) #approved-design{--cyan:#00717d;--muted:#43526b;--gold:#82601c}
+html:not([data-theme="dark"]) #approved-design .occupational-list span{color:#304362}
+html:not([data-theme="dark"]) #approved-design .occupational-list svg{color:#00717d}
+html[data-theme="dark"] #approved-design .occupational-list span{color:#e0eafa}
+html[data-theme="dark"] #approved-design .occupational-list svg{color:#79dfdc}
+html:not([data-theme="dark"]) #approved-design :is(.accred-request-link,.facility-actions>a:last-child){color:#283c66;border-color:#7083a1}
+html:not([data-theme="dark"]) #approved-design .page-callout .container>div:last-child>a:not(.btn){color:#304362}
+#approved-design .footer-legal nav>a:not(.btn){color:#cbd7ed}
+#approved-design .footer-legal nav>a:not(.btn):hover{color:#8de8df}
+#approved-design .footer-copyright span:last-child{color:#aab9d4}
+#approved-design .home-page .offer-links .offer-whatsapp{background:#087b54;color:#fff}
+html[data-theme="dark"] #approved-design .btn-occupational{background:#087783;color:#fff}
+html[data-theme="dark"] #approved-design .quality-stamp{background:#13626d;color:#fff}
+html[data-theme="dark"] #approved-design .sv-specialty-help strong{color:#edf3ff}
+html[data-theme="dark"] #approved-design .management-visual>div{background:#182b43;border:1px solid #475872}
+html[data-theme="dark"] #approved-design .management-visual>div span{color:#c1d0e6}
+html[data-theme="dark"] #approved-design .management-visual>div strong{color:#f0f5ff}
+html[data-theme="dark"] #approved-design .home-page .numbers{background:#162b40}
+html[data-theme="dark"] #approved-design .home-page .number-grid :is(strong,span){color:#e5f0ff;opacity:1}
+html[data-theme="dark"] #approved-design :is(.offers-heading>a,.results-actions>a:not(.btn),.contact-pro-secondary-facebook,.accred-card-toggle,.related-services small,.directory-card>strong,.btn-ghost){color:#b6c3ff}
+html[data-theme="dark"] #approved-design .connected-service-information details p{color:#c0cee3}
+html[data-theme="dark"] #approved-design .accred-notice strong{color:#f2dca3}
+html[data-theme="dark"] #legacy-design .other-portals{background:#17253a;border-color:#3b4e68}
+html[data-theme="dark"] #legacy-design .other-portals p{color:#c3d1e6}
+html[data-theme="dark"] #legacy-design .other-portals a{color:#9edfdc}
+html:not([data-theme="dark"]) #legacy-design .other-portals a{color:#075d69}
+html[data-theme="dark"] #legacy-design .directory-tools{background:#17253a;color:#c3d1e6}
+html[data-theme="dark"] #legacy-design .directory-tools :is(label,span){color:#c3d1e6}
+html[data-theme="dark"] #approved-design .detail-sidebar :is(h3,h4,strong){color:#edf3ff}
+html[data-theme="dark"] #approved-design :is(.detail-call,.detail-close){color:#e1ecff;border-color:#475b78}
+html[data-theme="dark"] #approved-design .detail-faq summary{color:#e1ecff}
+html[data-theme="dark"] #approved-design .detail-intro>a{color:#8ee1de}
+/* Ajustes finales de enlaces y superficies detectados al recorrer las subpáginas. */
+:root[data-theme="dark"] #approved-design .result-progress-item strong{color:#edf3ff}
+:root[data-theme="dark"] #approved-design .connected-service-information :is(p,details,details p){color:#c6d4e8}
+:root[data-theme="dark"] #legacy-design .other-portals p{color:#c6d4e8}
+:root[data-theme="dark"] #legacy-design .other-portals a{color:#a4e4df}
+:root[data-theme="dark"] #approved-design .page-callout{background:linear-gradient(110deg,#19283f,#173943)}
+:root[data-theme="dark"] #approved-design .page-callout :is(p,.eyebrow){color:#cce6ed}
+:root[data-theme="dark"] #approved-design .page-callout .container>div:last-child>a:not(.btn){color:#cce6ed}
+:root[data-theme="dark"] #approved-design .service-card>a,
+:root[data-theme="dark"] #approved-design .offer-links>a:not(.offer-whatsapp){color:#b9c7ff}
+:root[data-theme="dark"] #approved-design .medical-directory-card>a{background:#41489d;color:#fff}
+html:not([data-theme="dark"]) #approved-design :is(.directory-hero,.individual-hero) .eyebrow{color:#07525f}
+:root[data-theme="dark"] #approved-design .benefit-grid strong{color:#edf3ff}
+:root[data-theme="dark"] #approved-design .digital-access strong{color:#edf3ff}

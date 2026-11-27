@@ -1,0 +1,242 @@
+/* Vicente: interfaz aislada para evitar herencias de formularios, header y footer. */
+#approved-design .vicente-chat{position:fixed;left:24px;bottom:22px;z-index:100;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink)}
+#approved-design .vicente-chat *{box-sizing:border-box}
+#approved-design .vicente-chat .vc-panel{position:absolute;left:0;bottom:72px;width:min(450px,calc(100vw - 32px));height:min(760px,calc(100dvh - 118px));display:flex;flex-direction:column;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--white);box-shadow:0 24px 80px #071b3d33;animation:vc-open .25s ease both}
+#approved-design .vicente-chat .vc-header{position:relative;inset:auto;height:auto;min-height:0;display:flex;gap:12px;align-items:center;padding:18px 20px;background:linear-gradient(115deg,#102e56,#0a536f);color:#fff;border:0;box-shadow:none;backdrop-filter:none;z-index:auto}
+#approved-design .vicente-chat .vc-header>div{flex:1;min-width:0}
+#approved-design .vicente-chat .vc-header h2{color:#fff;font-size:20px;font-weight:750;line-height:1.2;letter-spacing:-.02em;margin:0}
+#approved-design .vicente-chat .vc-header p{font-size:11px;line-height:1.5;color:#d6ecf8;margin:4px 0 0}
+#approved-design .vicente-chat .vc-header>button{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;border:1px solid #ffffff35;border-radius:50%;background:#ffffff10;color:#fff;cursor:pointer}
+#approved-design .vicente-chat .vc-brand-avatar{position:relative;display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:linear-gradient(140deg,#dcf8ff,#a5e9e6);color:#123d5f;font-size:27px;font-weight:800;letter-spacing:-.06em;box-shadow:0 3px 10px #001a3024}
+#approved-design .vicente-chat .vc-brand-avatar>svg{position:absolute;right:2px;bottom:3px;width:13px;height:13px;color:#078795}
+#approved-design .vicente-chat .vc-brand-small{width:22px;height:22px;flex-basis:22px;border-radius:7px;font-size:14px;box-shadow:none}
+#approved-design .vicente-chat .vc-brand-small>svg{width:8px;height:8px;right:0;bottom:0}
+#approved-design .vicente-chat .vc-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 20px;background:var(--surface);border-bottom:1px solid var(--line);font-size:10px;color:var(--muted)}
+#approved-design .vicente-chat .vc-toolbar>span{display:flex;align-items:center;gap:7px}
+#approved-design .vicente-chat .vc-toolbar i{width:6px;height:6px;border-radius:50%;background:var(--cyan)}
+#approved-design .vicente-chat .vc-toolbar button{padding:3px 0;background:none;border:0;color:var(--muted);font-size:10px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#approved-design .vicente-chat .vc-tabs{position:static;inset:auto;display:flex;align-items:stretch;flex-direction:row;gap:0;width:auto;height:auto;min-height:0;padding:0 20px;margin:0;background:var(--white);border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;transform:none;opacity:1;visibility:visible}
+#approved-design .vicente-chat .vc-tabs button{display:flex;align-items:center;justify-content:center;gap:7px;flex:1;min-height:40px;padding:8px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font-size:11px;cursor:pointer}
+#approved-design .vicente-chat .vc-tabs button[aria-pressed=true]{color:var(--cyan);border-color:var(--cyan);font-weight:700}
+#approved-design .vicente-chat .vc-tabs button>span{display:grid;place-items:center;background:var(--cyan-soft);color:var(--cyan);min-width:18px;height:18px;border-radius:5px;font-size:10px}
+#approved-design .vicente-chat .vc-body{min-height:0;flex:1;overflow-y:auto;overflow-x:hidden;padding:22px 20px;background:linear-gradient(170deg,var(--white) 40%,var(--surface));overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#a6c3d4 transparent}
+#approved-design .vicente-chat .vc-welcome{margin-bottom:22px}
+#approved-design .vicente-chat .vc-welcome>span{font-size:9px;color:var(--cyan);font-weight:750;letter-spacing:.12em}
+#approved-design .vicente-chat .vc-welcome h3{font-size:27px;line-height:1.23;color:var(--ink);margin:9px 0 10px;letter-spacing:-.035em;font-weight:750}
+#approved-design .vicente-chat .vc-welcome h3 em{font-style:normal;color:var(--cyan)}
+#approved-design .vicente-chat .vc-welcome p{font-size:13px;color:var(--muted);line-height:1.6;margin:0;max-width:360px}
+#approved-design .vicente-chat .vc-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+#approved-design .vicente-chat .vc-section-title strong{font-size:12px;font-weight:650;color:var(--ink)}
+#approved-design .vicente-chat .vc-section-title>span{font-size:10px;color:var(--muted)}
+#approved-design .vicente-chat .vc-quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#approved-design .vicente-chat .vc-quick{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;min-height:132px;padding:16px;border:1px solid var(--line);border-radius:17px;background:var(--white);text-align:left;cursor:pointer;box-shadow:0 3px 12px #132d5105;transition:transform .2s,border-color .2s,box-shadow .2s}
+#approved-design .vicente-chat .vc-quick:hover{transform:translateY(-3px);border-color:var(--cyan);box-shadow:0 8px 18px #16365312}
+#approved-design .vicente-chat .vc-quick-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;color:#3156ae;background:#edf1ff}
+#approved-design .vicente-chat .vc-quick-especialidades .vc-quick-icon{color:#00808c;background:#e3f6f4}
+#approved-design .vicente-chat .vc-quick-resultados .vc-quick-icon{color:#5c4aa2;background:#f1edfa}
+#approved-design .vicente-chat .vc-quick-ubicacion .vc-quick-icon{color:#16815f;background:#e7f6ee}
+#approved-design .vicente-chat .vc-quick-text{display:block;min-width:0;padding-right:8px}
+#approved-design .vicente-chat .vc-quick strong{display:block;color:var(--ink);font-size:13px;line-height:1.35;font-weight:700}
+#approved-design .vicente-chat .vc-quick small{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.5}
+#approved-design .vicente-chat .vc-quick-arrow{position:absolute;right:12px;top:26px;color:var(--muted)}
+#approved-design .vicente-chat .vc-more-toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:40px;margin-top:10px;padding:8px 2px;border:0;background:transparent;color:var(--cyan);font-size:12px;font-weight:600;cursor:pointer}
+#approved-design .vicente-chat .vc-more-topics{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px;animation:vc-open .2s ease}
+#approved-design .vicente-chat .vc-more-topics button{display:flex;justify-content:space-between;align-items:center;gap:5px;min-height:42px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--ink);font-size:11px;text-align:left;cursor:pointer}
+#approved-design .vicente-chat .vc-human-contact{display:flex;align-items:flex-start;gap:11px;padding:15px;margin-top:10px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}
+#approved-design .vicente-chat .vc-wa-symbol{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:#e3f5ec;color:#138653}
+#approved-design .vicente-chat .vc-human-contact strong{display:block;color:var(--ink);font-size:12px;line-height:1.5}
+#approved-design .vicente-chat .vc-human-contact p{margin:3px 0 10px;font-size:11px;line-height:1.5;color:var(--muted)}
+#approved-design .vicente-chat .vc-human-contact a{display:inline-flex;align-items:center;gap:14px;color:#087a4b;font-size:12px;font-weight:700;min-height:25px}
+#approved-design .vicente-chat .vc-conversation-label{display:flex;justify-content:space-between;gap:8px;padding-bottom:15px;margin-bottom:4px;border-bottom:1px solid var(--line);color:var(--muted);font-size:11px}
+#approved-design .vicente-chat .vc-conversation-label small{font-size:10px}
+#approved-design .vicente-chat .vc-message{margin:18px 0;animation:vc-open .2s ease both}
+#approved-design .vicente-chat .vc-message-byline{display:flex;align-items:center;gap:7px;margin-bottom:7px;font-size:11px;color:var(--muted)}
+#approved-design .vicente-chat .vc-message-byline strong{font-size:11px;font-weight:650;color:var(--ink)}
+#approved-design .vicente-chat .vc-message-byline time{margin-left:auto;font-size:10px}
+#approved-design .vicente-chat .vc-message>p{margin:0;padding:14px 15px;border:1px solid var(--line);border-radius:4px 15px 15px;background:var(--white);color:var(--ink);font-size:13px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
+#approved-design .vicente-chat .vc-message-user{margin-left:30px}
+#approved-design .vicente-chat .vc-message-user>p{border:0;border-radius:15px 4px 15px 15px;background:#e8f2f8;color:#1a415f}
+#approved-design .vicente-chat .vc-message-user .vc-message-byline{justify-content:flex-end}
+#approved-design .vicente-chat .vc-message-user .vc-message-byline time{margin:0}
+#approved-design .vicente-chat .vc-next-step{padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--surface);margin-top:18px}
+#approved-design .vicente-chat .vc-next-step-label{display:block;font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--muted);margin-bottom:10px}
+#approved-design .vicente-chat .vc-section-link{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:36px;color:var(--cyan);font-size:12px;font-weight:600;margin-bottom:9px}
+#approved-design .vicente-chat .vc-whatsapp-action{display:flex;align-items:center;justify-content:center;gap:10px;min-height:42px;padding:10px 12px;background:#117b50;color:#fff;border-radius:10px;font-size:12px;font-weight:650}
+#approved-design .vicente-chat .vc-whatsapp-action svg{width:18px;height:18px}
+#approved-design .vicente-chat .vc-next-step>p{font-size:10px;line-height:1.5;color:var(--muted);margin:9px 0 0}
+#approved-design .vicente-chat .vc-ended{padding-top:15px;text-align:center}
+#approved-design .vicente-chat .vc-ended>span{font-size:12px;color:var(--muted)}
+#approved-design .vicente-chat .vc-ended button{display:flex;align-items:center;justify-content:center;gap:18px;width:100%;min-height:44px;margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--cyan-soft);color:var(--ink);font-size:13px;font-weight:650;cursor:pointer}
+#approved-design .vicente-chat .vc-footer{position:static;display:block;padding:13px 16px 12px;margin:0;min-height:0;background:var(--white);border:0;border-top:1px solid var(--line);box-shadow:none;color:var(--muted)}
+#approved-design .vicente-chat .vc-footer::before,#approved-design .vicente-chat .vc-footer::after{display:none}
+#approved-design .vicente-chat .vc-composer{position:relative;display:flex;flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap;min-height:48px;height:48px;width:100%;padding:0 48px 0 14px;margin:0;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+#approved-design .vicente-chat .vc-composer input{display:block;flex:1;min-width:0;width:0;height:46px;min-height:0;padding:10px 0;margin:0;border:0;border-radius:0;background:transparent;color:var(--ink);font-size:13px;line-height:1.4;box-shadow:none;outline-offset:0}
+#approved-design .vicente-chat .vc-composer input::placeholder{color:var(--muted);opacity:1}
+#approved-design .vicente-chat .vc-composer>button{position:absolute;right:5px;top:5px;display:grid;place-items:center;width:36px;height:36px;min-height:0;padding:0;margin:0;border:0;border-radius:10px;background:#078795;color:#fff;cursor:pointer}
+#approved-design .vicente-chat .vc-privacy-note{display:flex;justify-content:center;align-items:center;gap:5px;margin-top:9px;color:var(--muted);font-size:9px;line-height:1.5;text-align:center}
+#approved-design .vicente-chat .vc-privacy-note svg{flex-shrink:0;color:var(--cyan)}
+#approved-design .vicente-chat .vc-launcher{position:relative;display:grid;place-items:center;width:58px;height:58px;padding:0;border:2px solid #c6f1f1;border-radius:20px;background:linear-gradient(135deg,#17385e,#087c89);color:#fff;box-shadow:0 6px 20px #123c572d;cursor:pointer;transition:transform .2s,box-shadow .2s}
+#approved-design .vicente-chat .vc-launcher:hover{transform:translateY(-3px);box-shadow:0 10px 24px #133a5e35}
+#approved-design .vicente-chat .vc-launcher>i{position:absolute;right:0;top:0;width:11px;height:11px;background:#5fddd1;border:2px solid #fff;border-radius:50%}
+#approved-design .vicente-chat :is(button,a):focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+html[data-theme=dark] #approved-design .vicente-chat .vc-quick-icon{background:#223b68;color:#b0cdff}
+html[data-theme=dark] #approved-design .vicente-chat .vc-quick-especialidades .vc-quick-icon{background:#17474e;color:#8ce1dc}
+html[data-theme=dark] #approved-design .vicente-chat .vc-quick-resultados .vc-quick-icon{background:#3a315e;color:#d2c7ff}
+html[data-theme=dark] #approved-design .vicente-chat .vc-quick-ubicacion .vc-quick-icon{background:#1e463d;color:#a0e5c7}
+html[data-theme=dark] #approved-design .vicente-chat .vc-human-contact a{color:#96dfb8}
+html[data-theme=dark] #approved-design .vicente-chat .vc-wa-symbol{background:#174533;color:#91dfb7}
+html[data-theme=dark] #approved-design .vicente-chat .vc-message-user>p{background:#203d54;color:#e0edfc}
+@keyframes vc-open{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(max-width:520px){
+ #approved-design .vicente-chat{left:12px;bottom:12px}
+ #approved-design .vicente-chat .vc-panel{position:fixed;left:10px;bottom:74px;width:calc(100vw - 20px);height:min(760px,calc(100dvh - 86px));max-height:calc(100dvh - 86px);border-radius:21px}
+ #approved-design .vicente-chat .vc-header{padding:14px 16px;gap:10px}
+ #approved-design .vicente-chat .vc-header h2{font-size:18px}
+ #approved-design .vicente-chat .vc-header p{font-size:10px}
+ #approved-design .vicente-chat .vc-toolbar{padding-inline:16px}
+ #approved-design .vicente-chat .vc-body{padding:18px 16px}
+ #approved-design .vicente-chat .vc-welcome h3{font-size:25px}
+ #approved-design .vicente-chat .vc-welcome p{font-size:12px}
+ #approved-design .vicente-chat .vc-quick-grid{gap:10px}
+ #approved-design .vicente-chat .vc-quick{min-height:125px;padding:13px;gap:10px}
+ #approved-design .vicente-chat .vc-quick strong{font-size:12px}
+ #approved-design .vicente-chat .vc-quick small{font-size:10px}
+ #approved-design .vicente-chat .vc-section-title>span{display:none}
+ #approved-design .vicente-chat .vc-launcher{width:48px;height:48px;border-radius:16px}
+ #approved-design .vicente-chat .vc-more-topics{grid-template-columns:1fr}
+}
+@media(max-height:700px) and (min-width:521px){#approved-design .vicente-chat .vc-panel{height:calc(100dvh - 112px)}#approved-design .vicente-chat .vc-welcome{margin-bottom:16px}#approved-design .vicente-chat .vc-quick{min-height:115px;padding:13px;gap:10px}}
+@media(prefers-reduced-motion:reduce){#approved-design .vicente-chat *,#approved-design .vicente-chat *::before,#approved-design .vicente-chat *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+#approved-design .vicente-chat .vc-top-whatsapp{display:inline-flex;align-items:center;gap:5px;color:#08794d;font-size:10px;font-weight:650;min-height:24px}
+#approved-design .vicente-chat .vc-top-whatsapp svg{width:14px;height:14px}
+html[data-theme=dark] #approved-design .vicente-chat .vc-top-whatsapp{color:#91dfb7}
+
+/* Inicio conversacional compacto, sin título de página ni tarjetas sobredimensionadas. */
+#approved-design .vicente-chat .vc-panel{width:min(410px,calc(100vw - 24px));height:min(570px,calc(100dvh - 112px))}
+#approved-design .vicente-chat .vc-header{padding:13px 16px;gap:10px}
+#approved-design .vicente-chat .vc-header h2{font-size:16px}
+#approved-design .vicente-chat .vc-header p{font-size:10px}
+#approved-design .vicente-chat .vc-header>.vc-brand-avatar{width:36px;height:36px;flex-basis:36px;font-size:23px;border-radius:11px}
+#approved-design .vicente-chat .vc-body{padding:16px}
+#approved-design .vicente-chat .vc-greeting{display:flex;align-items:flex-start;gap:9px;margin:0 0 20px}
+#approved-design .vicente-chat .vc-greeting>div{min-width:0;flex:1}
+#approved-design .vicente-chat .vc-greeting p{margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:4px 14px 14px;background:var(--surface);color:var(--ink);font-size:13px;line-height:1.6}
+#approved-design .vicente-chat .vc-greeting>div>span{display:block;font-size:10px;line-height:1.5;color:var(--muted);margin-top:7px}
+#approved-design .vicente-chat .vc-section-title{margin-bottom:10px}
+#approved-design .vicente-chat .vc-section-title>span{display:none}
+#approved-design .vicente-chat .vc-quick-grid{gap:9px}
+#approved-design .vicente-chat .vc-quick{display:grid;grid-template-columns:30px 1fr;align-items:center;gap:9px;min-height:76px;padding:12px 10px;border-radius:12px;box-shadow:none}
+#approved-design .vicente-chat .vc-quick-icon{width:30px;height:34px;border-radius:9px}
+#approved-design .vicente-chat .vc-quick-icon svg{width:20px;height:20px}
+#approved-design .vicente-chat .vc-quick strong{font-size:12px}
+#approved-design .vicente-chat .vc-quick small{font-size:10px;margin-top:4px}
+#approved-design .vicente-chat .vc-quick-text{padding-right:0}
+#approved-design .vicente-chat .vc-quick-arrow{display:none}
+#approved-design .vicente-chat .vc-more-toggle{margin-top:8px;font-size:11px}
+@media(max-width:520px){#approved-design .vicente-chat .vc-panel{left:10px;bottom:74px;width:calc(100vw - 20px);height:min(570px,calc(100dvh - 86px))}}
+
+/* Proporciones y lista conversacional de la referencia Medyxia. */
+#approved-design .vicente-chat{left:12px;bottom:20px}
+#approved-design .vicente-chat .vc-panel{width:320px;max-width:calc(100vw - 24px);height:min(480px,calc(100dvh - 110px));bottom:72px;border-radius:18px}
+#approved-design .vicente-chat .vc-header{padding:14px 16px;min-height:70px;gap:10px;background:linear-gradient(115deg,#0c264b,#007997)}
+#approved-design .vicente-chat .vc-header h2{font-size:14px}
+#approved-design .vicente-chat .vc-header p{font-size:9px;margin-top:3px}
+#approved-design .vicente-chat .vc-header>.vc-brand-avatar{width:34px;height:34px;flex-basis:34px;font-size:22px}
+#approved-design .vicente-chat .vc-header>button{width:24px;height:24px;flex-basis:24px;border:0;background:none;color:#add4e4}
+#approved-design .vicente-chat .vc-header>button svg{width:15px;height:15px}
+#approved-design .vicente-chat .vc-toolbar:has(.vc-top-whatsapp){display:none}
+#approved-design .vicente-chat .vc-toolbar{font-size:9px;padding:6px 12px}
+#approved-design .vicente-chat .vc-toolbar button{font-size:9px}
+#approved-design .vicente-chat .vc-tabs{padding-inline:10px}
+#approved-design .vicente-chat .vc-tabs button{font-size:10px;min-height:34px;padding:6px}
+#approved-design .vicente-chat .vc-body{padding:16px 12px;background:#f5f6ff;scrollbar-width:thin;scrollbar-color:#cbd2df transparent}
+#approved-design .vicente-chat .vc-greeting{align-items:flex-end;gap:8px;margin:0 0 21px}
+#approved-design .vicente-chat .vc-greeting>.vc-brand-avatar{width:24px;height:28px;flex-basis:24px;font-size:15px;border-radius:8px}
+#approved-design .vicente-chat .vc-greeting p{font-size:11px;line-height:1.65;padding:12px 13px;background:#fff;border-color:#dce2ff;border-radius:15px 15px 15px 3px;box-shadow:0 2px 7px #204b8910;color:#243a61}
+#approved-design .vicente-chat .vc-faq-title{font-size:9px;text-transform:uppercase;letter-spacing:.06em;color:#5c718f;margin:0 4px 9px}
+#approved-design .vicente-chat .vc-question-list{display:grid;grid-template-columns:1fr;gap:7px}
+#approved-design .vicente-chat .vc-question-list button{display:flex;align-items:center;gap:8px;min-height:35px;padding:9px 12px;border:1px solid #dce2ff;border-radius:11px;background:#fff;box-shadow:0 2px 5px #204b8908;color:#17385e;font-size:10.5px;line-height:1.45;text-align:left;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+#approved-design .vicente-chat .vc-question-list button:hover{background:#eaf8fb;border-color:#7fc4cf;transform:translateX(2px)}
+#approved-design .vicente-chat .vc-question-list i{width:5px;height:5px;border-radius:50%;flex:0 0 5px;background:#0092b4}
+#approved-design .vicente-chat .vc-footer{padding:10px 12px 8px}
+#approved-design .vicente-chat .vc-composer{height:38px;min-height:38px;padding-left:11px;padding-right:40px;border-radius:11px}
+#approved-design .vicente-chat .vc-composer input{height:36px;min-height:0;font-size:11px}
+#approved-design .vicente-chat .vc-composer>button{top:3px;right:3px;width:30px;height:30px;border-radius:9px}
+#approved-design .vicente-chat .vc-composer>button svg{width:16px;height:16px}
+#approved-design .vicente-chat .vc-privacy-note{font-size:8px;margin-top:8px;gap:4px;line-height:1.4}
+#approved-design .vicente-chat .vc-privacy-note svg{width:11px;height:11px}
+#approved-design .vicente-chat .vc-message>p{font-size:12px;padding:12px;line-height:1.65}
+#approved-design .vicente-chat .vc-message-byline,#approved-design .vicente-chat .vc-message-byline strong{font-size:10px}
+#approved-design .vicente-chat .vc-conversation-label{font-size:10px;padding-bottom:10px}
+#approved-design .vicente-chat .vc-conversation-label small{display:none}
+#approved-design .vicente-chat .vc-next-step{padding:12px}
+#approved-design .vicente-chat .vc-next-step-label{font-size:8px}
+#approved-design .vicente-chat .vc-section-link{font-size:11px}
+#approved-design .vicente-chat .vc-whatsapp-action{font-size:11px;min-height:36px}
+#approved-design .vicente-chat .vc-next-step>p{font-size:9px}
+#approved-design .vicente-chat .vc-launcher{width:56px;height:56px;border-radius:18px}
+html[data-theme=dark] #approved-design .vicente-chat .vc-body{background:#111d31}
+html[data-theme=dark] #approved-design .vicente-chat .vc-greeting p,html[data-theme=dark] #approved-design .vicente-chat .vc-question-list button{background:#1b2d45;border-color:#354d68;color:#e1ecfa}
+html[data-theme=dark] #approved-design .vicente-chat .vc-faq-title{color:#acc3db}
+html[data-theme=dark] #approved-design .vicente-chat .vc-question-list button:hover{background:#213c50;border-color:#6ebcc9}
+@media(max-width:520px){#approved-design .vicente-chat{left:12px;bottom:12px}#approved-design .vicente-chat .vc-panel{position:fixed;left:12px;bottom:80px;width:min(320px,calc(100vw - 24px));height:min(480px,calc(100dvh - 94px))}}
+
+#approved-design .vicente-chat .vc-followup{font-size:11px;line-height:1.65;color:var(--ink);padding:11px 12px;background:var(--white);border:1px solid var(--line);border-radius:4px 12px 12px;margin:16px 0 16px}
+#approved-design .vicente-chat .vc-recurring-questions{animation:vc-open .2s ease both}
+@media(prefers-reduced-motion:reduce){#approved-design .vicente-chat .vc-recurring-questions{animation:none}}
+
+/* Mascota original del policlínico: lámina facial sin modificar sus ilustraciones. */
+#approved-design .vicente-chat .vc-mascot-face{display:block;flex:0 0 44px;width:44px;height:44px;border-radius:50%;background-color:#fff;background-image:url('/images/mascota/vicente-expresiones-transparente.png');background-size:400% 300%;background-repeat:no-repeat;background-position:0 0;border:2px solid #d5edf5;box-shadow:0 3px 8px #0b395522;animation:vc-mascot-arrive .42s ease both}
+#approved-design .vicente-chat .vc-expression-welcome{background-position:0% 0%}
+#approved-design .vicente-chat .vc-expression-wink{background-position:33.333333% 0%}
+#approved-design .vicente-chat .vc-expression-calm{background-position:66.666667% 0%}
+#approved-design .vicente-chat .vc-expression-attentive{background-position:66.666667% 50%}
+#approved-design .vicente-chat .vc-expression-unsure{background-position:100% 0%}
+#approved-design .vicente-chat .vc-expression-happy{background-position:66.666667% 100%}
+#approved-design .vicente-chat .vc-mascot-small{width:29px;height:29px;flex-basis:29px;border-width:1px;box-shadow:none}
+#approved-design .vicente-chat .vc-header>.vc-mascot-face{width:46px;height:46px;flex-basis:46px;border-color:#fff}
+#approved-design .vicente-chat .vc-greeting>.vc-mascot-small{width:30px;height:30px;flex-basis:30px}
+#approved-design .vicente-chat .vc-launcher{width:88px;height:88px;display:block;border-radius:50%;background:#fff;border:2px solid #9cd4e8;padding:0;box-shadow:0 7px 22px #10405e24;overflow:visible;animation:vc-mascot-float 5s ease-in-out infinite}
+#approved-design .vicente-chat .vc-launcher-mascot{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%;pointer-events:none}
+#approved-design .vicente-chat .vc-launcher:hover{animation-play-state:paused;transform:translateY(-4px) rotate(-3deg);box-shadow:0 10px 28px #10405e35}
+#approved-design .vicente-chat .vc-mascot-badge{position:absolute;right:0;bottom:2px;display:grid;place-items:center;width:25px;height:25px;border:2px solid white;border-radius:50%;background:#075b80;color:white;box-shadow:0 2px 6px #0c355233}
+#approved-design .vicente-chat .vc-panel{bottom:106px}
+#approved-design .vicente-chat.is-open .vc-launcher{animation:none}
+@keyframes vc-mascot-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(2deg)}}
+@keyframes vc-mascot-arrive{0%{opacity:.5;transform:scale(.9) rotate(-5deg)}65%{transform:scale(1.05) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@media(max-height:650px) and (min-width:521px){#approved-design .vicente-chat .vc-panel{height:calc(100dvh - 158px)}}
+@media(max-width:520px){#approved-design .vicente-chat .vc-launcher{width:70px;height:70px}#approved-design .vicente-chat .vc-panel{bottom:96px;height:min(480px,calc(100dvh - 110px))}}
+@media(prefers-reduced-motion:reduce){#approved-design .vicente-chat .vc-launcher,#approved-design .vicente-chat .vc-mascot-face{animation:none!important;transition:none!important}}
+
+/* Recortes con alfa real: sin disco blanco ni contorno del contenedor. */
+#approved-design .vicente-chat .vc-launcher,#approved-design .vicente-chat .vc-launcher:hover{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+#approved-design .vicente-chat .vc-launcher-mascot{border-radius:0;filter:drop-shadow(0 4px 5px #0b2f4930)}
+#approved-design .vicente-chat .vc-mascot-face,#approved-design .vicente-chat .vc-header>.vc-mascot-face{background-color:transparent;border:0;border-radius:0;box-shadow:none}
+
+/* Respuesta gradual: espera breve, puntos de escritura y cursor discreto. */
+#approved-design .vicente-chat .vc-typing-indicator{display:flex;align-items:flex-start;gap:8px;margin-top:14px}
+#approved-design .vicente-chat .vc-typing-indicator>div{padding:12px 15px;border:1px solid var(--line);border-radius:4px 14px 14px;background:var(--white);min-width:155px}
+#approved-design .vicente-chat .vc-typing-dots{display:flex;align-items:center;gap:5px;height:16px}
+#approved-design .vicente-chat .vc-typing-dots i{width:6px;height:6px;border-radius:50%;background:#168f9d;animation:vc-writing-dot 1.05s ease-in-out infinite}
+#approved-design .vicente-chat .vc-typing-dots i:nth-child(2){animation-delay:.15s}
+#approved-design .vicente-chat .vc-typing-dots i:nth-child(3){animation-delay:.3s}
+#approved-design .vicente-chat .vc-typing-indicator small{display:block;font-size:10px;line-height:1.5;color:var(--muted);margin-top:5px}
+#approved-design .vicente-chat .vc-type-cursor{display:inline-block;vertical-align:-2px;width:2px;height:12px;margin-left:3px;background:#168f9d;animation:vc-writing-cursor .7s steps(2,end) infinite}
+#approved-design .vicente-chat .vc-composer>button:disabled{opacity:.45;cursor:wait;transform:none}
+#approved-design .vicente-chat .vc-announcement{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html[data-theme=dark] #approved-design .vicente-chat .vc-typing-indicator>div{background:#1b2d45;border-color:#354d68}
+html[data-theme=dark] #approved-design .vicente-chat .vc-typing-indicator small{color:#c1d4e7}
+@keyframes vc-writing-dot{0%,65%,100%{opacity:.4;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes vc-writing-cursor{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#approved-design .vicente-chat .vc-typing-dots i,#approved-design .vicente-chat .vc-type-cursor{animation:none}}
+
+/* Mascota más visible y panel anclado al extremo derecho. */
+#approved-design .vicente-chat{left:auto;right:24px}
+#approved-design .vicente-chat .vc-launcher{width:104px;height:104px}
+#approved-design .vicente-chat .vc-panel{left:auto;right:82px;bottom:58px;transform-origin:bottom right}
+@media(max-width:520px){
+ #approved-design .vicente-chat{left:auto;right:12px}
+ #approved-design .vicente-chat .vc-launcher{width:84px;height:84px}
+ #approved-design .vicente-chat .vc-panel{left:auto;right:clamp(12px,calc(100vw - 332px),58px);bottom:66px;height:min(480px,calc(100dvh - 90px))}
+}

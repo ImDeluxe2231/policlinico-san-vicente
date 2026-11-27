@@ -1,0 +1,88 @@
+/* Correcciones de lectura y componentes; la estructura de la cabecera se conserva. */
+main,dialog{font-family:"Segoe UI",Arial,sans-serif;font-size:16px}
+main :is(p,li,summary,small,label,button,input,select,textarea),dialog :is(p,li,summary,small,label,button,input,select,textarea){font-family:"Segoe UI",Arial,sans-serif}
+main p{overflow-wrap:break-word}
+main :is(.detail-block,.institution-text,.about-who-copy) p{text-align:left;line-height:1.75}
+main :is(.eyebrow,.section-footnote){font-size:11px;line-height:1.65}
+main :is(.page-card,.document-library article,.portal-grid>a,.brand-person){min-width:0}
+main :is(.page-card,.document-library article,.portal-grid>a) :is(h2,h3,strong){overflow-wrap:break-word}
+main :is(.detail-navigation nav,.institution-nav){gap:8px;flex-wrap:wrap}
+main :is(.detail-navigation nav,.institution-nav) a{font-family:"Segoe UI",Arial,sans-serif;font-size:13px;line-height:1.4;min-height:44px;display:inline-flex;align-items:center}
+main .institution-nav a[aria-current=page]{background:#37349d;color:#fff;border-color:#37349d}
+main .institution-nav a[aria-current=page] svg{color:#fff}
+main .about-reference-title>p{color:var(--muted);line-height:1.7}
+main .about-director strong{font-size:clamp(20px,1.65vw,28px);line-height:1.3;letter-spacing:-.025em}
+main .about-who-copy p{font-size:16px}
+main .about-tabs button{font-family:"Segoe UI",Arial,sans-serif;min-height:48px;font-size:13px}
+main .about-promises strong{font-size:13px;color:var(--ink)}
+main .about-topic-copy small{font-size:13px;line-height:1.55;color:var(--muted)}
+main .about-topic-copy strong{font-size:15px;line-height:1.4}
+main .specialty-tile{display:flex;flex-direction:column;min-height:360px}
+main.corporate-home .specialty-cards .specialty-tile h3{color:#fff;line-height:1.25}
+main.corporate-home .specialty-cards .specialty-tile p{color:#f0f3ff;font-size:14px;line-height:1.65}
+main.corporate-home .specialty-cards .specialty-photo{z-index:0}
+main.corporate-home .specialty-cards .specialty-photo-shade{z-index:1}
+main.corporate-home .specialty-cards .specialty-tile>:not(.specialty-photo,.specialty-photo-shade){position:relative;z-index:2}
+main .specialty-tile-footer{margin-top:auto;min-height:44px}
+main .specialty-icon{display:grid;place-items:center;flex-shrink:0}
+main .renew-service{display:flex;flex-direction:column}
+main .renew-service-copy{flex:1;display:flex;flex-direction:column}
+main .renew-service-copy>span:last-child{margin-top:auto;padding-top:14px;min-height:40px;font-size:13px}
+main .brand-person p{font-size:13px;line-height:1.6}
+main .brand-person-copy .eyebrow{font-size:10px}
+main .brand-person-action{font-size:13px;min-height:44px}
+main .lab-area-detail h3,main .lab-stage-heading h2{color:#fff}
+main .lab-area-detail p{font-size:15px;line-height:1.7;color:#e1e7f5}
+main .lab-area-group>button{min-height:44px;font-size:13px;white-space:nowrap}
+main .lab-area-group>button[aria-pressed=true]{color:#211b49}
+main .lab-preparation{font-size:13px;line-height:1.6;color:#e1e7f5}
+dialog .form-grid label{font-size:14px;line-height:1.5}
+dialog .form-grid :is(input,select,textarea){font-size:16px;min-height:48px;color:var(--ink);color-scheme:light}
+dialog .form-grid :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+dialog :is(.consent,.data-notice,.data-notice p,.form-footnote){font-size:13px;line-height:1.65}
+dialog .field-error{color:#a32234;font-size:13px}
+dialog .form-grid [aria-invalid=true]{border-color:#a32234!important}
+dialog .error{color:#8e2030;background:#fff0f2;border-color:#e4b2bd;font-size:14px}
+dialog .dialog-close{min-width:40px;min-height:40px}
+:root[data-theme=dark] dialog .form-grid :is(input,select,textarea){color-scheme:dark}
+:root[data-theme=dark] dialog .field-error{color:#ffb5c1}
+:root[data-theme=dark] dialog .form-grid [aria-invalid=true]{border-color:#ff9caf!important}
+:root[data-theme=dark] dialog .error{background:#422434;color:#ffd3dc;border-color:#925166}
+main details summary{color:var(--ink);line-height:1.5}
+main details summary:focus-visible{outline:3px solid var(--brand-teal);outline-offset:4px;border-radius:6px}
+main .search input::placeholder{color:var(--muted);opacity:1}
+main :is(.contact-email,.channel-list strong){overflow-wrap:anywhere}
+@media(max-width:1100px) and (min-width:701px){
+ main .about-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+ main .about-tabs button{font-size:13px}
+ main .about-promises{grid-template-columns:1fr;gap:12px;padding:16px}
+ main .about-promises>a{border-right:0;padding:0}
+}
+@media(max-width:700px){
+ main h1{font-size:clamp(34px,8.8vw,48px);line-height:1.12}
+ main h2{font-size:clamp(28px,7vw,36px);line-height:1.2}
+ main .about-who-copy p{font-size:15px}
+ main .about-topic-copy small{font-size:12px}
+ main .about-tabs button{font-size:12px}
+ main .about-promises strong{font-size:12px}
+ main .renew-service h3{font-size:22px}
+ main .renew-service p{font-size:14px;line-height:1.7}
+ main .brand-person p{font-size:13px}
+ main .brand-person h3{font-size:21px;line-height:1.25}
+ main .lab-area-detail p{font-size:14px}
+ main :is(.institution-hero-grid,.directory-hero-grid){gap:28px}
+ main .institution-heading{padding-bottom:24px}
+}
+@media(max-width:480px){
+ main .renew-service-grid,main.corporate-home .specialty-cards,main .brand-team-grid{grid-template-columns:minmax(0,1fr)}
+ main .renew-service-image{height:210px}
+ main .renew-service-copy{padding:22px}
+ main.corporate-home .specialty-cards a.specialty-tile{min-height:340px;padding:24px}
+ main .brand-person-photo{height:300px}
+ main .brand-person-copy{padding:22px}
+ main .about-topic-cards{gap:7px}
+ main .about-topic-copy{display:block;padding:12px 8px}
+ main .about-topic-copy>span:first-child{margin-bottom:8px}
+ main .about-topic-copy strong{font-size:13px}
+ main .about-topic-copy small{display:none}
+}

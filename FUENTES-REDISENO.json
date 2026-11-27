@@ -1,0 +1,150 @@
+[
+  {
+    "file": "images/rediseno/consulta-general.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/doctor-with-stethoscope-2Y8M33R.jpg",
+    "original_sha256": "912c313179b5d94f5536501aaed412560883d425d64c13501bea397d969c2ab4"
+  },
+  {
+    "file": "images/rediseno/equipo-clinico.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011.jpg",
+    "original_sha256": "d93f14d288e7366355ff0939e43476571aa9cf03a32c6af3a77627bd8f6eb82e"
+  },
+  {
+    "file": "images/rediseno/evaluacion.webp",
+    "source": "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-1.jpg",
+    "original_sha256": "d9720ae0e57cf9f02e9751f5bd4616bba7446ca8df0c9defd157ff48f4a302b9"
+  },
+  {
+    "file": "images/rediseno/personal-laboratorio.webp",
+    "source": "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-3.jpg",
+    "original_sha256": "fefa893f06244cbffde98f2f7ee1c1fcc4c371aaa896f261e442c5907ee80cfd"
+  },
+  {
+    "file": "images/rediseno/procedimiento.webp",
+    "source": "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-5.jpg",
+    "original_sha256": "7568f6a9a14d6b7b80d1c5cba4ed6ba2953dabbfe0e14ebac965bc8fa15ec807"
+  },
+  {
+    "file": "images/rediseno/fachada.webp",
+    "source": "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-6.jpg",
+    "original_sha256": "18c8151c7534aec4006ae4bb48ce291c66059b6e9785972413eac13e03bb13da"
+  },
+  {
+    "file": "images/rediseno/medico-consultorio.webp",
+    "source": "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-8.jpg",
+    "original_sha256": "f23e6e4a9aaac41e804faf2a2cfed84b15157cc35116fe786d111e348221da06"
+  },
+  {
+    "file": "images/rediseno/recepcion.webp",
+    "source": "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-9.jpg",
+    "original_sha256": "33693c5e839ce7246e459913c523f8f17b6388c135589cdaf5285759148712d2"
+  },
+  {
+    "file": "images/rediseno/consulta-especializada.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Policlinico-1-1.png",
+    "original_sha256": "0d7b2e3fcf1a20b3e0642c10a5aafc56ec47b764baac34974693150af450b3cb"
+  },
+  {
+    "file": "images/rediseno/consulta-familiar.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Policlinico-1.png",
+    "original_sha256": "cc78e6f057b7d06d7fabac6113c477fbf2095ecab486370cee618d24fdb40868"
+  },
+  {
+    "file": "images/rediseno/evaluacion-clinica.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/analisis-clinicos-policlinico-san-vicente.jpg",
+    "original_sha256": "d780def8524acdc234384fbcef929baa66a194c2ae6e16bbc7396226f00a0ef1"
+  },
+  {
+    "file": "images/rediseno/ecografia-estudio.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/examenes-medicos-policlinico-san-vicente.jpg",
+    "original_sha256": "48480dfa8bddf39c8d4cd17e864a2599c2b874f7d0546e3645a16db13e13dadd"
+  },
+  {
+    "file": "images/rediseno/odontologia-atencion.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/servicio-dental-policlinico-san-vicente-1.jpg",
+    "original_sha256": "55a581e7768b893b8a9aa4783ffa2702ab1c27322a2278909158b11424abaddd"
+  },
+  {
+    "file": "images/rediseno/cuidado-paciente.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/atencion-medica-policlinico-san-vicente.jpg",
+    "original_sha256": "1a28bb5025921b07fd49a56074d9cb6b83a866d382fb5642aa1509e916d0f52f"
+  },
+  {
+    "file": "images/rediseno/ginecologia-consulta.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/clinica-la-luz-gineco-obstetricia-main-1.jpg",
+    "original_sha256": "1e42754bce2855a918513e7196e3edd1527b52d0909167d9ac5f6b60e6f92ee6"
+  },
+  {
+    "file": "images/rediseno/enfermeria.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Si-buscas-Analisis-Clinicos-5.png",
+    "original_sha256": "49844dcf70d7a211956679d75bd3a753f1c3f9f49a56c59cebbd6dece1b109e5"
+  },
+  {
+    "file": "images/rediseno/acceso-digital.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/sistema-de-citas-medicas.jpg",
+    "original_sha256": "d944ba9d924538e9bc6097418e086136f2c4bb585bbbe0d23f1a3e0ba3281203"
+  },
+  {
+    "file": "images/rediseno/laboratorio-muestras.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-1.png",
+    "original_sha256": "9fd07bf8b438438491c82cb370654797f1b734eb98217d1e05d8d0454a851b4c"
+  },
+  {
+    "file": "images/rediseno/domicilio-atencion.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-2.png",
+    "original_sha256": "a4f30e9804c9ee38064af6317f4dacc238bb065ab298d0aba7bca1e6fdf49774"
+  },
+  {
+    "file": "images/rediseno/ecografia-consulta.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-12.png",
+    "original_sha256": "10b91717cd0d1b3bce896b80e081f7aeaa2c6a4453ee48c52db76936b6041f57"
+  },
+  {
+    "file": "images/rediseno/resultados-digitales.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-6-1.png",
+    "original_sha256": "2c3794627002b668ca4772b4745eb33c9e88e40149903e8593ff98135c8275a6"
+  },
+  {
+    "file": "images/rediseno/ocupacional-equipo.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-7.png",
+    "original_sha256": "8f5cdbdfb428a36522069bb997e8305193e5939b8ad5c3f7e9def8f163fc2e6a"
+  },
+  {
+    "file": "images/rediseno/portal-profesional.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-9.png",
+    "original_sha256": "bccc4a711f4fea7c207efc33e474426d5aa0326974c865381502668ed11e0fcb"
+  },
+  {
+    "file": "images/rediseno/dental-tratamiento.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-11.png",
+    "original_sha256": "e99d09456b03c8426d46b52838db29a38d429249650bb2c58de09902dcdc6cd5"
+  },
+  {
+    "file": "images/rediseno/evaluacion-pulmonar.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/b2ap3_large_pulmon.jpg",
+    "original_sha256": "867eeb33ea1bf1d8fc1b193c6f4ffdc043e3614a6ecca298d9498f146f0b6aec"
+  },
+  {
+    "file": "images/rediseno/equipo-institucional.webp",
+    "source": "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-22.png",
+    "original_sha256": "bc36defe5a708ad26cd22d366ec0773686808411c186e2ca4be2c312cd07a028"
+  },
+  {
+    "file": "images/rediseno/recepcion-referencia.png",
+    "type": "Ilustración generada a partir de la referencia de diseño proporcionada",
+    "source_reference": "42f7d203-1e1d-4b9a-978c-05c8c9b7418c.png",
+    "represents_actual_facilities": false
+  },
+  {
+    "file": "images/rediseno/vision-referencia.png",
+    "type": "Ilustración generada a partir de la referencia de diseño proporcionada",
+    "source_reference": "9274630a-2849-4d25-ba09-b9570e231885.png",
+    "represents_actual_people_or_facilities": false
+  },
+  {
+    "file": "images/rediseno/documentos-referencia.png",
+    "type": "Ilustración generada a partir de la referencia de diseño proporcionada",
+    "source_reference": "ce473241-917d-4d9d-9b86-16c212dfb07b.png",
+    "represents_actual_people_or_facilities": false
+  }
+]

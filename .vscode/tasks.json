@@ -1,0 +1,4 @@
+{
+  "version": "2.0.0",
+  "tasks": [{"label":"Iniciar San Vicente","type":"shell","command":".\\INICIAR-SAN-VICENTE.cmd","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]}]
+}

@@ -1,0 +1,62 @@
+body{margin:0}
+#approved-design .connected-live-form{display:flex;flex-direction:column}
+#approved-design .connected-live-form>button[type=submit]{order:3}
+#approved-design .connected-consent{display:flex;align-items:flex-start;gap:10px;order:2;font-size:13px;line-height:1.6;margin-block:12px;color:var(--ink)}
+#approved-design .connected-consent input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#272493}
+#approved-design .connected-form-error{padding:14px;border:1px solid #cc7380;background:#fff0f2;color:#8a2031;border-radius:10px;line-height:1.6}
+#approved-design .connected-receipt{order:4;padding:16px;background:var(--cyan-soft);color:var(--ink);border:1px solid var(--line);border-radius:12px;line-height:1.6}
+:root[data-theme=dark] #approved-design .connected-form-error{color:#ffd3dd;background:#422434;border-color:#b75b70}
+body.approved-active{background:#fff}
+:root[data-theme=dark] body.approved-active{background:#101425}
+#approved-design{
+ --navy:#17154f;--blue:#272493;--blue-bright:#4243bc;--cyan:#008796;--cyan-soft:#e5f5f4;--gold:#ba944b;
+ --ink:#20234b;--muted:#5c6680;--line:#dfe3ef;--surface:#f6f7fc;--white:#fff;
+ font:16px Arial,Helvetica,sans-serif;background:var(--white);color:var(--ink);min-height:100vh;overflow-x:clip;
+}
+:root[data-theme=dark] #approved-design{--navy:#141330;--blue:#b0b7ff;--blue-bright:#6b70dc;--cyan:#67d9d4;--cyan-soft:#163c41;--gold:#d8b96f;--ink:#f0f2ff;--muted:#b5bfd6;--line:#343e58;--surface:#202940;--white:#101425}
+#approved-design :is(h1,h2,h3){font-family:"Segoe UI",Arial,sans-serif}
+#approved-design p{line-height:1.7}
+:root[data-theme=dark] #approved-design :is(h1,h2,h3,.doctor-trust strong){color:var(--ink)}
+#approved-design .brand>span{display:grid;line-height:1.25;font-size:12px}
+#approved-design .brand strong{font-size:22px;letter-spacing:-.04em}
+#approved-design .hero-proof p strong{color:var(--ink)}
+#approved-design .brand img{background:#fff;border-radius:10px;padding:4px}
+#approved-design :is(p,button,input,select,textarea,a){font-family:"Segoe UI",Arial,sans-serif}
+#approved-design .btn-primary,#approved-design .submit-button{background:linear-gradient(115deg,#242181,#4142b0);color:#fff}
+#approved-design .hero{background:radial-gradient(ellipse at 14% 5%,#edecff,transparent 60%),linear-gradient(120deg,#fbfcff,#f6f9fd 65%,#f6efdf)}
+:root[data-theme=dark] #approved-design .hero{background:radial-gradient(ellipse at 10% 5%,#292654,transparent 60%),#101425}
+#approved-design .integration-skip{position:fixed;left:20px;top:-90px;z-index:9999;padding:14px 20px;background:#272493;color:#fff;border-radius:8px}
+#approved-design .integration-skip:focus{top:15px}
+.integration-loading{min-height:60vh;display:grid;place-items:center;padding:40px;font-size:18px}
+#approved-design .integration-review-note{padding:20px;background:var(--surface);color:var(--muted);border-block:1px solid var(--line)}
+#approved-design .integration-message{position:fixed;z-index:9999;bottom:20px;left:5%;right:5%;background:var(--white);color:var(--ink);border:2px solid var(--gold);padding:24px;border-radius:16px;box-shadow:0 15px 45px #0003;line-height:1.6}
+#approved-design .integration-message button{display:block;margin-top:12px;background:#272493;color:#fff;padding:10px 20px;border-radius:8px}
+#approved-design .floating-whatsapp{left:24px;right:auto;animation:none}
+#approved-design .floating-whatsapp::before{animation:none}
+#approved-design .floating-whatsapp:hover{transform:none}
+#approved-design .medical-chatbot{right:24px;left:auto}
+#approved-design .chatbot-launcher{right:auto;left:0}
+#approved-design .chatbot-panel{right:auto;left:0;transform-origin:left bottom}
+#approved-design :is(a,button,input,select,textarea):focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+#approved-design :is(input,select,textarea){font-size:16px}
+#approved-design img{max-width:100%}
+#approved-design :is(.page-header,.hero) p{color:var(--muted)}
+#approved-design .digital-progress strong{font-size:13px}
+#approved-design .connected-catalog{background:var(--surface)}
+#approved-design .connected-catalog h2{font-size:clamp(28px,3vw,42px);margin:12px 0 20px;color:var(--ink)}
+#approved-design .connected-catalog-filters{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin:30px 0 20px}
+#approved-design .connected-catalog-filters label{display:grid;gap:10px;font-weight:700;font-size:14px;color:var(--ink)}
+#approved-design .connected-catalog-filters :is(input,select){padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink);min-width:0;width:100%}
+#approved-design .connected-test-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:25px}
+#approved-design .connected-test-grid article{padding:22px;background:var(--white);border:1px solid var(--line);border-radius:16px}
+#approved-design .connected-test-grid small{color:var(--cyan);font-size:12px}
+#approved-design .connected-test-grid h3{font-size:17px;line-height:1.4;letter-spacing:0;margin-top:10px;color:var(--ink)}
+#approved-design .connected-service-information h3{margin:30px 0 18px;color:var(--ink);font-size:22px}
+#approved-design .connected-service-information details{margin-bottom:12px;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+#approved-design .connected-service-information summary{font-weight:700;cursor:pointer;line-height:1.5}
+#approved-design .connected-service-information details p{margin-top:15px;white-space:pre-line}
+@media(max-width:700px){#approved-design .connected-test-grid{grid-template-columns:1fr 1fr}#approved-design .connected-catalog-filters{grid-template-columns:1fr}}
+@media(max-width:420px){#approved-design .connected-test-grid{grid-template-columns:1fr}}
+@media(max-width:600px){#approved-design .medical-chatbot{left:auto;right:12px}#approved-design .chatbot-panel{left:10px;right:auto}}
+@media(max-width:600px){#approved-design .container{width:calc(100% - 36px)}#approved-design :is(h1,h2){overflow-wrap:break-word}#approved-design .integration-message{padding:18px;font-size:14px}}
+

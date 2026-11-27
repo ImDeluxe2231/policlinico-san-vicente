@@ -1,0 +1,33 @@
+/* Los dos desplegables comparten anclaje, ancho y columnas de contenido. */
+#approved-design header .nav-dropdown>.mega-menu.sv-nav-popover{left:50%;right:auto;top:calc(100% + 4px);width:324px;max-width:calc(100vw - 32px);display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:10px;border:1px solid var(--line);border-radius:17px;background:var(--white);box-shadow:0 15px 42px #12264c1a;transform:translate(-50%,8px);transition:opacity .2s,transform .2s,visibility .2s}
+#approved-design header .nav-dropdown>.mega-menu.sv-nav-popover::before{content:'';position:absolute;left:0;right:0;top:-12px;height:14px;background:transparent}
+#approved-design header .nav-dropdown:hover>.mega-menu.sv-nav-popover,#approved-design header .nav-dropdown:focus-within>.mega-menu.sv-nav-popover,#approved-design header .nav-dropdown.is-expanded>.mega-menu.sv-nav-popover{transform:translate(-50%,0);opacity:1;visibility:visible;pointer-events:auto}
+#approved-design header .nav-dropdown:not(.is-expanded)>.mega-menu.sv-nav-popover{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,8px)}
+#approved-design header .sv-nav-popover>a.sv-menu-item{display:grid;grid-template-columns:36px minmax(0,1fr) 16px;align-items:center;justify-content:initial;gap:12px;min-height:58px;padding:10px;border:1px solid transparent;border-radius:11px;background:transparent;text-decoration:none;transition:background .18s,border-color .18s}
+#approved-design header .sv-nav-popover .sv-menu-copy{display:block;min-width:0;color:var(--ink)}
+#approved-design header .sv-nav-popover .sv-menu-copy strong{display:block;margin:0;font-family:"Segoe UI",Arial,sans-serif;font-size:13px;font-weight:650;line-height:1.4;letter-spacing:0;text-transform:none;color:var(--ink)}
+#approved-design header .sv-nav-popover .sv-menu-copy small{display:block;padding:0;margin-top:3px;font-size:10px;font-weight:400;line-height:1.5;text-transform:none;letter-spacing:0;color:var(--muted)}
+#approved-design header .sv-nav-popover .sv-menu-icon{display:grid;place-items:center;width:36px;height:36px;flex-shrink:0;border-radius:10px;background:#efedff;color:#4744a3}
+#approved-design header .sv-nav-popover .sv-menu-icon-analisis-clinicos,#approved-design header .sv-nav-popover .sv-menu-icon-empresas{background:#e4f5f5;color:#008491}
+#approved-design header .sv-nav-popover .sv-menu-icon-examenes-medicos{background:#e9f1ff;color:#2560ad}
+#approved-design header .sv-nav-popover .sv-menu-icon-consultorio-dental,#approved-design header .sv-nav-popover .sv-menu-icon-documentos{background:#faf2e3;color:#9a752c}
+#approved-design header .sv-nav-popover .sv-menu-icon svg{display:block;width:21px;height:21px;transition:transform .2s}
+#approved-design header .sv-nav-popover .sv-menu-arrow{display:block;color:var(--cyan);transition:transform .2s}
+#approved-design header .sv-nav-popover>a:hover,#approved-design header .sv-nav-popover>a:focus-visible{background:var(--surface);border-color:var(--line)}
+#approved-design header .sv-nav-popover>a:hover .sv-menu-arrow{transform:translateX(3px)}
+#approved-design header .sv-nav-popover>a:hover .sv-menu-icon svg{transform:scale(1.08)}
+#approved-design header .sv-nav-popover>a:focus-visible{outline:2px solid var(--cyan);outline-offset:1px}
+#approved-design header .sv-nav-popover .sv-menu-label{display:block;padding:6px 10px 8px;color:var(--cyan);font-size:10px;line-height:1.5;font-weight:750;text-transform:uppercase;letter-spacing:.1em}
+html[data-theme=dark] #approved-design header .nav-dropdown>.mega-menu.sv-nav-popover{background:#14243b;box-shadow:0 15px 42px #0005}
+html[data-theme=dark] #approved-design header .sv-nav-popover .sv-menu-icon{background:#2a2c50;color:#babaff}
+html[data-theme=dark] #approved-design header .sv-nav-popover .sv-menu-icon-analisis-clinicos,html[data-theme=dark] #approved-design header .sv-nav-popover .sv-menu-icon-empresas{background:#153b46;color:#66ddda}
+html[data-theme=dark] #approved-design header .sv-nav-popover .sv-menu-icon-examenes-medicos{background:#203755;color:#9fc8ff}
+html[data-theme=dark] #approved-design header .sv-nav-popover .sv-menu-icon-consultorio-dental,html[data-theme=dark] #approved-design header .sv-nav-popover .sv-menu-icon-documentos{background:#3a3426;color:#ead196}
+@media(max-width:1000px){
+ #approved-design header .nav-dropdown>.mega-menu.sv-nav-popover{position:static;display:none;left:auto;right:auto;top:auto;width:100%;max-width:none;transform:none;box-shadow:none;margin:4px 0 10px;padding:6px;max-height:55dvh;overflow-y:auto}
+ #approved-design header .nav-dropdown:hover>.mega-menu.sv-nav-popover,#approved-design header .nav-dropdown:focus-within>.mega-menu.sv-nav-popover,#approved-design header .nav-dropdown.is-expanded>.mega-menu.sv-nav-popover{display:grid;transform:none}
+ #approved-design header .nav-dropdown>.mega-menu.sv-nav-popover::before{display:none}
+ #approved-design header .nav-dropdown:not(.is-expanded)>.mega-menu.sv-nav-popover{display:none;transform:none}
+ #approved-design header .sv-nav-popover>a.sv-menu-item{gap:10px;min-height:54px;padding:8px}
+}
+@media(prefers-reduced-motion:reduce){#approved-design header .sv-nav-popover,#approved-design header .sv-nav-popover *{transition:none!important}}

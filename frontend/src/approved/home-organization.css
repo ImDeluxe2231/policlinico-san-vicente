@@ -1,0 +1,134 @@
+/* Reorganización exclusiva del Home: reutiliza los tokens y componentes institucionales. */
+#approved-design .home-organized{--home-gap:24px}
+#approved-design .home-organized .container{width:min(1180px,calc(100% - 40px))}
+#approved-design .home-organized :is(.medical-directory,.occupational,.home-digital,.about,.clients,.unified-faq){scroll-margin-top:96px}
+#approved-design .home-organized .hero{padding-top:32px}
+#approved-design .home-organized .hero-grid{gap:44px;min-height:0;padding-block:0 24px;align-items:center}
+#approved-design .home-organized .hero-copy h1{font-size:clamp(38px,4.4vw,60px);line-height:1.08;max-width:650px}
+#approved-design .home-organized .hero-copy>p{font-size:16px;max-width:550px;margin-top:20px}
+#approved-design .home-organized .hero-image{height:390px;min-height:0}
+#approved-design .home-organized .hero-image>img{height:100%;width:100%;object-fit:cover;object-position:center}
+#approved-design .home-organized .quick-actions{margin-top:0;margin-bottom:0}
+#approved-design .home-organized .medical-directory{padding:32px 0 24px;border-bottom:1px solid var(--line)}
+#approved-design .home-organized .medical-directory-banner{padding:0 0 20px;background:transparent}
+#approved-design .home-organized .medical-directory-banner h2{font-size:clamp(28px,3vw,38px);margin:12px 0 10px}
+#approved-design .home-organized .medical-directory-banner p{color:var(--muted);font-size:15px}
+#approved-design .home-organized .medical-directory-grid{gap:18px}
+#approved-design .home-organized .medical-directory-card{min-height:340px;height:auto;padding:22px;display:flex;flex-direction:column}
+#approved-design .home-organized .medical-directory-card .medical-directory-icon{margin-bottom:34px}
+#approved-design .home-organized .medical-directory-card h3{font-size:23px;line-height:1.15;min-height:54px}
+#approved-design .home-organized .medical-directory-card p{font-size:14px;line-height:1.65;min-height:0;margin:10px 0 22px}
+#approved-design .home-organized .medical-directory-card>a{margin-top:auto;align-self:flex-start;min-height:42px}
+#approved-design .home-organized .home-care-access{display:flex;align-items:center;gap:14px;padding:18px 0 0;color:var(--muted);font-size:13px}
+#approved-design .home-organized .home-care-access>svg{flex-shrink:0;color:var(--cyan)}
+#approved-design .home-organized .home-care-access p{flex:1}
+#approved-design .home-organized .home-care-access strong{color:var(--ink);margin-right:5px}
+#approved-design .home-organized .home-care-access>a{display:flex;align-items:center;gap:9px;white-space:nowrap;color:var(--blue);font-weight:650;min-height:40px}
+#approved-design .home-organized .home-pillars{padding:28px 0;background:var(--surface);border-bottom:1px solid var(--line)}
+#approved-design .home-organized .home-pillars-heading{display:flex;align-items:center;gap:24px;margin-bottom:18px}
+#approved-design .home-organized .home-pillars-heading h2{font-size:24px;color:var(--ink)}
+#approved-design .home-organized .home-pillars-heading .eyebrow{margin:0;white-space:nowrap}
+#approved-design .home-organized .home-pillars-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#approved-design .home-organized .home-pillar{display:flex;align-items:flex-start;gap:14px;padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+#approved-design .home-organized .home-pillar-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;background:var(--cyan-soft);color:var(--cyan);border-radius:12px}
+#approved-design .home-organized .home-pillar h3{font-size:18px;color:var(--ink);line-height:1.3}
+#approved-design .home-organized .home-pillar p{font-size:13px;color:var(--muted);margin:8px 0}
+#approved-design .home-organized .home-pillar a{display:inline-flex;gap:8px;align-items:center;min-height:36px;color:var(--blue);font-size:12px;font-weight:650}
+#approved-design .home-organized .occupational{padding:36px 0}
+#approved-design .home-organized .occupational-grid{gap:36px}
+#approved-design .home-organized .occupational-visual>img{height:380px;min-height:0;object-fit:cover}
+#approved-design .home-organized .occupational-list{gap:12px 18px;margin-block:20px}
+#approved-design .home-organized .occupational .hero-actions{gap:14px;flex-wrap:wrap}
+#approved-design .home-organized .occupational .phone-link{font-size:13px;min-height:40px}
+#approved-design .home-organized .occupational h2{font-size:clamp(28px,3vw,39px)}
+#approved-design .home-organized .home-digital{padding:36px 0;background:var(--surface);border-block:1px solid var(--line)}
+#approved-design .home-organized .home-section-heading{margin-bottom:22px;max-width:760px}
+#approved-design .home-organized .home-section-heading h2{font-size:clamp(28px,3vw,38px);margin:12px 0;color:var(--ink)}
+#approved-design .home-organized .home-section-heading>p{font-size:15px;color:var(--muted)}
+#approved-design .home-organized .home-digital-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+#approved-design .home-organized .home-digital-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+#approved-design .home-organized .home-digital-card>img{width:100%;height:190px;object-fit:cover;object-position:center}
+#approved-design .home-organized .home-digital-card:nth-child(2)>img{object-fit:contain;background:var(--surface)}
+#approved-design .home-organized .home-digital-content{padding:24px;display:flex;flex-direction:column;align-items:flex-start;flex:1;position:relative}
+#approved-design .home-organized .home-digital-icon{position:absolute;right:24px;top:-23px;display:grid;place-items:center;width:46px;height:46px;border:3px solid var(--white);border-radius:14px;background:var(--cyan-soft);color:var(--cyan)}
+#approved-design .home-organized .home-digital-content h3{font-size:24px;color:var(--ink)}
+#approved-design .home-organized .home-digital-content p{font-size:14px;color:var(--muted);margin:12px 0 20px}
+#approved-design .home-organized .home-digital-content .btn{margin-top:auto;min-height:44px;font-size:13px}
+#approved-design .home-organized .home-digital-alternate{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:12px;margin-top:12px;min-height:32px}
+#approved-design .home-organized .about{padding:36px 0;border-bottom:1px solid var(--line)}
+#approved-design .home-organized .about .split{gap:42px;align-items:center}
+#approved-design .home-organized .about-collage{min-height:420px;height:420px}
+#approved-design .home-organized .about-main{height:360px;width:83%;object-fit:cover}
+#approved-design .home-organized .about-small{height:180px;width:44%;object-fit:cover;bottom:0;right:0}
+#approved-design .home-organized .about-copy h2{font-size:clamp(28px,3vw,38px)}
+#approved-design .home-organized .about-copy>p{font-size:15px;margin:12px 0;color:var(--muted)}
+#approved-design .home-organized .home-institution-values{display:flex;gap:16px;flex-wrap:wrap;padding-block:14px}
+#approved-design .home-organized .home-institution-values span{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:650;color:var(--ink)}
+#approved-design .home-organized .home-institution-values svg{color:var(--cyan)}
+#approved-design .home-organized .home-about-actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+#approved-design .home-organized .home-about-actions>a:last-child{font-size:13px;color:var(--blue);display:flex;gap:8px;align-items:center;min-height:40px}
+#approved-design .home-organized .home-document-access{display:flex;gap:14px;align-items:center;margin-top:18px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px}
+#approved-design .home-organized .home-document-access>span{color:var(--cyan)}
+#approved-design .home-organized .home-document-access>div{flex:1}
+#approved-design .home-organized .home-document-access strong{color:var(--ink);font-size:14px}
+#approved-design .home-organized .home-document-access p{font-size:12px;color:var(--muted);margin-top:4px}
+#approved-design .home-organized .clients{padding:28px 0}
+#approved-design .home-organized .clients-heading{margin-bottom:20px}
+#approved-design .home-organized .clients-heading h2{font-size:clamp(26px,3vw,34px)}
+#approved-design .home-organized .clients-heading .section-title>p{font-size:14px;margin-top:12px}
+#approved-design .home-organized .client-marquee{overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--cyan) transparent}
+#approved-design .home-organized .client-logo{width:180px;flex-basis:180px;height:90px;border:0;background:#fff;border-radius:12px}
+#approved-design .home-organized .client-logo img{max-width:150px;max-height:66px;object-fit:contain}
+#approved-design .home-organized .client-set{gap:20px;padding-right:20px}
+#approved-design .home-organized .client-marquee:focus .client-track{animation-play-state:paused!important}
+#approved-design .home-organized .unified-faq{padding:32px 0;border-top:1px solid var(--line)}
+#approved-design .home-organized .home-visit-details{font-size:13px;color:var(--muted);display:grid;gap:10px;margin-block:16px}
+#approved-design .home-organized .home-visit-details p{display:flex;align-items:flex-start;gap:9px}
+#approved-design .home-organized .home-visit-details svg{flex-shrink:0;color:var(--cyan);margin-top:3px}
+#approved-design .home-organized .home-visit-details>a{overflow-wrap:anywhere;color:var(--blue)}
+#approved-design .home-organized :is(.home-pillar a,.home-care-access>a,.home-digital-alternate,.home-document-access,.home-about-actions>a):focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+@media(max-width:1000px){
+ #approved-design .home-organized .hero-grid{gap:28px}
+ #approved-design .home-organized .hero-image{height:350px}
+ #approved-design .home-organized .medical-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #approved-design .home-organized .home-pillars-grid{gap:12px}
+ #approved-design .home-organized .home-pillar{padding:16px;flex-direction:column}
+ #approved-design .home-organized .occupational-grid{gap:24px}
+ #approved-design .home-organized .home-digital-grid{gap:18px}
+ #approved-design .home-organized .about .split{gap:28px}
+}
+@media(max-width:760px){
+ #approved-design .home-organized .container{width:calc(100% - 36px)}
+ #approved-design .home-organized .hero{padding-top:22px}
+ #approved-design .home-organized .hero-grid{gap:24px}
+ #approved-design .home-organized .hero-copy h1{font-size:clamp(36px,7vw,48px)}
+ #approved-design .home-organized .hero-copy>p{font-size:15px}
+ #approved-design .home-organized .hero-image{height:320px}
+ #approved-design .home-organized .medical-directory{padding-block:24px 20px}
+ #approved-design .home-organized .medical-directory-card{min-height:310px;padding:20px}
+ #approved-design .home-organized .medical-directory-card h3{font-size:22px}
+ #approved-design .home-organized .home-care-access{flex-wrap:wrap;gap:10px}
+ #approved-design .home-organized .home-care-access p{flex-basis:calc(100% - 36px)}
+ #approved-design .home-organized .home-care-access>a{margin-left:31px}
+ #approved-design .home-organized .home-pillars-heading{display:block}
+ #approved-design .home-organized .home-pillars-heading h2{margin-top:10px}
+ #approved-design .home-organized .home-pillars-grid{grid-template-columns:1fr}
+ #approved-design .home-organized .home-pillar{flex-direction:row}
+ #approved-design .home-organized .occupational{padding-block:26px}
+ #approved-design .home-organized .occupational-visual>img{height:320px}
+ #approved-design .home-organized .home-digital{padding-block:26px}
+ #approved-design .home-organized .home-digital-grid{grid-template-columns:1fr}
+ #approved-design .home-organized .home-digital-content{padding:20px}
+ #approved-design .home-organized .home-digital-card>img{height:180px}
+ #approved-design .home-organized .about{padding-block:26px}
+ #approved-design .home-organized .about-collage{min-height:340px;height:340px}
+ #approved-design .home-organized .about-main{height:290px}
+ #approved-design .home-organized .about-small{height:150px}
+ #approved-design .home-organized .unified-faq{padding-block:26px}
+}
+@media(max-width:520px){#approved-design .home-organized .medical-directory-grid{grid-template-columns:1fr}#approved-design .home-organized .medical-directory-card{min-height:300px}#approved-design .home-organized .medical-directory-card .medical-directory-icon{margin-bottom:26px}#approved-design .home-organized .medical-directory-card h3{min-height:0}}
+@media(prefers-reduced-motion:reduce){#approved-design .home-organized .client-track{animation:none!important;transform:none!important}#approved-design .home-organized .client-set[aria-hidden=true]{display:none}#approved-design .home-organized .reveal{opacity:1;transform:none;transition:none}}
+
+/* El directorio comparte los mismos bordes de alineación del resto del Home. */
+#approved-design .home-organized .medical-directory .container{width:min(1180px,calc(100% - 40px))}
+@media(max-width:760px){#approved-design .home-organized .medical-directory .container{width:calc(100% - 36px)}}

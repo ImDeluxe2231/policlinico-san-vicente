@@ -1,0 +1,19 @@
+{
+  "source_pages": 20,
+  "images": 136,
+  "documents": 5,
+  "integrity_errors": [],
+  "unrecovered_resources": [
+    {
+      "url": "https://saludocupacionalpsv.com/assets/img/logo.png",
+      "reason": "No recuperado en la fuente original"
+    }
+  ],
+  "unrecovered_pages": [
+    {
+      "url": "https://www.policlinicosanvicente.com/?page_id=2792",
+      "status_in_archive": 404
+    }
+  ],
+  "scope": "Contenido público recuperado. No incluye bases clínicas, credenciales ni funciones privadas de los portales externos."
+}

@@ -1,0 +1,271 @@
+{
+  "date": "2026-10-29",
+  "scope": "Comprobación local del contenido recuperado y las rutas. No valida vigencia clínica ni sustituye la revisión editorial de las fuentes.",
+  "services": [
+    {
+      "name": "Cardiología",
+      "url": "/especialidades/cardiologia/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Neurología",
+      "url": "/especialidades/neurologia/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Psiquiatría",
+      "url": "/especialidades/psiquiatria/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Medicina General",
+      "url": "/especialidades/medicina-general/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Medicina Interna",
+      "url": "/especialidades/medicina-interna/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Ginecología",
+      "url": "/especialidades/ginecologia/",
+      "faqs": 3,
+      "source_sections": 1,
+      "professionals": 1
+    },
+    {
+      "name": "Psicología",
+      "url": "/especialidades/psicologia/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Traumatología",
+      "url": "/especialidades/traumatologia/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Laboratorio clínico",
+      "url": "/servicios/laboratorio-clinico/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Ecografías",
+      "url": "/servicios/ecografias/",
+      "faqs": 3,
+      "source_sections": 1,
+      "professionals": 0
+    },
+    {
+      "name": "Radiografías",
+      "url": "/servicios/radiografias/",
+      "faqs": 3,
+      "source_sections": 1,
+      "professionals": 0
+    },
+    {
+      "name": "Consultorio dental",
+      "url": "/servicios/consultorio-dental/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Salud ocupacional",
+      "url": "/servicios/salud-ocupacional/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 1
+    },
+    {
+      "name": "Atención a domicilio",
+      "url": "/servicios/atencion-a-domicilio/",
+      "faqs": 3,
+      "source_sections": 1,
+      "professionals": 0
+    },
+    {
+      "name": "Diagnóstico por imágenes",
+      "url": "/servicios/diagnostico-por-imagenes/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Salud asistencial",
+      "url": "/servicios/salud-asistencial/",
+      "faqs": 3,
+      "source_sections": 1,
+      "professionals": 0
+    },
+    {
+      "name": "Electrocardiograma",
+      "url": "/servicios/electrocardiograma/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Espirometría",
+      "url": "/servicios/espirometria/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Audiometría",
+      "url": "/servicios/audiometria/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Psicosensometría",
+      "url": "/servicios/psicosensometria/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    },
+    {
+      "name": "Descarte de COVID-19",
+      "url": "/servicios/descarte-covid-19/",
+      "faqs": 3,
+      "source_sections": 0,
+      "professionals": 0
+    }
+  ],
+  "institution_pages": [
+    {
+      "name": "Conoce el Policlínico San Vicente",
+      "url": "/nosotros/",
+      "blocks": 6
+    },
+    {
+      "name": "Nuestro equipo médico",
+      "url": "/equipo-medico/",
+      "blocks": 0
+    },
+    {
+      "name": "Conoce nuestros espacios",
+      "url": "/galeria/",
+      "blocks": 0
+    },
+    {
+      "name": "Documentos de gestión",
+      "url": "/documentos/",
+      "blocks": 1
+    },
+    {
+      "name": "Estamos para atenderte",
+      "url": "/contacto/",
+      "blocks": 1
+    },
+    {
+      "name": "Resultados y accesos en línea",
+      "url": "/resultados/",
+      "blocks": 2
+    },
+    {
+      "name": "Información y publicaciones",
+      "url": "/novedades/",
+      "blocks": 0
+    },
+    {
+      "name": "Ginecología y obstetricia",
+      "url": "/novedades/ginecologia/",
+      "blocks": 1
+    }
+  ],
+  "routes": {
+    "/especialidades/cardiologia/": 200,
+    "/especialidades/neurologia/": 200,
+    "/especialidades/psiquiatria/": 200,
+    "/especialidades/medicina-general/": 200,
+    "/especialidades/medicina-interna/": 200,
+    "/especialidades/ginecologia/": 200,
+    "/especialidades/psicologia/": 200,
+    "/especialidades/traumatologia/": 200,
+    "/servicios/laboratorio-clinico/": 200,
+    "/servicios/ecografias/": 200,
+    "/servicios/radiografias/": 200,
+    "/servicios/consultorio-dental/": 200,
+    "/servicios/salud-ocupacional/": 200,
+    "/servicios/atencion-a-domicilio/": 200,
+    "/servicios/diagnostico-por-imagenes/": 200,
+    "/servicios/salud-asistencial/": 200,
+    "/servicios/electrocardiograma/": 200,
+    "/servicios/espirometria/": 200,
+    "/servicios/audiometria/": 200,
+    "/servicios/psicosensometria/": 200,
+    "/servicios/descarte-covid-19/": 200,
+    "/nosotros/": 200,
+    "/equipo-medico/": 200,
+    "/galeria/": 200,
+    "/documentos/": 200,
+    "/contacto/": 200,
+    "/resultados/": 200,
+    "/novedades/": 200,
+    "/novedades/ginecologia/": 200,
+    "/": 200,
+    "/servicios/": 200,
+    "/especialidades/": 200,
+    "/archivo/": 200,
+    "/recursos/": 200,
+    "/robots.txt": 200,
+    "/sitemap.xml": 200,
+    "/archivo/e2e3d12dcbd21ecb/": 200,
+    "/archivo/e152d379384785e4/": 200,
+    "/archivo/283f2777c52005b2/": 200,
+    "/archivo/c21611df6cadf948/": 200,
+    "/archivo/9327052bc3ca2aac/": 200,
+    "/archivo/298f40d174ed00fc/": 200,
+    "/archivo/56b1b251935cc284/": 200,
+    "/archivo/1185b782534dea05/": 200,
+    "/archivo/a060072d3456050d/": 200,
+    "/archivo/c69e10434ee0a592/": 200,
+    "/archivo/1716fbe210a51a07/": 200,
+    "/archivo/42897d6aabc2664f/": 200,
+    "/archivo/b9f71b27f50ac2a7/": 200,
+    "/archivo/02f7d26da42d764a/": 200,
+    "/archivo/e40f854633d96c76/": 200,
+    "/archivo/f2ae80f03b7a33c3/": 200,
+    "/archivo/95468a787a17a245/": 200,
+    "/archivo/dabfed8fc483ea6b/": 200,
+    "/archivo/b060079facc40cf5/": 200,
+    "/archivo/a1b4b515a6921696/": 200,
+    "/nosotros": 200,
+    "/salud-ocupacional": 200,
+    "/documentos": 200,
+    "/galeria": 200,
+    "/contacto": 200,
+    "/servicios": 200
+  },
+  "totals": {
+    "service_pages": 21,
+    "institution_pages": 8,
+    "archived_pages": 20,
+    "original_images": 136,
+    "original_documents": 5,
+    "lab_tests": 103,
+    "professionals": 4,
+    "support_webp": 8,
+    "checked_local_routes": 62
+  },
+  "findings": []
+}

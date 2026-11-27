@@ -1,0 +1,61 @@
+/* Cambios puntuales: tres tarjetas y contadores de Nosotros. */
+#approved-design .ab-count-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:18px;background:var(--white);margin:2px 0 24px;box-shadow:0 6px 20px #19355a07;overflow:hidden}
+#approved-design .ab-count-stat{padding:20px 24px;border-right:1px solid var(--line);position:relative}
+#approved-design .ab-count-stat:last-child{border-right:0}
+#approved-design .ab-count-stat strong{color:var(--blue);font-size:clamp(36px,3.4vw,48px);line-height:1;letter-spacing:-.04em;font-weight:800;font-variant-numeric:tabular-nums;min-width:3ch;display:block}
+#approved-design .ab-count-stat:nth-child(2n) strong{color:var(--cyan)}
+#approved-design .ab-count-stat>span{display:block;margin-top:9px;text-transform:none;color:var(--ink);font-size:13px;letter-spacing:0;font-weight:650;line-height:1.5}
+#approved-design .ab-count-stat>small{display:block;margin-top:4px;color:var(--muted);font-size:11px;line-height:1.5}
+#approved-design .ab-count-stat::after{content:'';position:absolute;bottom:0;left:24px;width:30px;height:3px;background:var(--cyan);border-radius:3px;transform:scaleX(.3);transform-origin:left;transition:transform .5s}
+#approved-design .ab-count-stat.count-complete::after{transform:scaleX(1)}
+#approved-design .ab-mvv-refined .ab-mvv-grid{gap:20px;align-items:stretch}
+#approved-design .ab-mvv-refined .ab-mvv-card{min-height:0;justify-content:flex-start;background:var(--white);border:1px solid var(--line);border-radius:22px;box-shadow:0 8px 25px #152b4909;transition:transform .28s,box-shadow .28s,opacity .55s}
+#approved-design .ab-mvv-refined .ab-mvv-card:hover{transform:translateY(-6px);box-shadow:0 16px 30px #142c4d17}
+#approved-design .ab-mvv-refined .ab-mvv-img-wrap{position:relative;inset:auto;height:180px;overflow:hidden}
+#approved-design .ab-mvv-refined .ab-mvv-img-wrap img{filter:none;object-position:center 30%;transition:transform .65s ease}
+#approved-design .ab-mvv-refined .ab-mvv-card:hover .ab-mvv-img-wrap img{transform:scale(1.045)}
+#approved-design .ab-mvv-refined .ab-mvv-grad{background:linear-gradient(0deg,#092d4e33,transparent)!important}
+#approved-design .ab-mvv-refined .ab-mvv-body{padding:24px;flex:1}
+#approved-design .ab-mvv-refined .ab-mvv-icon{width:44px;height:44px;border-radius:13px;margin-top:-46px;margin-bottom:16px;position:relative;box-shadow:0 5px 14px #18324e14;border:3px solid var(--white);animation:none;background:#4543a3;color:#fff}
+#approved-design .ab-mvv-refined .ab-mvv-cyan .ab-mvv-icon{background:#007f8c}
+#approved-design .ab-mvv-refined .ab-mvv-gold .ab-mvv-icon{background:#90702e}
+#approved-design .ab-mvv-refined .ab-mvv-body h3{color:var(--ink);font-size:24px;margin-bottom:10px}
+#approved-design .ab-mvv-refined .ab-mvv-body p{color:var(--muted);font-size:14px;line-height:1.75}
+#approved-design .ab-mvv-refined .ab-mvv-line{margin-top:20px;transition:width .3s}
+#approved-design .ab-mvv-refined .ab-mvv-card:hover .ab-mvv-line{width:72px}
+
+@media(max-width:900px){#approved-design .ab-mvv-refined .ab-mvv-grid{grid-template-columns:1fr;gap:18px}}
+@media(max-width:760px){
+ #approved-design .ab-count-grid{grid-template-columns:1fr 1fr}
+ #approved-design .ab-count-stat{padding:18px 15px}
+ #approved-design .ab-count-stat:nth-child(2){border-right:0}
+ #approved-design .ab-count-stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ #approved-design .ab-count-stat strong{font-size:38px}
+ #approved-design .ab-count-stat>span{font-size:12px}
+ #approved-design .ab-count-stat>small{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){#approved-design .ab-mvv-refined *,#approved-design .ab-count-grid *{animation:none!important;transition:none!important}}
+
+/* Cifras y títulos centrados, con entrada ligada al inicio real del conteo. */
+#approved-design .ab-count-grid .ab-count-stat{text-align:center;padding-block:24px}
+#approved-design .ab-count-grid .ab-count-stat strong{width:100%;text-align:center;min-width:0;transform-origin:center bottom}
+#approved-design .ab-count-grid .ab-count-stat>span{text-align:center}
+#approved-design .ab-count-grid .ab-count-stat::after{left:50%;margin-left:-15px;transform-origin:center}
+#approved-design .ab-count-grid .ab-count-stat.is-counting strong{animation:counter-number-enter .5s cubic-bezier(.2,.7,.3,1) both}
+@keyframes counter-number-enter{from{opacity:.3;transform:translateY(12px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){#approved-design .ab-count-grid .ab-count-stat.is-counting strong{animation:none}}
+
+/* Dígitos tipo odómetro: movimiento real vertical, no solo cambio de texto. */
+#approved-design .ab-count-grid .ab-count-stat .ab-odometer{display:flex;justify-content:center;align-items:flex-start;height:1em;line-height:1;overflow:hidden;animation:none;gap:0;letter-spacing:0}
+#approved-design .ab-odometer .ab-digit-window{display:block;width:.64em;height:1em;overflow:hidden;line-height:1;position:relative}
+#approved-design .ab-odometer .ab-digit-track{display:flex;flex-direction:column;line-height:1;transition:none;will-change:transform}
+#approved-design .ab-count-stat.digits-rolling .ab-digit-track{transition-property:transform;transition-duration:2300ms;transition-timing-function:cubic-bezier(.15,.65,.2,1)}
+#approved-design .ab-odometer .ab-digit-track>span{display:block;flex:0 0 1em;height:1em;line-height:1;font-size:inherit;color:inherit;padding:0;margin:0;text-align:center}
+@media(prefers-reduced-motion:reduce){#approved-design .ab-odometer .ab-digit-track{transition:none!important}}
+#approved-design .ab-odometer .ab-digit-window,#approved-design .ab-odometer .ab-digit-track{font-size:inherit;line-height:1;margin:0;letter-spacing:0;text-transform:none;color:inherit}
+
+/* El color numérico no hereda el tono gris de las etiquetas institucionales. */
+#approved-design .ab-count-grid .ab-count-stat strong.ab-odometer,
+#approved-design .ab-count-grid .ab-count-stat strong.ab-odometer span{color:var(--blue)}
+/* El desplazamiento se calcula en React: no depende de transiciones del sistema. */
+#approved-design .ab-count-grid .ab-odometer .ab-digit-track{transition:none!important}

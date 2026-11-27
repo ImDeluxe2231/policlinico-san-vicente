@@ -1,0 +1,49 @@
+# Plantilla para Linux/Nginx. Sustituir dominio, certificados y rutas.
+# No es una configuración aplicada ni incluye certificados reales.
+server {
+    listen 80;
+    server_name policlinico.example;
+    return 301 https://$host$request_uri;
+}
+server {
+    listen 443 ssl;
+    server_name policlinico.example;
+    ssl_certificate /etc/letsencrypt/live/policlinico.example/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/policlinico.example/privkey.pem;
+    client_max_body_size 1m;
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/css application/javascript application/json image/svg+xml;
+
+    # Vite incorpora un hash al nombre de cada recurso compilado.
+    location /assets/ {
+        alias /srv/policlinico/frontend/dist/assets/;
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+        add_header X-Content-Type-Options nosniff always;
+    }
+    location /images/ {
+        alias /srv/policlinico/frontend/dist/images/;
+        expires 7d;
+        add_header X-Content-Type-Options nosniff always;
+    }
+    location /documents/ {
+        alias /srv/policlinico/frontend/dist/documents/;
+        add_header Cache-Control "public, max-age=3600";
+        add_header X-Content-Type-Options nosniff always;
+    }
+    location /static/ {
+        alias /srv/policlinico/backend/staticfiles/;
+        expires 7d;
+        add_header X-Content-Type-Options nosniff always;
+    }
+    location / {
+        proxy_pass http://127.0.0.1:8002;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_read_timeout 30s;
+    }
+}

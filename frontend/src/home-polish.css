@@ -1,0 +1,287 @@
+/* Pulido del Home: conserva secciones, identidad, enlaces y canales de atención. */
+#approved-design .home-page.home-polished{--motion-fast:180ms;--motion-enter:480ms;--ease-soft:cubic-bezier(.2,.7,.3,1)}
+#approved-design .home-page.home-polished .container{width:min(1240px,calc(100% - 64px))}
+#approved-design .home-page.home-polished>header>.container{width:var(--container)}
+#approved-design .home-polished>section{scroll-margin-top:96px}
+/* El contenido permanece visible aunque el detector de entrada no responda. */
+#approved-design .home-polished .reveal{opacity:1;transform:none;transition:opacity var(--motion-enter) var(--ease-soft),transform var(--motion-enter) var(--ease-soft)}
+#approved-design .home-polished .reveal.visible{opacity:1;transform:none;animation:home-content-enter .55s var(--ease-soft)}
+@keyframes home-content-enter{from{opacity:.6;transform:translateY(8px)}to{opacity:1;transform:none}}
+#approved-design .home-polished .section-title h2{line-height:1.18;text-wrap:balance}
+#approved-design .home-polished :is(.section-title>p,.lead){text-wrap:pretty}
+#approved-design .home-polished .btn{transition:transform .18s,box-shadow .18s,background .18s}
+#approved-design .home-polished .btn>svg{transition:transform .18s;flex-shrink:0}
+#approved-design .home-polished .btn:hover>svg{transform:translateX(3px)}
+#approved-design .home-polished .btn:active{transform:translateY(1px);box-shadow:none}
+#approved-design .home-polished a:focus-visible,#approved-design .home-polished button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+/* Navegación: misma estructura con estado activo y desplegables accesibles. */
+#approved-design .home-polished .home-header{transition:box-shadow .22s,background .22s}
+#approved-design .home-polished .home-header.is-scrolled{box-shadow:0 5px 20px #12284812}
+#approved-design .home-polished .home-header nav>a:not(.btn),#approved-design .home-polished .nav-dropdown>button{position:relative}
+#approved-design .home-polished .home-header nav>a[aria-current=location]::after,#approved-design .home-polished .nav-dropdown>button[data-active=true]::after{content:'';position:absolute;bottom:-8px;left:0;right:0;height:3px;background:var(--cyan);border-radius:4px;animation:home-line .22s ease-out}
+#approved-design .home-polished .mega-menu{transition:opacity .18s,transform .18s,visibility .18s;transform:translateY(6px);opacity:0;visibility:hidden;pointer-events:none}
+#approved-design .home-polished .nav-dropdown.is-expanded>.mega-menu{transform:none;opacity:1;visibility:visible;pointer-events:auto}
+/* Hero: una sola secuencia de entrada, sin varios elementos flotando a la vez. */
+#approved-design .home-polished .hero-copy.visible>:is(.trust-pill,h1,p,.hero-actions,.hero-proof){animation:home-enter .5s var(--ease-soft) both}
+#approved-design .home-polished .hero-copy.visible h1{animation-delay:60ms}
+#approved-design .home-polished .hero-copy.visible>p{animation-delay:120ms}
+#approved-design .home-polished .hero-copy.visible .hero-actions{animation-delay:180ms}
+#approved-design .home-polished .hero-copy.visible .hero-proof{animation-delay:240ms}
+#approved-design .home-polished .hero-visual.visible{transition-delay:160ms}
+#approved-design .home-polished .hero-image>img{animation:home-photo 18s ease-in-out infinite alternate}
+#approved-design .home-polished .experience-card{width:86px;height:86px;left:-12px;bottom:32px;animation:none}
+#approved-design .home-polished .experience-card strong{font-size:29px}
+#approved-design .home-polished .experience-card span{font-size:9px;line-height:1.4}
+#approved-design .home-polished .image-label{max-width:230px;bottom:22px;right:18px}
+#approved-design .home-polished .quick-actions>a{transition:background .2s,transform .2s}
+#approved-design .home-polished .quick-actions>a:hover{background:var(--cyan-soft);transform:translateY(-2px)}
+/* Quiénes somos: collage más limpio y atributos con el mismo peso. */
+#approved-design .home-polished .about>.split{gap:48px;align-items:center}
+#approved-design .home-polished .about-collage{min-height:410px}
+#approved-design .home-polished .about-main{height:350px;width:83%;object-fit:cover;border-radius:26px}
+#approved-design .home-polished .about-small{width:43%;height:185px;border-width:7px;object-fit:cover;border-radius:20px;right:0;bottom:0}
+#approved-design .home-polished .quality-stamp{width:105px;height:105px;left:22px;bottom:8px;border-width:5px;animation:none;box-shadow:0 8px 20px #14374c14}
+#approved-design .home-polished .quality-stamp strong{font-size:16px}
+#approved-design .home-polished .quality-stamp span{font-size:10px}
+#approved-design .home-polished .about-copy>p{font-size:15px;line-height:1.75;margin-top:16px}
+#approved-design .home-polished .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+#approved-design .home-polished .mission-grid>div{padding:16px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,var(--cyan-soft),var(--surface));transition:transform .2s,border-color .2s}
+#approved-design .home-polished .mission-grid>div:hover{transform:translateY(-3px);border-color:var(--cyan)}
+#approved-design .home-polished .mission-grid h3{font-size:15px}
+#approved-design .home-polished .mission-grid p{font-size:12px;line-height:1.6}
+#approved-design .home-polished .home-info-bar{margin-top:26px}
+#approved-design .home-polished .home-info-item p{font-size:12px;line-height:1.6}
+#approved-design .home-polished .home-info-item small,#approved-design .home-polished .home-socials>small{font-size:10px;line-height:1.4;letter-spacing:.07em}
+#approved-design .home-polished .home-info-item strong{font-size:13px}
+#approved-design .home-polished .home-socials a{transition:transform .2s,box-shadow .2s}
+#approved-design .home-polished .home-socials a:hover{transform:translateY(-3px);box-shadow:0 5px 12px #12284e24}
+/* Directorio: títulos, textos y CTA alineados. */
+#approved-design .home-polished .medical-directory-grid{align-items:stretch}
+#approved-design .home-polished .medical-directory-card{display:flex;flex-direction:column;min-width:0}
+#approved-design .home-polished .medical-directory-card h3{font-size:23px;min-height:56px;overflow-wrap:normal}
+#approved-design .home-polished .medical-directory-card p{font-size:14px;line-height:1.65}
+#approved-design .home-polished .medical-directory-card>a{margin-top:auto;min-height:44px;justify-content:space-between}
+#approved-design .home-polished .medical-directory-card>a svg{flex-shrink:0;transition:transform .2s}
+#approved-design .home-polished .medical-directory-card:hover>a svg{transform:translateX(3px)}
+/* Tres áreas: secuencia y acentos existentes; se conserva su ajuste de altura. */
+#approved-design .home-polished .offer-card:nth-child(2){transition-delay:60ms}
+#approved-design .home-polished .offer-card:nth-child(3){transition-delay:120ms}
+#approved-design .home-polished .offer-photo-heading h3{color:white}
+/* Área empresarial: beneficios e imagen equilibrados. */
+#approved-design .home-polished .occupational-grid{gap:40px;align-items:center}
+#approved-design .home-polished .occupational-list{gap:14px 20px}
+#approved-design .home-polished .occupational-list span{font-size:13px;line-height:1.5}
+#approved-design .home-polished .occupational-list span svg{flex-shrink:0}
+#approved-design .home-polished .occupational-list.visible span{animation:home-enter .38s ease both}
+#approved-design .home-polished .occupational-list.visible span:nth-child(2n){animation-delay:70ms}
+#approved-design .home-polished .occupational-visual{min-height:0}
+#approved-design .home-polished .occupational-visual>img{height:420px;min-height:0;object-fit:cover}
+#approved-design .home-polished .accredit-card{animation:none;box-shadow:0 8px 24px #13374b18}
+/* Resultados sin barras: vista del sistema y cuatro capacidades reales. */
+#approved-design .home-polished .results-delivery-grid{gap:38px;align-items:center}
+#approved-design .home-polished .results-browser{position:relative;overflow:hidden;min-width:0;border:1px solid var(--line);border-radius:20px;background:var(--white);box-shadow:0 16px 35px #172e4d10}
+#approved-design .home-polished .results-browser-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;background:var(--surface);color:var(--muted);border-bottom:1px solid var(--line)}
+#approved-design .home-polished .results-browser-toolbar>span{letter-spacing:3px;color:#98a9bc;font-size:10px;white-space:nowrap}
+#approved-design .home-polished .results-browser-toolbar small{font-size:11px;text-align:center}
+#approved-design .home-polished .results-browser-toolbar svg{flex-shrink:0;color:var(--cyan)}
+#approved-design .home-polished .results-browser .results-system-image{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--surface);border-radius:0}
+#approved-design .home-polished .results-carousel-badge{position:static;display:flex;border-radius:0;background:var(--cyan-soft);color:var(--ink);padding:12px 16px;box-shadow:none;font-size:12px;border-top:1px solid var(--line)}
+#approved-design .home-polished .results-carousel-badge small{color:var(--cyan)}
+#approved-design .home-polished .results-benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-block:22px}
+#approved-design .home-polished .results-benefit{display:flex;align-items:flex-start;gap:11px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--white);transition:transform .2s,border-color .2s}
+#approved-design .home-polished .results-benefit:hover{transform:translateY(-3px);border-color:var(--cyan)}
+#approved-design .home-polished .results-benefit>span{display:grid;place-items:center;flex:0 0 32px;height:32px;background:var(--cyan-soft);color:var(--cyan);border-radius:10px}
+#approved-design .home-polished .results-benefit svg{width:18px;height:18px}
+#approved-design .home-polished .results-benefit p{font-size:12px;line-height:1.55;color:var(--muted)}
+#approved-design .home-polished .results-benefit strong{display:block;font-size:13px;color:var(--ink);line-height:1.4;margin-bottom:5px}
+/* Acceso online: icono coherente, sin simular un vídeo. */
+#approved-design .home-polished .digital-grid{gap:42px;align-items:center}
+#approved-design .home-polished .benefit-grid{gap:16px;margin-block:22px}
+#approved-design .home-polished .benefit-grid>div{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--white);transition:transform .2s,border-color .2s}
+#approved-design .home-polished .benefit-grid>div:hover{transform:translateY(-3px);border-color:var(--cyan)}
+#approved-design .home-polished .benefit-grid strong{font-size:14px;color:var(--ink)}
+#approved-design .home-polished .benefit-grid p{font-size:12px;line-height:1.6;color:var(--muted)}
+#approved-design .home-polished .benefit-grid>div>span{flex-shrink:0}
+#approved-design .home-polished .digital-image .play-button{width:64px;height:64px;animation:none;color:var(--cyan);box-shadow:0 8px 24px #16364e24;transition:transform .2s}
+#approved-design .home-polished .digital-image .play-button:hover{transform:translate(-50%,-50%) scale(1.06)}
+#approved-design .home-polished .digital-access strong{font-size:13px;color:var(--ink)}
+/* Gestión: fotografía conservada y dos vistas previas de los PDF publicados. */
+#approved-design .home-polished .management-shell{gap:34px;padding:24px}
+#approved-design .home-polished .management-copy{padding:12px 16px}
+#approved-design .home-polished .management-copy h2{font-size:clamp(30px,3.2vw,43px);line-height:1.15;text-wrap:balance}
+#approved-design .home-polished .management-copy>p{font-size:14px;line-height:1.8;margin-block:16px 20px}
+#approved-design .home-polished .management-visual{min-height:460px;padding-bottom:120px}
+#approved-design .home-polished .management-visual>img{height:340px;object-fit:cover;border-radius:22px}
+#approved-design .home-polished .management-visual>.management-document-previews{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:absolute;left:18px;right:18px;bottom:0;padding:0;background:none;backdrop-filter:none;border-radius:0}
+#approved-design .home-polished .management-document-previews>a{display:flex;gap:10px;align-items:center;min-width:0;padding:10px;border-radius:14px;border:1px solid var(--line);background:var(--white);box-shadow:0 8px 24px #152d4d15;transition:transform .2s}
+#approved-design .home-polished .management-document-previews>a:hover{transform:translateY(-4px)}
+#approved-design .home-polished .management-document-previews img{width:48px;height:68px;object-fit:contain;border:1px solid var(--line);background:#fff;flex-shrink:0}
+#approved-design .home-polished .management-document-previews a>span{display:block;min-width:0}
+#approved-design .home-polished .management-document-previews strong{font-size:12px;color:var(--ink);line-height:1.45}
+#approved-design .home-polished .management-document-previews small{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--cyan);margin-top:5px}
+/* Clientes: proporción óptica, desplazamiento enfocable y bordes suaves. */
+#approved-design .home-polished .clients{padding-block:28px}
+#approved-design .home-polished .clients-heading{margin-bottom:22px}
+#approved-design .home-polished .client-marquee{overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(to right,transparent,#000 3%,#000 97%,transparent)}
+#approved-design .home-polished .client-track{animation:client-scroll 60s linear infinite!important}
+#approved-design .home-polished .client-logo{width:190px;flex-basis:190px;height:100px;padding:4px;background:transparent;border:0;border-radius:0;box-shadow:none;overflow:hidden}
+#approved-design .home-polished .client-logo img{width:100%;max-width:none;height:100%;max-height:none;object-fit:contain;opacity:1}
+html:not([data-theme="dark"]) #approved-design .home-polished .client-logo img{mix-blend-mode:multiply}
+html[data-theme="dark"] #approved-design .home-polished .client-logo{background:transparent;border-radius:0}
+html:not([data-theme="dark"]) #approved-design .home-polished .client-marquee{mix-blend-mode:multiply}
+/* Una banda azul suave mantiene las marcas legibles en oscuro sin tarjetas blancas. */
+html[data-theme="dark"] #approved-design .home-polished .client-marquee{background:#d6e6ef}
+html[data-theme="dark"] #approved-design .home-polished .client-logo img{mix-blend-mode:multiply}
+#approved-design .home-polished .client-set{gap:20px;padding-right:20px}
+#approved-design .home-polished .client-marquee:hover .client-track,#approved-design .home-polished .client-marquee:focus .client-track{animation-play-state:paused!important}
+/* Acordeón: apertura medida por el contenido, sin saltos ni límites de altura. */
+#approved-design .home-polished .faq-item>div{display:grid;grid-template-rows:0fr;max-height:none;overflow:visible;opacity:0;visibility:hidden;transition:grid-template-rows .24s ease,opacity .18s,visibility .24s}
+#approved-design .home-polished .faq-item.active>div{grid-template-rows:1fr;opacity:1;visibility:visible}
+#approved-design .home-polished .faq-answer-inner{min-height:0;overflow:hidden}
+#approved-design .home-polished .faq-list{animation:home-enter .24s ease both}
+#approved-design .home-polished .faq-category-tabs button{transition:background .18s,box-shadow .18s,transform .18s}
+#approved-design .home-polished .faq-category-tabs button:active{transform:scale(.98)}
+/* Footer legal: nunca debe heredar el posicionamiento del menú móvil. */
+#approved-design .footer-legal>nav{position:static;inset:auto;display:flex;flex-direction:row;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin:0;padding:0;width:auto;height:auto;min-height:0;max-height:none;background:none;border:0;border-radius:0;box-shadow:none;transform:none;opacity:1;visibility:visible;overflow:visible}
+#approved-design .footer-legal>nav>a{padding:6px 0;min-height:32px;color:#d0dbef;font-size:12px}
+#approved-design .footer-legal>nav>a::after{display:none}
+#approved-design .home-polished .footer-socials a{transition:transform .18s,background .18s}
+#approved-design .home-polished .footer-socials a:hover{transform:translateY(-3px);background:#ffffff30}
+@keyframes home-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes home-line{from{transform:scaleX(.4);opacity:0}to{transform:scaleX(1);opacity:1}}
+@keyframes home-photo{from{transform:scale(1)}to{transform:scale(1.025)}}
+@media(max-width:1100px){#approved-design .home-polished .mission-grid{gap:10px}#approved-design .home-polished .mission-grid>div{padding:12px}#approved-design .home-polished .results-benefits{gap:10px}#approved-design .home-polished .management-shell{gap:24px;padding:18px}#approved-design .home-polished .management-copy{padding:6px}}
+@media(max-width:1000px){
+ #approved-design .home-polished .mega-menu{transform:none}
+ #approved-design .home-polished .nav-dropdown>button::after{bottom:0}
+ #approved-design .home-polished .occupational-visual>img{height:380px}
+ #approved-design .home-polished .management-document-previews{gap:8px}
+ #approved-design .home-polished .management-document-previews>a{padding:8px}
+ #approved-design .home-polished .management-document-previews img{width:36px;height:54px}
+}
+@media(max-width:760px){
+ #approved-design .home-page.home-polished .container{width:calc(100% - 36px)}
+ #approved-design .home-polished>section{scroll-margin-top:84px}
+ #approved-design .home-polished .hero-grid{gap:26px}
+ #approved-design .home-polished .hero-visual{min-height:315px}
+ #approved-design .home-polished .hero h1{font-size:clamp(35px,8vw,45px)}
+ #approved-design .home-polished .hero-copy>p{font-size:15px}
+ #approved-design .home-polished .hero-proof{margin-top:20px}
+ #approved-design .home-polished .experience-card{width:74px;height:74px;left:8px;bottom:22px}
+ #approved-design .home-polished .image-label{bottom:16px;right:12px;max-width:190px}
+ #approved-design .home-polished .about>.split{gap:24px}
+ #approved-design .home-polished .about-collage{min-height:335px;height:335px}
+ #approved-design .home-polished .about-main{height:285px;width:85%}
+ #approved-design .home-polished .about-small{height:155px;width:42%;border-width:5px}
+ #approved-design .home-polished .quality-stamp{width:86px;height:86px;left:16px;bottom:14px}
+ #approved-design .home-polished .quality-stamp strong{font-size:13px}
+ #approved-design .home-polished .mission-grid{grid-template-columns:1fr 1fr;margin-top:18px}
+ #approved-design .home-polished .mission-grid>div{display:flex;flex-direction:column;gap:8px;padding:13px}
+ #approved-design .home-polished .mission-grid>div>span{margin:0;width:34px;height:34px}
+ #approved-design .home-polished .mission-grid h3,#approved-design .home-polished .mission-grid p{margin:0}
+ #approved-design .home-polished .home-info-bar{margin-top:20px}
+ #approved-design .home-polished .home-info-grid{grid-template-columns:1fr 1fr;gap:0}
+ #approved-design .home-polished .home-info-item{padding:14px 12px;gap:8px;border:0;border-bottom:1px solid var(--line);min-width:0;align-items:flex-start}
+ #approved-design .home-polished .home-info-item>span{width:30px;height:30px;flex:0 0 30px}
+ #approved-design .home-polished .home-info-item p{overflow-wrap:anywhere;font-size:11px}
+ #approved-design .home-polished .home-info-item strong{font-size:12px}
+ #approved-design .home-polished .home-info-item small{font-size:9px}
+ #approved-design .home-polished .home-info-contact{grid-column:1/-1}
+ #approved-design .home-polished .home-socials{grid-column:1/-1;padding:16px;min-height:0}
+ #approved-design .home-polished .medical-directory .medical-directory-grid{grid-template-columns:1fr;gap:14px}
+ #approved-design .home-polished .medical-directory .medical-directory-card{min-height:265px;padding:20px}
+ #approved-design .home-polished .medical-directory .medical-directory-card .medical-directory-icon{margin-bottom:24px;width:44px;height:44px}
+ #approved-design .home-polished .medical-directory .medical-directory-card h3{font-size:25px;min-height:0;max-width:100%;margin-top:0}
+ #approved-design .home-polished .medical-directory .medical-directory-card p{margin:10px 0 18px;font-size:14px;max-width:95%}
+ #approved-design .home-polished .medical-directory .medical-directory-card>a{align-self:flex-start;gap:18px;min-height:44px}
+ #approved-design .home-polished .occupational-grid,#approved-design .home-polished .digital-grid,#approved-design .home-polished .results-delivery-grid{gap:26px}
+ #approved-design .home-polished .occupational-visual>img{height:320px}
+ #approved-design .home-polished .occupational-list{gap:12px}
+ #approved-design .home-polished .occupational-list span{font-size:12px}
+ #approved-design .home-polished .accredit-card{left:12px;bottom:14px;padding:12px}
+ #approved-design .home-polished .results-benefits{gap:10px;margin-block:18px}
+ #approved-design .home-polished .results-benefit{display:block;padding:12px}
+ #approved-design .home-polished .results-benefit>span{display:inline-grid;width:32px;margin-bottom:10px}
+ #approved-design .home-polished .results-benefit strong{font-size:13px}
+ #approved-design .home-polished .benefit-grid{gap:10px}
+ #approved-design .home-polished .benefit-grid>div{display:block;padding:12px}
+ #approved-design .home-polished .benefit-grid>div>span{margin-bottom:9px}
+ #approved-design .home-polished .digital-access{gap:12px;flex-wrap:wrap}
+ #approved-design .home-polished .digital-access .btn{justify-content:center;min-height:44px;width:100%}
+ #approved-design .home-polished .management-shell{padding:16px;gap:24px}
+ #approved-design .home-polished .management-visual{min-height:370px;padding-bottom:100px}
+ #approved-design .home-polished .management-visual>img{height:270px}
+ #approved-design .home-polished .management-visual>.management-document-previews{left:4px;right:4px;gap:8px}
+ #approved-design .home-polished .management-document-previews img{width:34px;height:50px}
+ #approved-design .home-polished .management-document-previews strong{font-size:11px}
+ #approved-design .home-polished .management-document-previews small{font-size:10px}
+ #approved-design .home-polished .clients-heading{margin-bottom:18px}
+ #approved-design .home-polished .client-logo{width:160px;flex-basis:160px;height:86px}
+ #approved-design .home-polished .client-logo img{transform:scale(.8)}
+ #approved-design .home-polished .client-logo:hover img{transform:scale(.84)}
+ #approved-design .home-polished .footer-grid{grid-template-columns:1fr 1fr;gap:24px 18px}
+ #approved-design .home-polished .footer-brand{grid-column:1/-1}
+ #approved-design .home-polished .footer-brand img{width:210px}
+ #approved-design .home-polished .footer-brand>p{max-width:none;margin-block:12px}
+ #approved-design .home-polished .footer-contact{grid-column:1/-1;padding-right:44px}
+ #approved-design .home-polished .footer-column a{min-height:32px}
+ #approved-design .home-polished .footer-legal>nav{gap:6px 18px}
+ #approved-design .home-polished .floating-whatsapp{width:46px;height:46px;left:12px;right:auto;bottom:12px;animation:none;box-shadow:0 4px 14px #14553826}
+ #approved-design .home-polished .medical-chatbot{left:auto;right:12px;bottom:12px}
+ #approved-design .home-polished .chatbot-launcher{width:46px;height:46px}
+ #approved-design .home-polished .chatbot-launcher-icon{width:36px;height:36px}
+ #approved-design .home-polished .chatbot-launcher-icon svg{width:23px;height:23px}
+ #approved-design .home-polished .chatbot-launcher-ring{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #approved-design .home-polished *,#approved-design .home-polished *::before,#approved-design .home-polished *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ #approved-design .home-polished .reveal{opacity:1;transform:none}
+ #approved-design .home-polished .client-track{animation:client-scroll 60s linear infinite!important}
+}
+
+/* Mantener el centro del desplegable y el contacto móvil a todo el ancho. */
+@media(min-width:1001px){
+ #approved-design .home-polished .nav-dropdown>.mega-menu{transform:translate(-50%,6px)}
+ #approved-design .home-polished .nav-dropdown.is-expanded>.mega-menu{transform:translate(-50%,0)}
+}
+#approved-design .home-polished .management-visual>.management-document-previews{border:0;box-shadow:none}
+@media(max-width:760px){
+ #approved-design .home-page.home-polished .footer-grid>.footer-contact{grid-column:1/-1;padding-right:0}
+ #approved-design .home-page.home-polished .footer-contact>a,#approved-design .home-page.home-polished .footer-contact>p{max-width:100%;padding-right:12px}
+ #approved-design .home-page.home-polished .footer-contact span{overflow-wrap:anywhere}
+}
+
+
+
+/* Recorte visual del margen incluido en los archivos originales; conserva los logos. */
+#approved-design .home-polished .client-logo img[src$="client-avivel.webp"]{object-view-box:inset(19.118% 30.469% 18.908% 30.469%);width:77.97px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-brisas-del-mar.webp"]{object-view-box:inset(12.188% 9.688% 26.250% 10.625%);width:119.09px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-caritas.webp"]{object-view-box:inset(32.656% 10.781% 32.813% 10.625%);width:182.00px;height:79.96px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-cerro-verde.webp"]{object-view-box:inset(38.750% 9.688% 38.906% 9.219%);width:182.00px;height:50.15px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-china-civil.webp"]{object-view-box:inset(18.697% 28.281% 18.067% 28.281%);width:84.97px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-cooperativa-santa-maria.webp"]{object-view-box:inset(25.000% 25.938% 22.969% 25.781%);width:85.37px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-cynara.webp"]{object-view-box:inset(41.176% 21.719% 41.387% 21.875%);width:182.00px;height:41.84px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-falabella.webp"]{object-view-box:inset(26.719% 34.063% 26.719% 34.063%);width:62.98px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-los-vinedos.webp"]{object-view-box:inset(36.134% 19.219% 40.546% 18.750%);width:182.00px;height:50.89px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-ministerio-publico.webp"]{object-view-box:inset(20.000% 26.406% 20.781% 25.156%);width:75.25px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-peru-lng.webp"]{object-view-box:inset(35.084% 19.688% 40.966% 19.375%);width:182.00px;height:53.20px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-porta.webp"]{object-view-box:inset(17.188% 17.031% 17.031% 17.188%);width:92.00px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-sodexo.webp"]{object-view-box:inset(32.773% 26.875% 46.218% 26.875%);width:182.00px;height:61.49px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-sodimac.webp"]{object-view-box:inset(30.312% 16.250% 30.156% 16.406%);width:156.73px;height:92.00px;object-fit:fill}
+#approved-design .home-polished .client-logo img[src$="client-tottus.webp"]{object-view-box:inset(40.313% 11.094% 39.219% 10.000%);width:182.00px;height:47.21px;object-fit:fill}
+
+/* Franja institucional: dos renglones de horario y columnas equilibradas. */
+@media (min-width: 1001px) {
+ #approved-design .home-polished .home-info-grid { grid-template-columns: 1.18fr 1.2fr 1.2fr 1fr; }
+ #approved-design .home-polished .home-info-item { padding: 16px 12px; gap: 10px; min-width: 0; }
+ #approved-design .home-polished .home-info-item > span { width: 34px; height: 34px; flex-basis: 34px; }
+ #approved-design .home-polished .home-socials { padding: 16px 10px; }
+}
+#approved-design .home-polished .home-info-hours .home-hours-line {
+ display: block; white-space: nowrap; font-size: 12px; line-height: 1.65; font-weight: 600; letter-spacing: -.015em;
+}
+@media (max-width: 700px) {
+ #approved-design .home-polished .home-info-grid { grid-template-columns: 1fr; }
+ #approved-design .home-polished .home-info-item { align-items: center; }
+ #approved-design .home-polished .home-info-hours .home-hours-line { font-size: 12px; }
+}

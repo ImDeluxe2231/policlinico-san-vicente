@@ -1,0 +1,1267 @@
+{
+  "source_pages": 20,
+  "unique_images": 136,
+  "unique_documents": 5,
+  "unavailable": [
+    {
+      "url": "https://saludocupacionalpsv.com/assets/img/logo.png",
+      "reason": "No recuperado en la fuente original"
+    }
+  ],
+  "pages": [
+    {
+      "source": "https://www.policlinicosanvicente.com/",
+      "destination": "/nosotros/",
+      "archive": "/archivo/e2e3d12dcbd21ecb/",
+      "sha256": "f4c041c3c67de92ab52e57b95a3ecbf1a830ee4ad4f9879c340fb26ede128130"
+    },
+    {
+      "source": "https://saludocupacionalpsv.com/",
+      "destination": "/nosotros/",
+      "archive": "/archivo/e152d379384785e4/",
+      "sha256": "559cba3a510ce4931f1002d7d98b3973658b4117a595e5639d8f9f7b95ad7f48"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/servicios/",
+      "destination": "/servicios/",
+      "archive": "/archivo/283f2777c52005b2/",
+      "sha256": "fb75b4c06503cbb1810a664818314a9277f405aec0169e4c8ec11eec2621c49a"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/servicios/especialidades/",
+      "destination": "/especialidades/",
+      "archive": "/archivo/c21611df6cadf948/",
+      "sha256": "5546ffb43e3f15c72e4a86170337aaac7b673c8d43f70b179b9e903b9a75c30d"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/servicios/analisis-clinicos/",
+      "destination": "/servicios/laboratorio-clinico/",
+      "archive": "/archivo/9327052bc3ca2aac/",
+      "sha256": "342927a03bd913f5d1877fa5ba4839c412c1b4041dd351b5d89ad917173cc9ed"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/servicios/examenes-medicos/",
+      "destination": "/servicios/diagnostico-por-imagenes/",
+      "archive": "/archivo/298f40d174ed00fc/",
+      "sha256": "ccfc5ecdac50aadac841eeaa72705bf8a8df03ef2d9faa02d94c574ea9b10f82"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/servicios/consultorio-dental/",
+      "destination": "/servicios/consultorio-dental/",
+      "archive": "/archivo/56b1b251935cc284/",
+      "sha256": "77afe94bded1a646c4d304224ac6fd40b3e03ba5d5a385a69bdfbd719da2da96"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/documentos-de-gestion/",
+      "destination": "/documentos/",
+      "archive": "/archivo/1185b782534dea05/",
+      "sha256": "6a53cde2455b7487490972948a1ae5e4def222fbcff4b193547d13a4aec5d4ec"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/ginecologia/",
+      "destination": "/novedades/ginecologia/",
+      "archive": "/archivo/a060072d3456050d/",
+      "sha256": "e07a90e41451dcf991dfc00c7684390058784d5013cd5185e9faf4856389d786"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/resultados-online/",
+      "destination": "/resultados/",
+      "archive": "/archivo/c69e10434ee0a592/",
+      "sha256": "8b23a607e8ceeb948df67eebe3201e488f8d9eb752e3bdbde6aa9d28e167f3c0"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/www-saludocupacionalpsv-com/",
+      "destination": "/resultados/",
+      "archive": "/archivo/1716fbe210a51a07/",
+      "sha256": "3d94ffd4b9f8d0c6e28bd16ae66d72c7bb5291027691b9fc9ef895c7100c6aeb"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/znpb_template_mngr/formulario-citas-especialidades/",
+      "destination": "/contacto/",
+      "archive": "/archivo/42897d6aabc2664f/",
+      "sha256": "030c379419297ce1894a914022d5fffa581925734871eef643aa626db52b4351"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/znpb_template_mngr/footer-medical/",
+      "destination": "/contacto/",
+      "archive": "/archivo/b9f71b27f50ac2a7/",
+      "sha256": "f48cca0c9c7bff9a517939dfd5f523f7fe626612bcfd67dc4a6b06016acc1554"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/hospital-management-patient-registration-page/",
+      "destination": "/contacto/",
+      "archive": "/archivo/02f7d26da42d764a/",
+      "sha256": "970275fd08b3e2d7e796bdb75bcad1327b8104ef200124ed155f15b6383f910f"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/category/sin-categoria/",
+      "destination": "/novedades/",
+      "archive": "/archivo/e40f854633d96c76/",
+      "sha256": "2c9012b5f33d7e1de1d3dda41d4a6a5feacf7f0e0e09a7b9c9592aebace290fc"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/servicios/consultorio-dental",
+      "destination": "/servicios/consultorio-dental/",
+      "archive": "/archivo/f2ae80f03b7a33c3/",
+      "sha256": "77afe94bded1a646c4d304224ac6fd40b3e03ba5d5a385a69bdfbd719da2da96"
+    },
+    {
+      "source": "https://saludocupacionalpsv.com/index.html",
+      "destination": "/nosotros/",
+      "archive": "/archivo/95468a787a17a245/",
+      "sha256": "559cba3a510ce4931f1002d7d98b3973658b4117a595e5639d8f9f7b95ad7f48"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/author/san-vicente/",
+      "destination": "/novedades/",
+      "archive": "/archivo/dabfed8fc483ea6b/",
+      "sha256": "7c40a7c5dcce02cc016f36d1871ec8695f201544fa80b32398d14648f6bbd9a1"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/2023/03/",
+      "destination": "/novedades/",
+      "archive": "/archivo/b060079facc40cf5/",
+      "sha256": "e287c0977b02661974d9670166257289ec635905100931e3683c88f347f36717"
+    },
+    {
+      "source": "https://www.policlinicosanvicente.com/2023/",
+      "destination": "/novedades/",
+      "archive": "/archivo/a1b4b515a6921696/",
+      "sha256": "8a936e4c04ccc4f82b81ce95a20175f1299e3ac9ff84f2254aa8883bf55fa449"
+    }
+  ],
+  "assets": [
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-5.png"
+      ],
+      "file": "/images/originales/a7db9158a71773b989458a0f7fc71be813b9ca26de1f6092b8065dc4a7a394b0.png",
+      "sha256": "a7db9158a71773b989458a0f7fc71be813b9ca26de1f6092b8065dc4a7a394b0",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-4.png"
+      ],
+      "file": "/images/originales/982702a004c7315fe270beb7bc73caa9fb1447e4ffb9c9c6dd0b1dfc81319dd7.png",
+      "sha256": "982702a004c7315fe270beb7bc73caa9fb1447e4ffb9c9c6dd0b1dfc81319dd7",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/Atencion-medica-integral-en-Canete-e1773600273806.png"
+      ],
+      "file": "/images/originales/03bf79dc39e060156a9b1a3326c67533d16409552d49f6e658d45e5303c21f74.png",
+      "sha256": "03bf79dc39e060156a9b1a3326c67533d16409552d49f6e658d45e5303c21f74",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/Atencion-medica-integral-en-Canete-e1773600273806-300x149.png"
+      ],
+      "file": "/images/originales/ea31d9b5d016fe8c2e4b60a034fe24204719c9228f1f06c20acc4fb35a05aa2e.png",
+      "sha256": "ea31d9b5d016fe8c2e4b60a034fe24204719c9228f1f06c20acc4fb35a05aa2e",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/Atencion-medica-integral-en-Canete-e1773600273806-1024x509.png"
+      ],
+      "file": "/images/originales/36b0fef7ed9af40eba93518871a3aa3d7f206eb0d4093099d05c444656d0f9c6.png",
+      "sha256": "36b0fef7ed9af40eba93518871a3aa3d7f206eb0d4093099d05c444656d0f9c6",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/Atencion-medica-integral-en-Canete-e1773600273806-768x382.png"
+      ],
+      "file": "/images/originales/d5cbac4e238b49f6427142baaeb8c5c58a0b300e8590cf361697e79ed6fc6943.png",
+      "sha256": "d5cbac4e238b49f6427142baaeb8c5c58a0b300e8590cf361697e79ed6fc6943",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/Atencion-medica-integral-en-Canete-e1773600273806-280x139.png"
+      ],
+      "file": "/images/originales/e268e572d67edb2f850d8ea4e9e270043b94cebbfcfc3b489d80cf7c4164ed7d.png",
+      "sha256": "e268e572d67edb2f850d8ea4e9e270043b94cebbfcfc3b489d80cf7c4164ed7d",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/Atencion-medica-integral-en-Canete-e1773600273806-1210x601.png"
+      ],
+      "file": "/images/originales/a30f2f650ecce7b357353091922d2b07989632c5e4f0e7bb4e19c77e5be537ca.png",
+      "sha256": "a30f2f650ecce7b357353091922d2b07989632c5e4f0e7bb4e19c77e5be537ca",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2026/03/ChatGPT-Image-7-mar-2026-11_53_44-p.m-e1772946621214.png"
+      ],
+      "file": "/images/originales/300fd62077910525b684bd51c25af3e978a87532f9c457dcce3fa6e31c027ff1.png",
+      "sha256": "300fd62077910525b684bd51c25af3e978a87532f9c457dcce3fa6e31c027ff1",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico.jpeg"
+      ],
+      "file": "/images/originales/9854892f69f78722fca79d8a9dc085d51f4f43a8419f8d04b466a1483d7ba012.jpeg",
+      "sha256": "9854892f69f78722fca79d8a9dc085d51f4f43a8419f8d04b466a1483d7ba012",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico-300x135.jpeg"
+      ],
+      "file": "/images/originales/454a84b0a45049e543b1ec4e95a30a57d7263c09ac0c18a275ea3420165d2e7c.jpeg",
+      "sha256": "454a84b0a45049e543b1ec4e95a30a57d7263c09ac0c18a275ea3420165d2e7c",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico-1024x460.jpeg"
+      ],
+      "file": "/images/originales/7d1c8fb79e6481fa02c805497097f26c768f5f04de98e2f5017db811a8a78ca8.jpeg",
+      "sha256": "7d1c8fb79e6481fa02c805497097f26c768f5f04de98e2f5017db811a8a78ca8",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico-768x345.jpeg"
+      ],
+      "file": "/images/originales/e61848dd3e3dc17bfa03973329c4ea8778cd7d67c40375f571866630f0f6f0ad.jpeg",
+      "sha256": "e61848dd3e3dc17bfa03973329c4ea8778cd7d67c40375f571866630f0f6f0ad",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico-1536x690.jpeg"
+      ],
+      "file": "/images/originales/54c92ecd8bbdca6decaffbd1c1d199ef1bc00247d034ffee9a43fa3d3050778c.jpeg",
+      "sha256": "54c92ecd8bbdca6decaffbd1c1d199ef1bc00247d034ffee9a43fa3d3050778c",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico-280x126.jpeg"
+      ],
+      "file": "/images/originales/374461f315fdb3f912e181bc5c892519b273fdb8606d0a207b4605d900981777.jpeg",
+      "sha256": "374461f315fdb3f912e181bc5c892519b273fdb8606d0a207b4605d900981777",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/imagen-lab-Policlinico-1210x544.jpeg"
+      ],
+      "file": "/images/originales/1da54b68448f0eadf77970af7da4fa626cacd7ca9dcbe2c7622fb621290b4765.jpeg",
+      "sha256": "1da54b68448f0eadf77970af7da4fa626cacd7ca9dcbe2c7622fb621290b4765",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-3.png"
+      ],
+      "file": "/images/originales/9b9ac5dc6ee3b2a9a8fa4efb8417617172bba95fa372164bfe886976a8ccfb80.png",
+      "sha256": "9b9ac5dc6ee3b2a9a8fa4efb8417617172bba95fa372164bfe886976a8ccfb80",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-3-300x136.png"
+      ],
+      "file": "/images/originales/ed6c338f23edb82e730b1d9e51daf8d31b76089464488f40cd21547b7cc1ea42.png",
+      "sha256": "ed6c338f23edb82e730b1d9e51daf8d31b76089464488f40cd21547b7cc1ea42",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-3-1024x463.png"
+      ],
+      "file": "/images/originales/df8883094e40be9702cf4a18e96970c7fd098851c22118a49d7a6dd3f58ffd60.png",
+      "sha256": "df8883094e40be9702cf4a18e96970c7fd098851c22118a49d7a6dd3f58ffd60",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-3-768x347.png"
+      ],
+      "file": "/images/originales/da45067271f70f3a27d9316f97ac5cc0f570e46863b85f19d43a03f2312f9f75.png",
+      "sha256": "da45067271f70f3a27d9316f97ac5cc0f570e46863b85f19d43a03f2312f9f75",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-3-280x127.png"
+      ],
+      "file": "/images/originales/337b377f81e781321e5c3045b274caa26268eb2e30b70ea507f25738b93aa12b.png",
+      "sha256": "337b377f81e781321e5c3045b274caa26268eb2e30b70ea507f25738b93aa12b",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-3-1210x547.png"
+      ],
+      "file": "/images/originales/577b7066e2723d6b900106d71b20c7afc619f09efbfa5a71734b2eb3699b356b.png",
+      "sha256": "577b7066e2723d6b900106d71b20c7afc619f09efbfa5a71734b2eb3699b356b",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-4.png"
+      ],
+      "file": "/images/originales/b58e5ca89e6224d23ae43dbb30e245c6315e25d25e53b3a6ef3de1261284cd61.png",
+      "sha256": "b58e5ca89e6224d23ae43dbb30e245c6315e25d25e53b3a6ef3de1261284cd61",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-4-300x136.png"
+      ],
+      "file": "/images/originales/49227a59f6a240b2f76e6c32c9452422a0bd1eb8bad63ce65b221f6ddecd70c6.png",
+      "sha256": "49227a59f6a240b2f76e6c32c9452422a0bd1eb8bad63ce65b221f6ddecd70c6",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-4-1024x463.png"
+      ],
+      "file": "/images/originales/6a2347e56e61d8254c1f6abb97c8e094da649a6646d6d6b6122e42e5275d0d36.png",
+      "sha256": "6a2347e56e61d8254c1f6abb97c8e094da649a6646d6d6b6122e42e5275d0d36",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-4-768x347.png"
+      ],
+      "file": "/images/originales/922b63ce830f42eed9270dc3ae0260c6f38394139e0805be708e01a5abde7283.png",
+      "sha256": "922b63ce830f42eed9270dc3ae0260c6f38394139e0805be708e01a5abde7283",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-4-280x127.png"
+      ],
+      "file": "/images/originales/a787c77abcb01a48325c0066c9a98cece10eb3f22acbf266d8a20d3de382bc22.png",
+      "sha256": "a787c77abcb01a48325c0066c9a98cece10eb3f22acbf266d8a20d3de382bc22",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Si-buscas-Analisis-Clinicos-4-1210x547.png"
+      ],
+      "file": "/images/originales/1ee0f6be1dcb464321b9871bd52524be26c8a4b234fa47fcd17f7e4c93540faf.png",
+      "sha256": "1ee0f6be1dcb464321b9871bd52524be26c8a4b234fa47fcd17f7e4c93540faf",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011.jpg"
+      ],
+      "file": "/images/originales/d93f14d288e7366355ff0939e43476571aa9cf03a32c6af3a77627bd8f6eb82e.jpg",
+      "sha256": "d93f14d288e7366355ff0939e43476571aa9cf03a32c6af3a77627bd8f6eb82e",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-300x300.jpg"
+      ],
+      "file": "/images/originales/db1924ca7cc218402e0004690fbc6546d0b397c8363762e1a6f0d5f6579c624c.jpg",
+      "sha256": "db1924ca7cc218402e0004690fbc6546d0b397c8363762e1a6f0d5f6579c624c",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-1024x1024.jpg"
+      ],
+      "file": "/images/originales/b2286f3962f8d260af3aaff3a9bfa051da227875223ef70bb956694abbe61afa.jpg",
+      "sha256": "b2286f3962f8d260af3aaff3a9bfa051da227875223ef70bb956694abbe61afa",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-150x150.jpg"
+      ],
+      "file": "/images/originales/b1b1a16daa216777d5dc6ece74a15d21f31aeaba892caa59f516793141ae407a.jpg",
+      "sha256": "b1b1a16daa216777d5dc6ece74a15d21f31aeaba892caa59f516793141ae407a",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-768x768.jpg"
+      ],
+      "file": "/images/originales/97584f01561fc393eb8b48d42f72d524f8637a82a9c0b4509c9cfb187b15f4e8.jpg",
+      "sha256": "97584f01561fc393eb8b48d42f72d524f8637a82a9c0b4509c9cfb187b15f4e8",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-1536x1536.jpg"
+      ],
+      "file": "/images/originales/207359aaec32aa7144ee185103267e54236b0f0096609d2eec593f594624bbc3.jpg",
+      "sha256": "207359aaec32aa7144ee185103267e54236b0f0096609d2eec593f594624bbc3",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-187x187.jpg"
+      ],
+      "file": "/images/originales/43f0c33bb4f3d517b4770917833637332c5b92fbd1ee3daecbc402111c7cfd1f.jpg",
+      "sha256": "43f0c33bb4f3d517b4770917833637332c5b92fbd1ee3daecbc402111c7cfd1f",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/01/IMG-20220704-WA0011-1210x1210.jpg"
+      ],
+      "file": "/images/originales/ab39d670e7a98f9c861dc1321d173049dd097944bfc3a7e2439d5d30e7d8779c.jpg",
+      "sha256": "ab39d670e7a98f9c861dc1321d173049dd097944bfc3a7e2439d5d30e7d8779c",
+      "group": "Variantes adaptables"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/doctor-with-stethoscope-2Y8M33R.jpg"
+      ],
+      "file": "/images/originales/912c313179b5d94f5536501aaed412560883d425d64c13501bea397d969c2ab4.jpg",
+      "sha256": "912c313179b5d94f5536501aaed412560883d425d64c13501bea397d969c2ab4",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Si-buscas-Analisis-Clinicos-1.png"
+      ],
+      "file": "/images/originales/31b919b3bda6c709818744f68c53b4f7190d11427c4aa17eff586d57ee80187b.png",
+      "sha256": "31b919b3bda6c709818744f68c53b4f7190d11427c4aa17eff586d57ee80187b",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-22.png"
+      ],
+      "file": "/images/originales/bc36defe5a708ad26cd22d366ec0773686808411c186e2ca4be2c312cd07a028.png",
+      "sha256": "bc36defe5a708ad26cd22d366ec0773686808411c186e2ca4be2c312cd07a028",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/03/IMG-20220202-WA0009.jpg"
+      ],
+      "file": "/images/originales/7dda120915314f82d5773dcb01767eb233b4771d985960d771cd4956c9a628e5.jpg",
+      "sha256": "7dda120915314f82d5773dcb01767eb233b4771d985960d771cd4956c9a628e5",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/03/IMG-20221221-WA0025.jpg"
+      ],
+      "file": "/images/originales/2d3ddde70b817abbfcbfe7ffab7267265e140f4fb3985ced568c517e4750209e.jpg",
+      "sha256": "2d3ddde70b817abbfcbfe7ffab7267265e140f4fb3985ced568c517e4750209e",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/03/IMG-20220202-WA0013.jpg"
+      ],
+      "file": "/images/originales/3519d27217ad988626201090ec294cc77684a8f0f0af939c20179342c87372e1.jpg",
+      "sha256": "3519d27217ad988626201090ec294cc77684a8f0f0af939c20179342c87372e1",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/01/cropped-s-1-32x32.png"
+      ],
+      "file": "/images/originales/83b5083fb690228575902ed2e6e47b2e2aeef8c77df907be7c713e0ad2a27045.png",
+      "sha256": "83b5083fb690228575902ed2e6e47b2e2aeef8c77df907be7c713e0ad2a27045",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/01/cropped-s-1-192x192.png"
+      ],
+      "file": "/images/originales/1d7a729c10c48223c90600d6200c9ba7adff752d4c0634f57d2313e1bc4cdae6.png",
+      "sha256": "1d7a729c10c48223c90600d6200c9ba7adff752d4c0634f57d2313e1bc4cdae6",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/01/cropped-s-1-180x180.png"
+      ],
+      "file": "/images/originales/e1c5a8ad1b7b6b712d1f01e2d835f9ad6ddeed649a9d2ed6c81a8d5379a01d3f.png",
+      "sha256": "e1c5a8ad1b7b6b712d1f01e2d835f9ad6ddeed649a9d2ed6c81a8d5379a01d3f",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/01/cropped-s-1-270x270.png"
+      ],
+      "file": "/images/originales/df66a2fe1ef0af755420150a561a5d9e8c37c36ec4ad0c98ba35c0b64e97f47b.png",
+      "sha256": "df66a2fe1ef0af755420150a561a5d9e8c37c36ec4ad0c98ba35c0b64e97f47b",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-13.png"
+      ],
+      "file": "/images/originales/84a49db8defb6ee6fd13a85a426cabb338385bf60cd06ad3d7ef23b474ade9f0.png",
+      "sha256": "84a49db8defb6ee6fd13a85a426cabb338385bf60cd06ad3d7ef23b474ade9f0",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-14.png"
+      ],
+      "file": "/images/originales/7cb24e7b506f27ea3048a9e1223cb33779cebeaedd4cd4584988d92453bdb849.png",
+      "sha256": "7cb24e7b506f27ea3048a9e1223cb33779cebeaedd4cd4584988d92453bdb849",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-17.png"
+      ],
+      "file": "/images/originales/5170c31a8ee7f7f0e726432bf3414eb2b299c5b6fef7430e1e3a1f3d0644ead6.png",
+      "sha256": "5170c31a8ee7f7f0e726432bf3414eb2b299c5b6fef7430e1e3a1f3d0644ead6",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-16.png"
+      ],
+      "file": "/images/originales/996cb51d2650e3722558b90b34a4f0de0b60137fe433527096386ea47d7ecd43.png",
+      "sha256": "996cb51d2650e3722558b90b34a4f0de0b60137fe433527096386ea47d7ecd43",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-20.png"
+      ],
+      "file": "/images/originales/0d78d58acc72d91eb7f25ed171d99cb1d7efc148e3790a741b48b71a3d894a32.png",
+      "sha256": "0d78d58acc72d91eb7f25ed171d99cb1d7efc148e3790a741b48b71a3d894a32",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-21.png"
+      ],
+      "file": "/images/originales/80ebebc0b03364b6e3d433d118efae770fd92956451089b811e344ee2b9801d3.png",
+      "sha256": "80ebebc0b03364b6e3d433d118efae770fd92956451089b811e344ee2b9801d3",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram.png"
+      ],
+      "file": "/images/originales/a54b94e751067c71fa8844022eb6fd6354486eb680a9f843712d76bcfdd2ef3b.png",
+      "sha256": "a54b94e751067c71fa8844022eb6fd6354486eb680a9f843712d76bcfdd2ef3b",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-1.png"
+      ],
+      "file": "/images/originales/4f0da4f1bf1afe9afb7c8c48cc5396894d424befa07c2790104b135f15d6bc92.png",
+      "sha256": "4f0da4f1bf1afe9afb7c8c48cc5396894d424befa07c2790104b135f15d6bc92",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-2-1.png"
+      ],
+      "file": "/images/originales/73ece6e3878449e7bda332eb228eb495d4297078c3cda788b6d6c96e113dbd85.png",
+      "sha256": "73ece6e3878449e7bda332eb228eb495d4297078c3cda788b6d6c96e113dbd85",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-3.png"
+      ],
+      "file": "/images/originales/272a76238efd5e53d7c0110da6e144ee606a11a6869df90513b0d798cd1b819c.png",
+      "sha256": "272a76238efd5e53d7c0110da6e144ee606a11a6869df90513b0d798cd1b819c",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-6.png"
+      ],
+      "file": "/images/originales/3bde67402514e53890d56d3ed0a72d542824a1cfde9e55c0944be851d9204d65.png",
+      "sha256": "3bde67402514e53890d56d3ed0a72d542824a1cfde9e55c0944be851d9204d65",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-7.png"
+      ],
+      "file": "/images/originales/0f0469c3482d72a6b047d511da77971d262288d0015aa6a82d49d01ccb13ad2b.png",
+      "sha256": "0f0469c3482d72a6b047d511da77971d262288d0015aa6a82d49d01ccb13ad2b",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-8.png"
+      ],
+      "file": "/images/originales/9b86941b39bae2acba246547f3513c7f7084b4f979f0c9bb3477fe7007f53d73.png",
+      "sha256": "9b86941b39bae2acba246547f3513c7f7084b4f979f0c9bb3477fe7007f53d73",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-9.png"
+      ],
+      "file": "/images/originales/a4fb6f15350f7eb76af16329cea1a8e431dfc9ed439399a6303b8d48ebd19c19.png",
+      "sha256": "a4fb6f15350f7eb76af16329cea1a8e431dfc9ed439399a6303b8d48ebd19c19",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Copia-de-Copia-de-Copia-de-Frase-Famosa-con-mancha-y-flores-Post-para-Instagram-10.png"
+      ],
+      "file": "/images/originales/15c70a16b3247780794b4ac68cfc30cea974dc969c5a5f5189c94bd12bb74b09.png",
+      "sha256": "15c70a16b3247780794b4ac68cfc30cea974dc969c5a5f5189c94bd12bb74b09",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/DSC_0221.jpg",
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-7.jpg"
+      ],
+      "file": "/images/originales/c918424bb9b6e16f58bf541e357649312622760eb2527db0dcc3d5ec7dbdc00b.jpg",
+      "sha256": "c918424bb9b6e16f58bf541e357649312622760eb2527db0dcc3d5ec7dbdc00b",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/DSC_0183.jpg"
+      ],
+      "file": "/images/originales/3f680a669c99bd0c3aac2eb1b87196673b9dc613548b1516f6c2632551ec045e.jpg",
+      "sha256": "3f680a669c99bd0c3aac2eb1b87196673b9dc613548b1516f6c2632551ec045e",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/_BAU0255.jpg",
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-4.jpg"
+      ],
+      "file": "/images/originales/f54f2d1e8b8b25d8b187f6f401da0dcca87d8d3128c6b9f4a15ce70db36fb82a.jpg",
+      "sha256": "f54f2d1e8b8b25d8b187f6f401da0dcca87d8d3128c6b9f4a15ce70db36fb82a",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio-2.jpg"
+      ],
+      "file": "/images/originales/54c842810c5cd2d53d63985f92ac00f579129dbc98e8cf540cda5d1eaa4ef901.jpg",
+      "sha256": "54c842810c5cd2d53d63985f92ac00f579129dbc98e8cf540cda5d1eaa4ef901",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/clients/client-1.png"
+      ],
+      "file": "/images/originales/926a806801972a6e575dc6416adb4ac5fbb33077a94c5cee33b8a0d4477c9de7.png",
+      "sha256": "926a806801972a6e575dc6416adb4ac5fbb33077a94c5cee33b8a0d4477c9de7",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/clients/client-2.png"
+      ],
+      "file": "/images/originales/0da8f04d3572a21e36e94e8e800a61d47cbc4d821635d8a877f7673b96464781.png",
+      "sha256": "0da8f04d3572a21e36e94e8e800a61d47cbc4d821635d8a877f7673b96464781",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/clients/client-3.png"
+      ],
+      "file": "/images/originales/7e7db5a326ed5a83721cc4677c20c8150134c9b9278973053a726684f179e46e.png",
+      "sha256": "7e7db5a326ed5a83721cc4677c20c8150134c9b9278973053a726684f179e46e",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/clients/client-4.png"
+      ],
+      "file": "/images/originales/2352ecba1f6d62de8b5112813aac920e688a8c46a7fd69cb2a6a18f80742097c.png",
+      "sha256": "2352ecba1f6d62de8b5112813aac920e688a8c46a7fd69cb2a6a18f80742097c",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/clients/client-5.png"
+      ],
+      "file": "/images/originales/59369d0e5e220ff8ef265dd0e589c6accd969b07578b6db82d12285e78f4d51c.png",
+      "sha256": "59369d0e5e220ff8ef265dd0e589c6accd969b07578b6db82d12285e78f4d51c",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/clients/client-6.png"
+      ],
+      "file": "/images/originales/e1d4c2f4cf74ed210b485f5a728d859cfb54f14fb4250fcd326c6b85c7676d4c.png",
+      "sha256": "e1d4c2f4cf74ed210b485f5a728d859cfb54f14fb4250fcd326c6b85c7676d4c",
+      "group": "Clientes y referencias"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/prueba2.gif"
+      ],
+      "file": "/images/originales/a3f16d244eb1035fa3ae005924c386eb377cc15b772e1ae5a8550da058555f9c.gif",
+      "sha256": "a3f16d244eb1035fa3ae005924c386eb377cc15b772e1ae5a8550da058555f9c",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-1.jpg"
+      ],
+      "file": "/images/originales/d9720ae0e57cf9f02e9751f5bd4616bba7446ca8df0c9defd157ff48f4a302b9.jpg",
+      "sha256": "d9720ae0e57cf9f02e9751f5bd4616bba7446ca8df0c9defd157ff48f4a302b9",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-2.jpg"
+      ],
+      "file": "/images/originales/c4c0fe43301793090d36518760df2e58325ca0d681bcf75c449af3c9e7f84812.jpg",
+      "sha256": "c4c0fe43301793090d36518760df2e58325ca0d681bcf75c449af3c9e7f84812",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-3.jpg"
+      ],
+      "file": "/images/originales/fefa893f06244cbffde98f2f7ee1c1fcc4c371aaa896f261e442c5907ee80cfd.jpg",
+      "sha256": "fefa893f06244cbffde98f2f7ee1c1fcc4c371aaa896f261e442c5907ee80cfd",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-5.jpg"
+      ],
+      "file": "/images/originales/7568f6a9a14d6b7b80d1c5cba4ed6ba2953dabbfe0e14ebac965bc8fa15ec807.jpg",
+      "sha256": "7568f6a9a14d6b7b80d1c5cba4ed6ba2953dabbfe0e14ebac965bc8fa15ec807",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-6.jpg"
+      ],
+      "file": "/images/originales/18c8151c7534aec4006ae4bb48ce291c66059b6e9785972413eac13e03bb13da.jpg",
+      "sha256": "18c8151c7534aec4006ae4bb48ce291c66059b6e9785972413eac13e03bb13da",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-8.jpg"
+      ],
+      "file": "/images/originales/f23e6e4a9aaac41e804faf2a2cfed84b15157cc35116fe786d111e348221da06.jpg",
+      "sha256": "f23e6e4a9aaac41e804faf2a2cfed84b15157cc35116fe786d111e348221da06",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/portfolio/portfolio-9.jpg"
+      ],
+      "file": "/images/originales/33693c5e839ce7246e459913c523f8f17b6388c135589cdaf5285759148712d2.jpg",
+      "sha256": "33693c5e839ce7246e459913c523f8f17b6388c135589cdaf5285759148712d2",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/team/team-1.jpg"
+      ],
+      "file": "/images/originales/8e733d8a9a397fe7e2e8e285d01ee64c2f154f20f3361357e59baadd75002bc1.jpg",
+      "sha256": "8e733d8a9a397fe7e2e8e285d01ee64c2f154f20f3361357e59baadd75002bc1",
+      "group": "Equipo médico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/team/team-2.jpeg"
+      ],
+      "file": "/images/originales/a3c5b3d9704fc16bb2a4c61a9f6d6037542d32046cdce5cb3d30aa90552b49a2.jpeg",
+      "sha256": "a3c5b3d9704fc16bb2a4c61a9f6d6037542d32046cdce5cb3d30aa90552b49a2",
+      "group": "Equipo médico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/team/team-3.jpg"
+      ],
+      "file": "/images/originales/579494929cebc4653ae688af712536d9babc96bc02fb2602d68271d979ef1b89.jpg",
+      "sha256": "579494929cebc4653ae688af712536d9babc96bc02fb2602d68271d979ef1b89",
+      "group": "Equipo médico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/team/team-4.png"
+      ],
+      "file": "/images/originales/47e26f61e051a0417972c018e6cf6ec33029c11be2d1a76b8b8649e6460ee509.png",
+      "sha256": "47e26f61e051a0417972c018e6cf6ec33029c11be2d1a76b8b8649e6460ee509",
+      "group": "Equipo médico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/probando.png"
+      ],
+      "file": "/images/originales/fc9f84c4d4f9565799907813b44cf51150a4242f725b5d451544aaacfa51530e.png",
+      "sha256": "fc9f84c4d4f9565799907813b44cf51150a4242f725b5d451544aaacfa51530e",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/favicon.png",
+        "https://saludocupacionalpsv.com/assets/img/apple-touch-icon.png"
+      ],
+      "file": "/images/originales/099c31dba012170405b70fa9ec55a47fc6063707babfbb8b161b0dc80581f31a.png",
+      "sha256": "099c31dba012170405b70fa9ec55a47fc6063707babfbb8b161b0dc80581f31a",
+      "group": "Identidad"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2019/08/holdepe-2019.jpeg"
+      ],
+      "file": "/images/originales/7eec5a783d1f4dd1b19362240128353716fc7fd4a1c91ffd4e49cb3c45785348.jpeg",
+      "sha256": "7eec5a783d1f4dd1b19362240128353716fc7fd4a1c91ffd4e49cb3c45785348",
+      "group": "Documentos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/06/WhatsApp-Image-Acreditacion.jpeg"
+      ],
+      "file": "/images/originales/5ee62ba6254a36ff43a518543ef97baea6a25669684a9258f0cbe3cbbaced49e.jpeg",
+      "sha256": "5ee62ba6254a36ff43a518543ef97baea6a25669684a9258f0cbe3cbbaced49e",
+      "group": "Documentos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/11/RD-878-ACREDITACION-2023-1-2024.pdf"
+      ],
+      "file": "/documents/originales/8daeedfd6d541606fb220d617bcd2a2113e2def7dedd5ae0518a9234eceeaede.pdf",
+      "sha256": "8daeedfd6d541606fb220d617bcd2a2113e2def7dedd5ae0518a9234eceeaede",
+      "group": "Documentos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2023/06/Acreditacion-2022-12-Jun-2023-18-24-10.pdf"
+      ],
+      "file": "/documents/originales/5d0655a2ab342366bcaba58636cc02ab0b61fa4f195c80e1d3d705e68c23c349.pdf",
+      "sha256": "5d0655a2ab342366bcaba58636cc02ab0b61fa4f195c80e1d3d705e68c23c349",
+      "group": "Documentos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2019/09/Acreditaci%C3%B3n-2019-2020.pdf",
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2019/09/Acreditación-2019-2020.pdf"
+      ],
+      "file": "/documents/originales/df7f376688e58deac8fbf2f6237f1eddcfc822dde992166a47491f0b25791fda.pdf",
+      "sha256": "df7f376688e58deac8fbf2f6237f1eddcfc822dde992166a47491f0b25791fda",
+      "group": "Documentos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/08/RM-078-2018-POLICLINICO-SAN-VICENTE-SALUD-OCUPACIONAL-POL.pdf"
+      ],
+      "file": "/documents/originales/f93ec39f0d6132999b71934b432ff3da3a200b5027b990b9340b943134023962.pdf",
+      "sha256": "f93ec39f0d6132999b71934b432ff3da3a200b5027b990b9340b943134023962",
+      "group": "Documentos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2020/06/Constancia-de-registro-ce980840.pdf"
+      ],
+      "file": "/documents/originales/55ef4af48dc335bc7150fb7560580aa01a68e77d846674c1d3a55c61a9c6c913.pdf",
+      "sha256": "55ef4af48dc335bc7150fb7560580aa01a68e77d846674c1d3a55c61a9c6c913",
+      "group": "Documentos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Policlinico-1-1.png"
+      ],
+      "file": "/images/originales/0d7b2e3fcf1a20b3e0642c10a5aafc56ec47b764baac34974693150af450b3cb.png",
+      "sha256": "0d7b2e3fcf1a20b3e0642c10a5aafc56ec47b764baac34974693150af450b3cb",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Policlinico-1.png"
+      ],
+      "file": "/images/originales/f4e99ac9f6d21f968731c78d1bebf6a9bbe99c88a3133594e1833e35fe481eae.png",
+      "sha256": "f4e99ac9f6d21f968731c78d1bebf6a9bbe99c88a3133594e1833e35fe481eae",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Policlinico-1.png"
+      ],
+      "file": "/images/originales/cc78e6f057b7d06d7fabac6113c477fbf2095ecab486370cee618d24fdb40868.png",
+      "sha256": "cc78e6f057b7d06d7fabac6113c477fbf2095ecab486370cee618d24fdb40868",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/analisis-clinicos-policlinico-san-vicente.jpg"
+      ],
+      "file": "/images/originales/d780def8524acdc234384fbcef929baa66a194c2ae6e16bbc7396226f00a0ef1.jpg",
+      "sha256": "d780def8524acdc234384fbcef929baa66a194c2ae6e16bbc7396226f00a0ef1",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/icono-de-linea-espirometria-senales-vectoriales-para-graficos-web-203463182.jpg"
+      ],
+      "file": "/images/originales/0ed57ee1037c76aedb52c07e0c9824b8e71aa5f9b6c2c724655436afacfe7dc9.jpg",
+      "sha256": "0ed57ee1037c76aedb52c07e0c9824b8e71aa5f9b6c2c724655436afacfe7dc9",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/IconoPsicosensometrico-300x206-1.png"
+      ],
+      "file": "/images/originales/adbe6f3995066e9a0bdcafd970c658f6195178e742d379ad1a34d0a70d99bb53.png",
+      "sha256": "adbe6f3995066e9a0bdcafd970c658f6195178e742d379ad1a34d0a70d99bb53",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/istockphoto-1216600243-1024x1024-1.jpg"
+      ],
+      "file": "/images/originales/51f6dcc83b89e7e704cf63e0fe3ef5f952bbfcb6ef73249e7279ba4903ae7384.jpg",
+      "sha256": "51f6dcc83b89e7e704cf63e0fe3ef5f952bbfcb6ef73249e7279ba4903ae7384",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/examenes-medicos-policlinico-san-vicente.jpg"
+      ],
+      "file": "/images/originales/48480dfa8bddf39c8d4cd17e864a2599c2b874f7d0546e3645a16db13e13dadd.jpg",
+      "sha256": "48480dfa8bddf39c8d4cd17e864a2599c2b874f7d0546e3645a16db13e13dadd",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/extraciones.png"
+      ],
+      "file": "/images/originales/7dbc884590745d60efd5f0cef155967fba3fae4506d7e3adaea182bd905ae955.png",
+      "sha256": "7dbc884590745d60efd5f0cef155967fba3fae4506d7e3adaea182bd905ae955",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/obturaciones-1.png"
+      ],
+      "file": "/images/originales/833a7957f38cffd943910abf9728477791af5b1db01670eed68d0df26a63e036.png",
+      "sha256": "833a7957f38cffd943910abf9728477791af5b1db01670eed68d0df26a63e036",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/protesis.png"
+      ],
+      "file": "/images/originales/62d44fa0f1c966488bbdaeb0d9a3702fe597754a4318b56fb6a1328626168e10.png",
+      "sha256": "62d44fa0f1c966488bbdaeb0d9a3702fe597754a4318b56fb6a1328626168e10",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/puentes.png"
+      ],
+      "file": "/images/originales/c0407f450af28e737fae1f7cbc7082c9a3cb4dc96ac4a02dd2a744571b8dc7a7.png",
+      "sha256": "c0407f450af28e737fae1f7cbc7082c9a3cb4dc96ac4a02dd2a744571b8dc7a7",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/ortodoncia.png"
+      ],
+      "file": "/images/originales/1c4b3191392160d2759ea1c46ed23d7c2a6e5f5ec974d85a0212d69a43b7592b.png",
+      "sha256": "1c4b3191392160d2759ea1c46ed23d7c2a6e5f5ec974d85a0212d69a43b7592b",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/endodoncia.png"
+      ],
+      "file": "/images/originales/830065f62f6d6cddab7430f8c363c3ddb1743ddf1a9db10425df1bcf7584c9d2.png",
+      "sha256": "830065f62f6d6cddab7430f8c363c3ddb1743ddf1a9db10425df1bcf7584c9d2",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/blanqueamiento-denrtal.png"
+      ],
+      "file": "/images/originales/e2a04dc4f83f3204e3d2d339a77881be77eed006bd8da42e5b2f7f2d6bd169ae.png",
+      "sha256": "e2a04dc4f83f3204e3d2d339a77881be77eed006bd8da42e5b2f7f2d6bd169ae",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/profilaxis.png"
+      ],
+      "file": "/images/originales/0257e1d8b7a0993dda5332f50edf04e1c78e3dc70fb3ac10454c2b627c802fe0.png",
+      "sha256": "0257e1d8b7a0993dda5332f50edf04e1c78e3dc70fb3ac10454c2b627c802fe0",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/03/servicio-dental-policlinico-san-vicente-1.jpg"
+      ],
+      "file": "/images/originales/55a581e7768b893b8a9aa4783ffa2702ab1c27322a2278909158b11424abaddd.jpg",
+      "sha256": "55a581e7768b893b8a9aa4783ffa2702ab1c27322a2278909158b11424abaddd",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/atencion-medica-policlinico-san-vicente.jpg"
+      ],
+      "file": "/images/originales/1a28bb5025921b07fd49a56074d9cb6b83a866d382fb5642aa1509e916d0f52f.jpg",
+      "sha256": "1a28bb5025921b07fd49a56074d9cb6b83a866d382fb5642aa1509e916d0f52f",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/clinica-la-luz-gineco-obstetricia-main-1.jpg"
+      ],
+      "file": "/images/originales/1e42754bce2855a918513e7196e3edd1527b52d0909167d9ac5f6b60e6f92ee6.jpg",
+      "sha256": "1e42754bce2855a918513e7196e3edd1527b52d0909167d9ac5f6b60e6f92ee6",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Copia-de-Si-buscas-Analisis-Clinicos-5.png"
+      ],
+      "file": "/images/originales/49844dcf70d7a211956679d75bd3a753f1c3f9f49a56c59cebbd6dece1b109e5.png",
+      "sha256": "49844dcf70d7a211956679d75bd3a753f1c3f9f49a56c59cebbd6dece1b109e5",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/img/cta-bg.jpg"
+      ],
+      "file": "/images/originales/ca0c9139b8c951a16a2e60e36805f735aedf7e9355a9afde457ac76261ddc3c2.jpg",
+      "sha256": "ca0c9139b8c951a16a2e60e36805f735aedf7e9355a9afde457ac76261ddc3c2",
+      "group": "Fotografías del policlínico"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/vendor/boxicons/fonts/boxicons.svg"
+      ],
+      "file": "/images/originales/3fe502d8c8f6a0bb86fc258e16aa6ec95a684ee50d693bd4fe305b467fd270bb.svg",
+      "sha256": "3fe502d8c8f6a0bb86fc258e16aa6ec95a684ee50d693bd4fe305b467fd270bb",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://saludocupacionalpsv.com/assets/vendor/remixicon/remixicon.svg?t=1705244689813"
+      ],
+      "file": "/images/originales/698d5b846847644bbf3f50ffcf72fd9762321aac79c3db135c13b8c24e05afbe.svg",
+      "sha256": "698d5b846847644bbf3f50ffcf72fd9762321aac79c3db135c13b8c24e05afbe",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/template_helpers/icons/glyphicons_halflingsregular/glyphicons_halflingsregular.svg"
+      ],
+      "file": "/images/originales/42f60659d265c1a3c30f9fa42abcbb56bd4a53af4d83d316d6dd7a36903c43e5.svg",
+      "sha256": "42f60659d265c1a3c30f9fa42abcbb56bd4a53af4d83d316d6dd7a36903c43e5",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/select-arrow.svg"
+      ],
+      "file": "/images/originales/a53aa664e6c9b082c8d6f6f84ffd980a7fb7ce9f2dedbfa02167ffed8ac8a386.svg",
+      "sha256": "a53aa664e6c9b082c8d6f6f84ffd980a7fb7ce9f2dedbfa02167ffed8ac8a386",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/shadow-up.png"
+      ],
+      "file": "/images/originales/2cc7b87704d163b6f163abceecc3655501bec725833265b27ad5836f0b806f2a.png",
+      "sha256": "2cc7b87704d163b6f163abceecc3655501bec725833265b27ad5836f0b806f2a",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/shadow-down.png"
+      ],
+      "file": "/images/originales/fd3b28676e1f29c7332226493f979897da0680f5f80161faf27dfcae437eb81e.png",
+      "sha256": "fd3b28676e1f29c7332226493f979897da0680f5f80161faf27dfcae437eb81e",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/bottom_mask.png"
+      ],
+      "file": "/images/originales/76f4a389985ff2a56f9323213d1570b0dd8eccfd7ef616fc1b0b87e9cc407b49.png",
+      "sha256": "76f4a389985ff2a56f9323213d1570b0dd8eccfd7ef616fc1b0b87e9cc407b49",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/bottom_mask2.png"
+      ],
+      "file": "/images/originales/bf83c6a128ade11800c0783b802edd5f46e74585ee1b081a3719923d38795211.png",
+      "sha256": "bf83c6a128ade11800c0783b802edd5f46e74585ee1b081a3719923d38795211",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/ring-alt.svg"
+      ],
+      "file": "/images/originales/0d47959ba966ebde5b1cafdc36736e0de8534ced5b1210565990b985ac54ee7a.svg",
+      "sha256": "0d47959ba966ebde5b1cafdc36736e0de8534ced5b1210565990b985ac54ee7a",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/hoverme.png"
+      ],
+      "file": "/images/originales/0fd935a62c3d2f24418ddf1c817fb3920042b674df7fdec21e0f5dcb8bd1b0cd.png",
+      "sha256": "0fd935a62c3d2f24418ddf1c817fb3920042b674df7fdec21e0f5dcb8bd1b0cd",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/say_hi.png"
+      ],
+      "file": "/images/originales/6a129719130770f4e6d2393a0ab664543a34f1d234ffdc8b1274f3b2e5993e48.png",
+      "sha256": "6a129719130770f4e6d2393a0ab664543a34f1d234ffdc8b1274f3b2e5993e48",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/twitter-bird.png"
+      ],
+      "file": "/images/originales/2f4967ea15c8a0188c9afc237ad96c7ec89b212ea45a33e7e76d8c98fb7f2e09.png",
+      "sha256": "2f4967ea15c8a0188c9afc237ad96c7ec89b212ea45a33e7e76d8c98fb7f2e09",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/say_hi_smaller.png"
+      ],
+      "file": "/images/originales/56f89d16b3638383e8baa978a767aa65f34f21a15746444f3dac6aa31760274f.png",
+      "sha256": "56f89d16b3638383e8baa978a767aa65f34f21a15746444f3dac6aa31760274f",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/sistema-de-citas-medicas.jpg"
+      ],
+      "file": "/images/originales/d944ba9d924538e9bc6097418e086136f2c4bb585bbbe0d23f1a3e0ba3281203.jpg",
+      "sha256": "d944ba9d924538e9bc6097418e086136f2c4bb585bbbe0d23f1a3e0ba3281203",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-1.png"
+      ],
+      "file": "/images/originales/9fd07bf8b438438491c82cb370654797f1b734eb98217d1e05d8d0454a851b4c.png",
+      "sha256": "9fd07bf8b438438491c82cb370654797f1b734eb98217d1e05d8d0454a851b4c",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-2.png"
+      ],
+      "file": "/images/originales/a4f30e9804c9ee38064af6317f4dacc238bb065ab298d0aba7bca1e6fdf49774.png",
+      "sha256": "a4f30e9804c9ee38064af6317f4dacc238bb065ab298d0aba7bca1e6fdf49774",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-12.png"
+      ],
+      "file": "/images/originales/10b91717cd0d1b3bce896b80e081f7aeaa2c6a4453ee48c52db76936b6041f57.png",
+      "sha256": "10b91717cd0d1b3bce896b80e081f7aeaa2c6a4453ee48c52db76936b6041f57",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-6-1.png"
+      ],
+      "file": "/images/originales/2c3794627002b668ca4772b4745eb33c9e88e40149903e8593ff98135c8275a6.png",
+      "sha256": "2c3794627002b668ca4772b4745eb33c9e88e40149903e8593ff98135c8275a6",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-7.png"
+      ],
+      "file": "/images/originales/8f5cdbdfb428a36522069bb997e8305193e5939b8ad5c3f7e9def8f163fc2e6a.png",
+      "sha256": "8f5cdbdfb428a36522069bb997e8305193e5939b8ad5c3f7e9def8f163fc2e6a",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-9.png"
+      ],
+      "file": "/images/originales/bccc4a711f4fea7c207efc33e474426d5aa0326974c865381502668ed11e0fcb.png",
+      "sha256": "bccc4a711f4fea7c207efc33e474426d5aa0326974c865381502668ed11e0fcb",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/Diseno-sin-titulo-11.png"
+      ],
+      "file": "/images/originales/e99d09456b03c8426d46b52838db29a38d429249650bb2c58de09902dcdc6cd5.png",
+      "sha256": "e99d09456b03c8426d46b52838db29a38d429249650bb2c58de09902dcdc6cd5",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2021/08/b2ap3_large_pulmon.jpg"
+      ],
+      "file": "/images/originales/867eeb33ea1bf1d8fc1b193c6f4ffdc043e3614a6ecca298d9498f146f0b6aec.jpg",
+      "sha256": "867eeb33ea1bf1d8fc1b193c6f4ffdc043e3614a6ecca298d9498f146f0b6aec",
+      "group": "Recursos gráficos"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/images/glare-effect.png"
+      ],
+      "file": "/images/originales/239650445c6a2ee2d7e068971bac510d45424a5c750afe55545e8f2c5e9e0d49.png",
+      "sha256": "239650445c6a2ee2d7e068971bac510d45424a5c750afe55545e8f2c5e9e0d49",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/themes/kallyas/template_helpers/icons/kl-social-icons/kl-social-icons.svg"
+      ],
+      "file": "/images/originales/54445200c4fd4a952dc60e79cebb53339cdff5d3959de02247d12e9313995bab.svg",
+      "sha256": "54445200c4fd4a952dc60e79cebb53339cdff5d3959de02247d12e9313995bab",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/zn_fonts/Flaticon/Flaticon.svg"
+      ],
+      "file": "/images/originales/d145e50a2fd408d76074a3e79db570f922fdd9f92dde42cc71cfe8cfc8755825.svg",
+      "sha256": "d145e50a2fd408d76074a3e79db570f922fdd9f92dde42cc71cfe8cfc8755825",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/zn_fonts/icomoon/icomoon.svg"
+      ],
+      "file": "/images/originales/7f5ee2aa1ab3807449c63bb8a0e607cac5aca4eb50074f0c2249c2b03cecb231.svg",
+      "sha256": "7f5ee2aa1ab3807449c63bb8a0e607cac5aca4eb50074f0c2249c2b03cecb231",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/zn_fonts/icofont/icofont.svg"
+      ],
+      "file": "/images/originales/667f31ea1b0f726e62ca628f730aa94d25b7e408886962233387ff5ed9541638.svg",
+      "sha256": "667f31ea1b0f726e62ca628f730aa94d25b7e408886962233387ff5ed9541638",
+      "group": "Recursos de interfaz"
+    },
+    {
+      "source": [
+        "https://www.policlinicosanvicente.com/wp-content/uploads/2018/02/leaguespartan-bold.svg"
+      ],
+      "file": "/images/originales/42efb1130d66a759a1e299dc17af2d1dc691d3b36caf651a0d433412e5ed3f22.svg",
+      "sha256": "42efb1130d66a759a1e299dc17af2d1dc691d3b36caf651a0d433412e5ed3f22",
+      "group": "Recursos de interfaz"
+    }
+  ]
+}

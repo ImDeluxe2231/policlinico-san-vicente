@@ -1,0 +1,43 @@
+﻿ubicacion,tema,imagen,tipo,uso
+/especialidades/cardiologia/,Cardiología,/images/rediseno/consulta-general.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/especialidades/neurologia/,Neurología,/images/rediseno/consulta-especializada.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/especialidades/psiquiatria/,Psiquiatría,/images/rediseno/consulta-familiar.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/especialidades/medicina-general/,Medicina General,/images/atencion.jpg,Fotografía real del policlínico,Tarjeta del directorio y encabezado del detalle
+/especialidades/medicina-interna/,Medicina Interna,/images/rediseno/evaluacion-pulmonar.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/especialidades/ginecologia/,Ginecología,/images/rediseno/ginecologia-consulta.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/especialidades/psicologia/,Psicología,/images/rediseno/cuidado-paciente.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/especialidades/traumatologia/,Traumatología,/images/rediseno/evaluacion.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/laboratorio-clinico/,Laboratorio clínico,/images/rediseno/laboratorio-muestras.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/ecografias/,Ecografías,/images/rediseno/ecografia-estudio.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/radiografias/,Radiografías,/images/apoyo/radiografia.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/consultorio-dental/,Consultorio dental,/images/rediseno/odontologia-atencion.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/salud-ocupacional/,Salud ocupacional,/images/rediseno/ocupacional-equipo.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/atencion-a-domicilio/,Atención a domicilio,/images/rediseno/domicilio-atencion.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/diagnostico-por-imagenes/,Diagnóstico por imágenes,/images/rediseno/ecografia-consulta.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/salud-asistencial/,Salud asistencial,/images/rediseno/equipo-clinico.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/electrocardiograma/,Electrocardiograma,/images/apoyo/consulta.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/espirometria/,Espirometría,/images/apoyo/bienestar.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/audiometria/,Audiometría,/images/rediseno/enfermeria.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/psicosensometria/,Psicosensometría,/images/rediseno/portal-profesional.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/servicios/descarte-covid-19/,Descarte de COVID-19,/images/rediseno/personal-laboratorio.webp,Recurso de atención; puede ser ilustrativo,Tarjeta del directorio y encabezado del detalle
+/#servicios,Consultas médicas,/images/rediseno/acceso-digital.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Análisis clínicos,/images/rediseno/laboratorio-muestras.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Ecografías,/images/rediseno/ecografia-estudio.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Salud ocupacional,/images/rediseno/ocupacional-equipo.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Radiografía digital,/images/apoyo/radiografia.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Odontología,/images/rediseno/odontologia-atencion.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Atención a domicilio,/images/rediseno/domicilio-atencion.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/#servicios,Resultados en línea,/images/rediseno/resultados-digitales.webp,Recurso ilustrativo de las publicaciones originales,Resumen de servicio
+/,Presentación,/images/instalaciones.jpg,Fotografía real recuperada del policlínico,Presentación e información institucional
+/,Presentación,/images/rediseno/procedimiento.webp,Fotografía real recuperada del policlínico,Presentación e información institucional
+/,Presentación,/images/rediseno/fachada.webp,Fotografía real recuperada del policlínico,Presentación e información institucional
+/,Empresas,/images/rediseno/equipo-clinico.webp,Fotografía real recuperada del policlínico,Presentación e información institucional
+/,Nosotros,/images/rediseno/medico-consultorio.webp,Fotografía real recuperada del policlínico,Presentación e información institucional
+/,Contacto,/images/rediseno/enfermeria.webp,Fotografía real recuperada del policlínico,Presentación e información institucional
+/#equipo,Dr. Rolando Perez Vicente,/images/equipo-rolando.jpg,Fotografía de profesional publicada por el policlínico,Resumen del equipo y página de profesionales
+/#equipo,Dr. Josué Serva Quisuroco,/images/equipo-josue.jpeg,Fotografía de profesional publicada por el policlínico,Resumen del equipo y página de profesionales
+/#equipo,Dr. Diego Gallegos,/images/equipo-diego.jpg,Fotografía de profesional publicada por el policlínico,Resumen del equipo y página de profesionales
+/#equipo,Dra. Mary Borjas García,/images/equipo-mary.png,Fotografía de profesional publicada por el policlínico,Resumen del equipo y página de profesionales
+/nosotros/,Quiénes somos,/images/rediseno/recepcion-referencia.png,Ilustración generada desde la referencia de diseño; no representa personas o instalaciones reales,Carrusel identificado como imagen referencial
+/nosotros/,Visión,/images/rediseno/vision-referencia.png,Ilustración generada desde la referencia de diseño; no representa personas o instalaciones reales,Carrusel identificado como imagen referencial
+/nosotros/,Transparencia,/images/rediseno/documentos-referencia.png,Ilustración generada desde la referencia de diseño; no representa personas o instalaciones reales,Carrusel identificado como imagen referencial

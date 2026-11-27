@@ -1,0 +1,87 @@
+body[data-brand-splash=active]{overflow:hidden}
+#psv-brand-splash{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#f7fbff;color:#122b59;font-family:"Segoe UI",Arial,sans-serif;isolation:isolate;animation:psv-splash-screen var(--psv-splash-time) ease both}
+#psv-brand-splash *{box-sizing:border-box}
+#psv-brand-splash .psv-splash-ambient{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 24% 22%,#dfeefb88,transparent 54%),radial-gradient(ellipse at 80% 78%,#d9f7f680,transparent 48%)}
+#psv-brand-splash .psv-splash-ambient>i{position:absolute;width:min(66vw,800px);aspect-ratio:1;border:1px solid #9dcbd326;border-radius:50%;left:-25%;top:-55%;animation:psv-splash-breathe var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-splash-ambient>i:nth-child(2){left:auto;top:auto;right:-20%;bottom:-65%;border-color:#c4a35b26}
+#psv-brand-splash .psv-splash-brand{text-align:center;display:flex;flex-direction:column;align-items:center;position:relative;transform:translateY(-10px)}
+#psv-brand-splash .psv-splash-mark{width:216px;height:216px;position:relative;display:grid;place-items:center}
+#psv-brand-splash .psv-splash-mark-core{position:relative;display:grid;place-items:center;width:194px;height:194px;background:transparent;animation:psv-splash-logo var(--psv-splash-time) cubic-bezier(.2,.7,.2,1) both}
+#psv-brand-splash .psv-splash-rings{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+#psv-brand-splash .psv-ring-guide{stroke:#168e9b13;stroke-width:.7}
+#psv-brand-splash .psv-ring-light{stroke:url(#psv-trace);stroke-width:1.8;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px #37d6d270);animation:psv-splash-draw var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-ring-gold{stroke:#c3a056;stroke-width:1;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:psv-splash-draw var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-splash-orbit{position:absolute;inset:11px;animation:psv-splash-orbit var(--psv-splash-time) cubic-bezier(.15,.55,.3,1) both;pointer-events:none}
+#psv-brand-splash .psv-splash-orbit i{position:absolute;left:50%;top:0;width:7px;height:7px;border-radius:50%;background:#e9ffff;box-shadow:0 0 6px 3px #12cfdc99,0 0 20px 6px #15b6d048;transform:translate(-50%,-50%)}
+#psv-brand-splash .psv-splash-shadow{position:absolute;bottom:-9px;left:23%;right:23%;height:9px;border-radius:50%;background:#2b54741c;filter:blur(7px);animation:psv-splash-shadow var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-splash-name{margin-top:16px;animation:psv-splash-name var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-splash-name>span{display:block;font-family:Georgia,serif;font-size:33px;font-weight:500;letter-spacing:-1px;line-height:1.1;color:#12345b}
+#psv-brand-splash .psv-splash-name>strong{display:block;font-family:Georgia,serif;font-size:clamp(36px,5vw,52px);font-weight:500;letter-spacing:-1.8px;line-height:1.1;margin-top:0;background:linear-gradient(115deg,#17265b 15%,#005780 65%,#008d96);background-clip:text;color:transparent}
+#psv-brand-splash .psv-splash-city{display:flex;align-items:center;justify-content:center;gap:14px;font-size:11px;letter-spacing:5px;font-weight:600;margin-top:10px;color:#2a476a}
+#psv-brand-splash .psv-splash-city>i{height:1px;width:38px;background:linear-gradient(90deg,transparent,#bd9344)}
+#psv-brand-splash .psv-splash-city>i:last-child{transform:rotate(180deg)}
+#psv-brand-splash .psv-splash-caption{font-size:12px;letter-spacing:.3px;line-height:1.5;margin:20px 20px 0;color:#53718a;animation:psv-splash-caption var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-splash-pulse{width:250px;height:36px;margin-top:27px;color:#008f9c;opacity:1}
+#psv-brand-splash .psv-splash-pulse path{stroke:url(#psv-pulse-gradient);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;animation:psv-splash-pulse var(--psv-splash-time) ease both}
+#psv-brand-splash.psv-splash-arrival{animation:psv-splash-arrival var(--psv-splash-time) ease both}
+#psv-brand-splash.psv-splash-arrival .psv-splash-brand *{animation:none;stroke-dashoffset:0}
+html[data-theme=dark] #psv-brand-splash{background:#091626;color:#edf7ff}
+html[data-theme=dark] #psv-brand-splash .psv-splash-ambient{background:radial-gradient(ellipse at 25% 25%,#123c5c70,transparent 55%),radial-gradient(ellipse at 75% 80%,#063f4350,transparent 50%)}
+html[data-theme=dark] #psv-brand-splash .psv-splash-name>strong{background-image:linear-gradient(115deg,#e1efff,#70dddd)}
+html[data-theme=dark] #psv-brand-splash .psv-ring-guide{stroke:#84c5d026}
+html[data-theme=dark] #psv-brand-splash .psv-splash-mark-core{filter:drop-shadow(0 0 12px #40c5d329)}
+@keyframes psv-splash-screen{0%,86%{opacity:1}100%{opacity:0}}
+@keyframes psv-splash-logo{0%{opacity:.12;filter:grayscale(1);transform:scale(.92)}20%{opacity:.6;filter:grayscale(1);transform:scale(.96)}45%,100%{opacity:1;filter:grayscale(0);transform:scale(1)}}
+@keyframes psv-splash-draw{0%,12%{stroke-dashoffset:100;opacity:0}25%{opacity:1}73%,100%{stroke-dashoffset:0;opacity:1}}
+@keyframes psv-splash-orbit{0%,12%{opacity:0;transform:rotate(-90deg)}25%,70%{opacity:1}85%,100%{opacity:0;transform:rotate(270deg)}}
+@keyframes psv-splash-name{0%,38%{opacity:0;transform:translateY(13px);filter:blur(3px)}68%,100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes psv-splash-caption{0%,54%{opacity:0;transform:translateY(6px)}76%,100%{opacity:1;transform:translateY(0)}}
+@keyframes psv-splash-shadow{0%{opacity:0;transform:scale(.6)}60%,100%{opacity:1;transform:scale(1)}}
+@keyframes psv-splash-pulse{0%,42%{stroke-dashoffset:100}85%,100%{stroke-dashoffset:0}}
+@keyframes psv-splash-breathe{0%{opacity:0;transform:scale(.9)}60%,100%{opacity:1;transform:scale(1)}}
+@keyframes psv-splash-arrival{from{opacity:1}to{opacity:0}}
+#psv-brand-splash .psv-splash-monogram{display:block;width:100%;height:100%;overflow:visible}
+#psv-brand-splash .psv-splash-pulse .psv-pulse-base{opacity:.3}
+#psv-brand-splash .psv-splash-pulse .psv-pulse-scan{stroke-width:2;stroke-dasharray:17 83;stroke-dashoffset:100;filter:drop-shadow(0 0 3px #1acbd1aa);animation:psv-pulse-travel 1s linear infinite}
+#psv-brand-splash .psv-ring-guide{stroke-opacity:.35}
+#psv-brand-splash .psv-splash-ambient>i{opacity:.3;border:0}
+html[data-theme=dark] #psv-brand-splash .psv-monogram-navy{stop-color:#c8eaff}
+html[data-theme=dark] #psv-brand-splash .psv-splash-name>span,html[data-theme=dark] #psv-brand-splash .psv-splash-city,html[data-theme=dark] #psv-brand-splash .psv-splash-caption{color:#c4e0ee}
+@keyframes psv-pulse-travel{from{stroke-dashoffset:100}to{stroke-dashoffset:-100}}
+@media(max-width:520px){#psv-brand-splash .psv-splash-mark{width:190px;height:190px}#psv-brand-splash .psv-splash-mark-core{width:174px;height:174px}#psv-brand-splash .psv-splash-name>span{font-size:29px}#psv-brand-splash .psv-splash-orbit{inset:9px}}
+@media(max-height:560px){#psv-brand-splash .psv-splash-brand{transform:scale(.76)}}
+
+
+/* Revelado del archivo institucional de 1080 px: arco, letras, símbolo y mano. */
+#psv-brand-splash .psv-splash-mark-core{animation:none;width:204px;height:204px}
+#psv-brand-splash .psv-splash-official{display:block;width:100%;height:100%;overflow:visible}
+#psv-brand-splash .psv-logo-guide{opacity:.07;filter:grayscale(1);animation:psv-logo-guide var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-logo-stroke{stroke-dasharray:100;stroke-dashoffset:100;animation:psv-official-arc var(--psv-splash-time) linear both}
+#psv-brand-splash .psv-logo-letter-s{animation-name:psv-official-s}
+#psv-brand-splash .psv-logo-symbol{animation-name:psv-official-symbol}
+#psv-brand-splash .psv-logo-letter-v{animation-name:psv-official-v}
+#psv-brand-splash .psv-logo-hand{animation-name:psv-official-hand}
+#psv-brand-splash .psv-logo-complete{opacity:0;animation:psv-official-complete var(--psv-splash-time) ease both}
+#psv-brand-splash .psv-splash-name{animation-name:psv-brand-assemble}
+#psv-brand-splash .psv-splash-pulse{animation:psv-ecg-appear var(--psv-splash-time) ease both}
+#psv-brand-splash.psv-splash-arrival .psv-splash-brand *{animation:none!important;transform:none;stroke-dashoffset:0}
+#psv-brand-splash.psv-splash-arrival .psv-logo-complete{opacity:1}
+#psv-brand-splash.psv-splash-arrival .psv-logo-guide{opacity:0}
+html[data-theme=dark] #psv-brand-splash .psv-splash-mark-core{background:radial-gradient(ellipse,#eef7ffc9 0%,#c5e9f175 45%,transparent 72%);filter:drop-shadow(0 0 12px #40c5d329)}
+@keyframes psv-official-arc{0%{stroke-dashoffset:100}48%,100%{stroke-dashoffset:0}}
+@keyframes psv-official-s{0%{stroke-dashoffset:100}46%,100%{stroke-dashoffset:0}}
+@keyframes psv-official-symbol{0%,16%{stroke-dashoffset:100}58%,100%{stroke-dashoffset:0}}
+@keyframes psv-official-v{0%,24%{stroke-dashoffset:100}66%,100%{stroke-dashoffset:0}}
+@keyframes psv-official-hand{0%,40%{stroke-dashoffset:100}76%,100%{stroke-dashoffset:0}}
+@keyframes psv-official-complete{0%,65%{opacity:0}80%,100%{opacity:1}}
+@keyframes psv-logo-guide{0%,45%{opacity:.07}76%,100%{opacity:0}}
+@keyframes psv-brand-assemble{0%,48%{opacity:0;transform:translateY(12px);filter:blur(2px)}78%,100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes psv-ecg-appear{0%{opacity:0}18%,100%{opacity:1}}
+@media(max-width:520px){#psv-brand-splash .psv-splash-mark-core{width:180px;height:180px}}
+@media(prefers-reduced-motion:reduce){
+ #psv-brand-splash .psv-splash-orbit{display:none}
+ #psv-brand-splash .psv-splash-ambient>i{animation:none}
+ #psv-brand-splash .psv-splash-name{animation-name:psv-brand-assemble-reduced}
+ #psv-brand-splash .psv-splash-caption{animation-name:psv-brand-assemble-reduced}
+}
+@keyframes psv-brand-assemble-reduced{0%,48%{opacity:0}78%,100%{opacity:1}}

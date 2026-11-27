@@ -1,0 +1,34 @@
+#psv-cookie-notice{position:fixed;inset:auto 0 0;z-index:300;max-height:80dvh;overflow:auto;background:#f8fbff;color:#202257;border-top:2px solid #0896a5;box-shadow:0 -8px 32px #09284618;font-family:"Segoe UI",Arial,sans-serif;animation:psv-cookie-enter .25s ease both;padding-bottom:env(safe-area-inset-bottom,0px)}
+#psv-cookie-notice *{box-sizing:border-box}
+#psv-cookie-notice .psv-cookie-inner{max-width:1280px;margin:auto;display:grid;grid-template-columns:44px minmax(0,1fr) 200px;align-items:center;gap:20px;padding:20px 28px}
+#psv-cookie-notice .psv-cookie-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:#e2f3f5;color:#007f91}
+#psv-cookie-notice h2{font:700 17px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:-.2px;margin:0 0 7px;color:inherit}
+#psv-cookie-notice p{font:400 13px/1.65 "Segoe UI",Arial,sans-serif;margin:0;color:#435774;max-width:850px}
+#psv-cookie-notice .psv-cookie-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:8px;font-size:12px}
+#psv-cookie-notice a{color:#17617a;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#psv-cookie-notice .psv-cookie-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+#psv-cookie-notice button{display:flex;align-items:center;justify-content:center;gap:20px;min-height:44px;padding:11px 22px;border:0;border-radius:11px;background:linear-gradient(115deg,#34318c,#007f91);color:#fff;font:700 14px/1.5 "Segoe UI",Arial,sans-serif;cursor:pointer;transition:filter .2s}
+#psv-cookie-notice button:hover{filter:brightness(1.1)}
+#psv-cookie-notice small{font-size:10px;line-height:1.5;text-align:center;color:#52627b}
+#psv-cookie-notice :is(a,button):focus-visible{outline:3px solid #009fae;outline-offset:4px}
+#approved-design .footer-legal nav .cookie-notice-reopen{display:inline-block;min-height:24px;margin:0;padding:0;background:none;border:0;border-radius:0;color:inherit;font:inherit;font-size:12px;cursor:pointer;box-shadow:none}
+#approved-design .footer-legal nav .cookie-notice-reopen:hover{color:#6ed9dc}
+#approved-design .footer-legal nav .cookie-notice-reopen:focus-visible{outline:2px solid #6ed9dc;outline-offset:4px}
+body[data-cookie-notice=open] #approved-design .floating-whatsapp,body[data-cookie-notice=open] #approved-design .medical-chatbot{bottom:calc(var(--psv-cookie-notice-height,180px) + 14px)}
+body[data-cookie-notice=open] #approved-design .vicente-chat .vc-panel{max-height:calc(100dvh - var(--psv-cookie-notice-height,180px) - 160px)}
+html[data-theme=dark] #psv-cookie-notice{background:#0f2137;color:#edf5ff;border-top-color:#36c7ca;box-shadow:0 -8px 32px #0005}
+html[data-theme=dark] #psv-cookie-notice p,html[data-theme=dark] #psv-cookie-notice small{color:#c2d1e4}
+html[data-theme=dark] #psv-cookie-notice a{color:#6ce0dd}
+html[data-theme=dark] #psv-cookie-notice .psv-cookie-icon{background:#123e4d;color:#62dcd9}
+@keyframes psv-cookie-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){
+ #psv-cookie-notice .psv-cookie-inner{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 18px}
+ #psv-cookie-notice .psv-cookie-icon{display:none}
+ #psv-cookie-notice h2{font-size:15px;margin-bottom:6px}
+ #psv-cookie-notice p{font-size:12px;line-height:1.55}
+ #psv-cookie-notice .psv-cookie-actions{flex-direction:row;align-items:center;gap:14px}
+ #psv-cookie-notice button{min-width:130px;flex-shrink:0}
+ #psv-cookie-notice small{text-align:left}
+}
+@media(max-width:520px){body[data-cookie-notice=open] #approved-design .vicente-chat .vc-panel{bottom:calc(var(--psv-cookie-notice-height,180px) + 66px)}}
+@media(prefers-reduced-motion:reduce){#psv-cookie-notice{animation:none}#psv-cookie-notice button{transition:none}}
